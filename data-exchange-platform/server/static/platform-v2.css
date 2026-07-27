@@ -5,28 +5,30 @@
  * This is a local, dependency-free system for the existing vanilla HTML app.
  */
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
 :root {
-  --platform-bg: #f3f5f8;
+  --platform-bg: #f4f6f9;
   --platform-surface: #ffffff;
-  --platform-surface-muted: #f8f9fb;
-  --platform-ink: #111827;
-  --platform-muted: #647084;
-  --platform-line: #dfe4ec;
-  --platform-line-strong: #cbd3df;
-  --platform-accent: #2456d3;
-  --platform-accent-strong: #173ea6;
-  --platform-accent-soft: #edf2ff;
-  --platform-success: #087a55;
-  --platform-success-soft: #e8f6f0;
-  --platform-warning: #9a5b06;
-  --platform-warning-soft: #fff4df;
-  --platform-danger: #b42318;
-  --platform-danger-soft: #fff0ee;
+  --platform-surface-muted: #f8fafc;
+  --platform-ink: #0f172a;
+  --platform-muted: #64748b;
+  --platform-line: #e2e8f0;
+  --platform-line-strong: #cbd5e1;
+  --platform-accent: #2563eb;
+  --platform-accent-strong: #1d4ed8;
+  --platform-accent-soft: #eff6ff;
+  --platform-success: #059669;
+  --platform-success-soft: #ecfdf5;
+  --platform-warning: #d97706;
+  --platform-warning-soft: #fffbeb;
+  --platform-danger: #dc2626;
+  --platform-danger-soft: #fef2f2;
   --platform-radius: 12px;
   --platform-radius-small: 8px;
-  --platform-shadow: 0 8px 24px rgb(24 39 75 / 0.07);
-  --platform-shadow-raised: 0 14px 34px rgb(24 39 75 / 0.11);
-  --platform-focus: 0 0 0 3px rgb(36 86 211 / 0.2);
+  --platform-shadow: 0 8px 24px rgb(15 23 42 / 0.06);
+  --platform-shadow-raised: 0 16px 36px rgb(15 23 42 / 0.1);
+  --platform-focus: 0 0 0 3px rgb(37 99 235 / 0.2);
 }
 
 html {
@@ -35,11 +37,12 @@ html {
 
 body.platform-page {
   background:
-    radial-gradient(circle at 82% 0%, rgb(36 86 211 / 0.07), transparent 25rem),
+    radial-gradient(circle at 82% 0%, rgb(37 99 235 / 0.08), transparent 30rem),
     var(--platform-bg);
   color: var(--platform-ink);
-  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  font-family: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
   font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
 }
 
 body.platform-page button,

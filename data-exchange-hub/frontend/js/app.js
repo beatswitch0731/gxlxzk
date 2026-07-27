@@ -715,14 +715,24 @@ document.addEventListener('keydown', (e) => {
 // ==================== Toast ====================
 function showToast(message, type = 'info') {
     const container = document.getElementById('toast-container');
+    if (!container) return;
     const toast = document.createElement('div');
     toast.className = `toast ${type}`;
-    toast.textContent = message;
+    const iconMap = {
+        success: '✓',
+        error: '✕',
+        warning: '⚠',
+        info: 'ℹ'
+    };
+    const icon = iconMap[type] || 'ℹ';
+    toast.innerHTML = `<span style="font-weight:700;font-size:15px">${icon}</span><span>${escapeHtml(message)}</span>`;
     container.appendChild(toast);
     setTimeout(() => {
-        toast.style.opacity = '0'; toast.style.transform = 'translateX(100%)';
-        setTimeout(() => toast.remove(), 300);
-    }, 3000);
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateX(100%) scale(0.9)';
+        toast.style.transition = 'all 0.25s cubic-bezier(0.16, 1, 0.3, 1)';
+        setTimeout(() => toast.remove(), 250);
+    }, 3200);
 }
 
 // ==================== 工具 ====================
@@ -1453,10 +1463,10 @@ async function realtimeFetchNews() {
 function toggleRealtimeDropdown(e) {
     e.stopPropagation();
     const menu = document.getElementById('realtime-dropdown-menu');
-    if (menu) menu.style.display = menu.style.display === 'none' ? 'block' : 'none';
+    if (menu) menu.classList.toggle('active');
 }
 function closeRealtimeDropdown() {
     const menu = document.getElementById('realtime-dropdown-menu');
-    if (menu) menu.style.display = 'none';
+    if (menu) menu.classList.remove('active');
 }
 document.addEventListener('click', () => closeRealtimeDropdown());

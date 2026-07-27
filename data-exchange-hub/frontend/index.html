@@ -150,16 +150,19 @@
                         <option value="verified">已验证</option>
                         <option value="unverified">待验证</option>
                     </select>
-                    <div style="position:relative;display:inline-block">
-                        <button class="btn btn-sm btn-primary" id="realtime-scrape-btn" onclick="toggleRealtimeDropdown(event)">实时抓取数据 ▾</button>
-                        <div id="realtime-dropdown-menu" style="display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--gray-300);border-radius:var(--radius);box-shadow:0 4px 12px rgba(0,0,0,0.12);min-width:150px;z-index:100;margin-top:4px;overflow:hidden">
-                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('shde')">上海数交所</div>
-                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('bjde')">北京数交所</div>
-                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('gzde')">广州数交所</div>
-                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('szde')">深圳数交所</div>
-                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('hzde')">杭州数交所</div>
-                            <div style="border-top:1px solid var(--gray-200)"></div>
-                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap;font-weight:600" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrapeAll()">全平台抓取</div>
+                    <div class="dropdown-wrapper">
+                        <button class="btn btn-sm btn-primary" id="realtime-scrape-btn" onclick="toggleRealtimeDropdown(event)">
+                            <span>实时抓取数据</span>
+                            <span style="font-size:10px;margin-left:4px">▼</span>
+                        </button>
+                        <div id="realtime-dropdown-menu" class="dropdown-menu">
+                            <div class="dropdown-item" onclick="realtimeScrape('shde')">上海数据交易所</div>
+                            <div class="dropdown-item" onclick="realtimeScrape('bjde')">北京国际大数据交易所</div>
+                            <div class="dropdown-item" onclick="realtimeScrape('gzde')">广州数据交易所</div>
+                            <div class="dropdown-item" onclick="realtimeScrape('szde')">深圳数据交易所</div>
+                            <div class="dropdown-item" onclick="realtimeScrape('hzde')">杭州数据交易所</div>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-item dropdown-item-bold" onclick="realtimeScrapeAll()">全平台实时抓取</div>
                         </div>
                     </div>
                 </div>
