@@ -1478,9 +1478,22 @@ static_dir = os.path.join(os.path.dirname(__file__), "static")
 if os.path.exists(static_dir):
     app.mount("/static", StaticFiles(directory=static_dir), name="static")
 
+hub_frontend_dir = os.path.abspath(os.path.join(PROJECT_ROOT, "..", "data-exchange-hub", "frontend"))
+if os.path.exists(hub_frontend_dir):
+    app.mount("/hub-assets", StaticFiles(directory=hub_frontend_dir), name="hub_assets")
+
 
 @app.get("/")
 def serve_index():
+    return RedirectResponse("/hub")
+
+
+@app.get("/hub", include_in_schema=False)
+@app.get("/hub/index.html", include_in_schema=False)
+def serve_hub():
+    hub_index = os.path.join(hub_frontend_dir, "index.html")
+    if os.path.exists(hub_index):
+        return FileResponse(hub_index)
     return RedirectResponse("/intelligence")
 
 
@@ -1501,8 +1514,7 @@ def serve_price_intelligence():
 
 @app.get("/legacy-hub", include_in_schema=False)
 def open_legacy_hub():
-    """跳转到仍独立运行的旧版运营台；地址可通过环境变量覆盖。"""
-    return RedirectResponse(os.environ.get("LEGACY_HUB_URL", "http://127.0.0.1:8000/"))
+    return RedirectResponse("/hub")
 
 
 @app.get("/health")
