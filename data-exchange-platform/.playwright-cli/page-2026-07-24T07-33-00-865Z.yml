@@ -1,0 +1,286 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - heading "数据交易价格情报与防亏审查" [level=1] [ref=e5]
+      - generic [ref=e6]: 把“听说的价格”拆成可追溯证据，把报价差额算成明确的利润或多付风险。
+    - navigation [ref=e7]:
+      - link "定价平台" [ref=e8] [cursor=pointer]:
+        - /url: /
+      - link "全国与全球情报" [ref=e9] [cursor=pointer]:
+        - /url: /intelligence
+      - link "智能助手" [ref=e10] [cursor=pointer]:
+        - /url: /agent
+      - link "API" [ref=e11] [cursor=pointer]:
+        - /url: /docs
+  - generic [ref=e12]: 当前仅部分单位具备低置信度基准；请持续录入真实成交、报价和中标证据。
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - strong [ref=e15]: "11"
+      - text: 证据总数
+    - generic [ref=e16]:
+      - strong [ref=e17]: "8"
+      - text: 可入基准
+    - generic [ref=e18]:
+      - strong [ref=e19]: "5"
+      - text: 独立来源
+    - generic [ref=e20]:
+      - strong [ref=e21]: "3"
+      - text: 完全核验
+    - generic [ref=e22]:
+      - strong [ref=e23]: "2"
+      - text: 报价审查
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - heading "报价防亏审查" [level=2] [ref=e27]
+        - generic [ref=e28]: 先选你在交易中的角色。同样是 30 元/例对比 50 元/例：卖方可能少收 20 元，买方则可能节省 20 元，但都要先看证据置信度。
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - generic [ref=e32]: 交易角色
+              - combobox [ref=e33]:
+                - option "我是卖方 / 对客户报价" [selected]
+                - option "我是买方 / 向供应商采购"
+                - option "我是中间商 / 同时看进货与销售"
+            - generic [ref=e34]:
+              - generic [ref=e35]: 当前报价单价（元）
+              - spinbutton [ref=e36]: "30"
+            - generic [ref=e37]:
+              - generic [ref=e38]: 数量
+              - spinbutton [ref=e39]: "1000"
+            - generic [ref=e40]:
+              - generic [ref=e41]: 计价单位
+              - combobox [ref=e42]:
+                - option "例" [selected]
+                - option "患者"
+                - option "条记录"
+                - option "张影像"
+                - option "次检查"
+                - option "张切片"
+                - option "专科"
+                - option "数据集"
+            - generic [ref=e43]:
+              - generic [ref=e44]: 数据模态
+              - combobox [ref=e45]:
+                - option "不限 / 先看大类" [selected]
+                - option "文本EMR"
+                - option "影像DICOM"
+                - option "病理WSI"
+                - option "多模态融合"
+                - option "手术数据"
+            - generic [ref=e46]:
+              - generic [ref=e47]: 疾病 / 专科
+              - textbox "如：肝癌、心血管" [ref=e48]
+            - generic [ref=e49]:
+              - generic [ref=e50]: 授权范围
+              - combobox [ref=e51]:
+                - option "未明确" [selected]
+                - option "科研使用"
+                - option "商业模型训练"
+                - option "商业使用"
+                - option "可转授权"
+          - button "计算价格差与交易风险" [ref=e53] [cursor=pointer]
+      - group [ref=e55]:
+        - generic "录入一条真实成交 / 报价证据" [ref=e56] [cursor=pointer]
+        - option "已成交" [selected]
+        - option "供应商/客户报价"
+        - option "挂牌价"
+        - option "采购预算/中标价"
+        - option "调研参考"
+        - option "官方成交" [selected]
+        - option "官方中标"
+        - option "官方挂牌"
+        - option "官方预算"
+        - option "内部可归因报价"
+        - option "权威二手来源"
+        - option "行业调研"
+        - option "例" [selected]
+        - option "患者"
+        - option "条"
+        - option "张影像"
+        - option "次检查"
+        - option "张切片"
+        - option "专科"
+        - option "数据集"
+    - generic [ref=e57]: 填写左侧报价后，这里会显示价格区间、潜在损益、计算公式、证据来源与谈判问题。
+  - generic [ref=e59]:
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - heading "价格证据账本" [level=2] [ref=e62]
+        - generic [ref=e63]: “可入基准”不等于高置信度；至少 3 个观察、2 个独立来源才形成低置信度参考。
+      - generic [ref=e64]:
+        - button "同步现有价格数据" [ref=e65] [cursor=pointer]
+        - combobox [ref=e66]:
+          - option "全部证据" [selected]
+          - option "仅可入基准"
+          - option "仅排除项"
+    - table [ref=e68]:
+      - rowgroup [ref=e69]:
+        - row [ref=e70]:
+          - columnheader "状态" [ref=e71]
+          - columnheader "数据 / 口径" [ref=e72]
+          - columnheader "单位价格" [ref=e73]
+          - columnheader "来源" [ref=e74]
+          - columnheader "核验" [ref=e75]
+          - columnheader "日期" [ref=e76]
+          - columnheader "说明" [ref=e77]
+      - rowgroup [ref=e78]:
+        - row [ref=e79]:
+          - cell "可入基准" [ref=e80]
+          - cell [ref=e82]:
+            - strong [ref=e83]: 山东肝病数据集
+            - text: transaction · 文本EMR · 肝病
+          - cell [ref=e84]:
+            - strong [ref=e85]: 30 元/例
+            - text: 总价 30,000 / 数量 1,000
+          - cell [ref=e86]:
+            - link "山东省政府官网" [ref=e87] [cursor=pointer]:
+              - /url: http://www.shandong.gov.cn/art/2026/4/8/art_97560_722250.html
+            - text: official_transaction
+          - cell "verified 证据分 94" [ref=e88]: verified证据分 94
+          - cell "2026-05" [ref=e89]
+          - cell "—" [ref=e90]
+        - row [ref=e91]:
+          - cell "可入基准" [ref=e92]
+          - cell [ref=e94]:
+            - strong [ref=e95]: 山东肝病数据集（1000+例）
+            - text: transaction · 文本EMR · 肝病
+          - cell [ref=e96]:
+            - strong [ref=e97]: 30 元/例
+            - text: 总价 30,000 / 数量 1,000
+          - cell [ref=e98]:
+            - link "sddep" [ref=e99] [cursor=pointer]:
+              - /url: http://www.shandong.gov.cn/art/2026/4/8/art_97560_722250.html
+            - text: official_transaction
+          - cell "verified 证据分 94" [ref=e100]: verified证据分 94
+          - cell "2026-07-13" [ref=e101]
+          - cell "—" [ref=e102]
+        - row [ref=e103]:
+          - cell "可入基准" [ref=e104]
+          - cell [ref=e106]:
+            - strong [ref=e107]: 北京胸科医院结核病CT数据集
+            - text: transaction · 影像DICOM · 结核病
+          - cell [ref=e108]:
+            - strong [ref=e109]: 100 元/例
+            - text: 总价 2,000,000 / 数量 20,000
+          - cell [ref=e110]:
+            - link "北数所" [ref=e111] [cursor=pointer]:
+              - /url: https://www.bjidex.com/platform
+            - text: official_transaction
+          - cell "partially_verified 证据分 82" [ref=e112]: partially_verified证据分 82
+          - cell "2024-12" [ref=e113]
+          - cell "—" [ref=e114]
+        - row [ref=e115]:
+          - cell "可入基准" [ref=e116]
+          - cell [ref=e118]:
+            - strong [ref=e119]: 北京宣武医院颈动脉支架手术数据集
+            - text: transaction · 手术数据 · 心血管
+          - cell [ref=e120]:
+            - strong [ref=e121]: 588.24 元/条
+            - text: 总价 1,500,000 / 数量 2,550
+          - cell [ref=e122]:
+            - link "北数所" [ref=e123] [cursor=pointer]:
+              - /url: https://www.bjidex.com/platform
+            - text: official_transaction
+          - cell "partially_verified 证据分 82" [ref=e124]: partially_verified证据分 82
+          - cell "2024-11" [ref=e125]
+          - cell "—" [ref=e126]
+        - row [ref=e127]:
+          - cell "可入基准" [ref=e128]
+          - cell [ref=e130]:
+            - strong [ref=e131]: 清华长庚医院肝癌钇90治疗数据集
+            - text: transaction · 多模态融合 · 肝癌
+          - cell [ref=e132]:
+            - strong [ref=e133]: 666.67 元/例
+            - text: 总价 2,000,000 / 数量 3,000
+          - cell [ref=e134]:
+            - link "北数所" [ref=e135] [cursor=pointer]:
+              - /url: https://www.bjidex.com/platform
+            - text: official_transaction
+          - cell "partially_verified 证据分 80" [ref=e136]: partially_verified证据分 80
+          - cell "2025-01" [ref=e137]
+          - cell "公开规模为约3000例，单价为近似值。" [ref=e138]
+        - row [ref=e139]:
+          - cell "可入基准" [ref=e140]
+          - cell [ref=e142]:
+            - strong [ref=e143]: 福建闽清县总医院3专科
+            - text: transaction · 文本EMR · 综合专病
+          - cell [ref=e144]:
+            - strong [ref=e145]: 150,000 元/专科
+            - text: 总价 450,000 / 数量 3
+          - cell [ref=e146]:
+            - link "北数所" [ref=e147] [cursor=pointer]:
+              - /url: https://www.bjidex.com/platform
+            - text: official_transaction
+          - cell "partially_verified 证据分 78" [ref=e148]: partially_verified证据分 78
+          - cell "2026-01" [ref=e149]
+          - cell "—" [ref=e150]
+        - row [ref=e151]:
+          - cell "可入基准" [ref=e152]
+          - cell [ref=e154]:
+            - strong [ref=e155]: 福建闽清县总医院专病库数据集
+            - text: listing · 文本EMR · 综合专病
+          - cell [ref=e156]:
+            - strong [ref=e157]: 150,000 元/专科
+            - text: 总价 450,000 / 数量 3
+          - cell [ref=e158]:
+            - link "新华网/闽清新闻网" [ref=e159] [cursor=pointer]:
+              - /url: https://www.mqxww.com/html/35/20260119/696ddc735b9fa.shtml
+            - text: reputable_secondary
+          - cell "partially_verified 证据分 58" [ref=e160]: partially_verified证据分 58
+          - cell "2026-01" [ref=e161]
+          - cell "—" [ref=e162]
+        - row [ref=e163]:
+          - cell "可入基准" [ref=e164]
+          - cell [ref=e166]:
+            - strong [ref=e167]: 闽清县总医院3专科专病库数据集
+            - text: listing · 文本EMR · 综合专病
+          - cell [ref=e168]:
+            - strong [ref=e169]: 150,000 元/专科
+            - text: 总价 450,000 / 数量 3
+          - cell [ref=e170]:
+            - link "fjbde" [ref=e171] [cursor=pointer]:
+              - /url: https://www.mqxww.com/html/35/20260119/696ddc735b9fa.shtml
+            - text: reputable_secondary
+          - cell "partially_verified 证据分 58" [ref=e172]: partially_verified证据分 58
+          - cell "2026-01" [ref=e173]
+          - cell "—" [ref=e174]
+        - row [ref=e175]:
+          - cell "排除" [ref=e176]
+          - cell [ref=e178]:
+            - strong [ref=e179]: 北数所整体市场规模
+            - text: market_scale · 模态未标注 · 专科未标注
+          - cell [ref=e180]:
+            - strong [ref=e181]: "-"
+            - text: 总价 17,000,000,000 / 数量 -
+          - cell [ref=e182]:
+            - link "北京市政府/朝阳区" [ref=e183] [cursor=pointer]:
+              - /url: https://open.beijing.gov.cn/html//kfdt/sddt/2025/1/1737423963099.html
+            - text: official_listing
+          - cell "verified 证据分 85" [ref=e184]: verified证据分 85
+          - cell "2026（已升至~170亿）" [ref=e185]
+          - cell "市场备案总规模，不是数据集或单位价格。" [ref=e186]
+        - row [ref=e187]:
+          - cell "排除" [ref=e188]
+          - cell [ref=e190]:
+            - strong [ref=e191]: CT影像标注
+            - text: research · 影像DICOM · CT标注
+          - cell [ref=e192]:
+            - strong [ref=e193]: 600 元/例
+            - text: 总价 600 / 数量 1
+          - cell "行业调研 research" [ref=e194]: 行业调研research
+          - cell "unverified 证据分 30" [ref=e195]: unverified证据分 30
+          - cell "2025" [ref=e196]
+          - cell "行业调研未提供直接来源，保留为研究参考。" [ref=e197]
+        - row [ref=e198]:
+          - cell "排除" [ref=e199]
+          - cell [ref=e201]:
+            - strong [ref=e202]: 心血管疾病数据均价
+            - text: research · 医疗数据 · 心血管
+          - cell [ref=e203]:
+            - strong [ref=e204]: 1,000 元/例
+            - text: 总价 1,000,000 / 数量 1,000
+          - cell "行业调研 research" [ref=e205]: 行业调研research
+          - cell "unverified 证据分 30" [ref=e206]: unverified证据分 30
+          - cell "2025" [ref=e207]
+          - cell "无可打开的直接来源，不能作为可验证市场证据。" [ref=e208]

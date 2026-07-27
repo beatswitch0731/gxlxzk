@@ -1,0 +1,201 @@
+- generic [ref=f4e2]:
+  - button "打开会话菜单" [ref=f4e3] [cursor=pointer]
+  - complementary [ref=f4e6]:
+    - generic [ref=f4e14]:
+      - heading "数据交易助手" [level=1] [ref=f4e15]
+      - generic [ref=f4e16]: 市场情报与价格参考
+    - button "新建分析 ⌘ K" [ref=f4e17] [cursor=pointer]:
+      - generic [ref=f4e21]: 新建分析
+      - generic [ref=f4e22]: ⌘ K
+    - generic [ref=f4e23]: 最近对话
+    - generic [ref=f4e25] [cursor=pointer]:
+      - generic [ref=f4e29]: 会话 33d75763
+      - generic [ref=f4e30]: 17分钟前
+    - generic [ref=f4e31]:
+      - generic [ref=f4e32]: 数据源持续监测
+      - generic [ref=f4e36]: 来源可追溯，结论需人工核验
+  - main [ref=f4e37]:
+    - generic [ref=f4e39]:
+      - combobox "DeepSeek 模型" [ref=f4e41] [cursor=pointer]:
+        - option "V4 Flash · 省额度" [selected]
+        - option "V4 Pro · 高质量"
+      - combobox "思考模式" [ref=f4e43] [cursor=pointer]:
+        - option "快速回答" [selected]
+        - option "思考模式"
+      - button "7日产业情报看板" [ref=f4e44] [cursor=pointer]
+      - button "设置" [ref=f4e46] [cursor=pointer]
+    - generic [ref=f4e48]:
+      - paragraph [ref=f4e51]: 生成近7天医疗数据、可信计算、数据交易和AI数据集产业简报，区分国内与全球信息并附来源
+      - generic [ref=f4e57]:
+        - heading "执行摘要" [level=2] [ref=f4e58]
+        - blockquote [ref=f4e59]:
+          - paragraph [ref=f4e60]:
+            - text: 数据窗口：近7日 · 收录资讯：
+            - strong [ref=f4e61]: 1115条
+            - text: · 分析样本：
+            - strong [ref=f4e62]: 100条
+            - text: · 开放告警：
+            - strong [ref=f4e63]: 20个
+        - list [ref=f4e64]:
+          - listitem [ref=f4e65]: 近7日共收录 1115 条资讯，分析最新 100 条样本。
+          - listitem [ref=f4e66]: 样本中主要主题为政策监管（7条）、医疗数据（6条）、可信计算（1条），应优先核验其中带原文和发布时间的商务信号。
+          - listitem [ref=f4e67]: 当前存在 20 个开放采集告警，正式商务判断前应先核验来源。
+        - heading "国内 / 全球关键信号" [level=2] [ref=f4e68]
+        - table [ref=f4e70]:
+          - rowgroup [ref=f4e71]:
+            - row [ref=f4e72]:
+              - columnheader "区域 / 主题" [ref=f4e73]
+              - columnheader "关键信号" [ref=f4e74]
+              - columnheader "发布时间 / 来源" [ref=f4e75]
+              - columnheader "商务判断" [ref=f4e76]
+          - rowgroup [ref=f4e77]:
+            - row [ref=f4e78]:
+              - cell [ref=f4e79]:
+                - strong [ref=f4e80]: 国内
+                - text: · 政策监管
+              - cell "新闻发布会 ｜ 国家数据局举办2026年“数据要素×”新闻发布会（第二场）" [ref=f4e81]
+              - cell [ref=f4e82]:
+                - text: 2026-07-26T10:05:59.740432+00:00 ·
+                - link "国家数据局·官方动态" [ref=f4e83] [cursor=pointer]:
+                  - /url: https://www.nda.gov.cn/sjj/swdt/wszb/2026sjyxfbh2/list/index_pc.html
+              - cell "该主题在分析样本中出现 7 条，建议结合原文评估商务相关性。" [ref=f4e84]
+            - row [ref=f4e85]:
+              - cell [ref=f4e86]:
+                - strong [ref=f4e87]: 国内
+                - text: · 政策监管
+              - cell "运城市盐湖区医疗集团急诊急救信息系统采购项目的采购公告" [ref=f4e88]
+              - cell [ref=f4e89]:
+                - text: 2026-07-26T09:54:00+00:00 ·
+                - link "中国政府采购网·地方公开招标（医疗数字化）" [ref=f4e90] [cursor=pointer]:
+                  - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260726_27009370.htm
+              - cell "该主题在分析样本中出现 7 条，建议结合原文评估商务相关性。" [ref=f4e91]
+            - row [ref=f4e92]:
+              - cell [ref=f4e93]:
+                - strong [ref=f4e94]: 国内
+                - text: · 医疗数据
+              - cell "运城市盐湖区医疗集团急诊急救信息系统采购项目的采购公告" [ref=f4e95]
+              - cell [ref=f4e96]:
+                - text: 2026-07-26T09:54:00+00:00 ·
+                - link "中国政府采购网·地方公开招标（医疗数字化）" [ref=f4e97] [cursor=pointer]:
+                  - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260726_27009370.htm
+              - cell "该主题在分析样本中出现 6 条，建议结合原文评估商务相关性。" [ref=f4e98]
+            - row [ref=f4e99]:
+              - cell [ref=f4e100]:
+                - strong [ref=f4e101]: 全球
+                - text: · 医疗数据
+              - cell "AI医疗智能体加速落地 三大方向投资机遇凸显 - CFi . CN 中财网" [ref=f4e102]
+              - cell [ref=f4e103]:
+                - text: 2026-07-26T09:15:00+00:00 ·
+                - link "GDELT·全球医疗数据产业" [ref=f4e104] [cursor=pointer]:
+                  - /url: http://www.cfi.net.cn/p20260726000191.html
+              - cell "该主题在分析样本中出现 6 条，建议结合原文评估商务相关性。" [ref=f4e105]
+            - row [ref=f4e106]:
+              - cell [ref=f4e107]:
+                - strong [ref=f4e108]: 国内
+                - text: · 可信计算
+              - cell "首批智驾数据产品上架汽车行业可信数据空间，如祺上榜 - Sohu" [ref=f4e109]
+              - cell [ref=f4e110]:
+                - text: 2026-07-26T05:28:22+00:00 ·
+                - link "中国数据要素产业新闻" [ref=f4e111] [cursor=pointer]:
+                  - /url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1JpMi13aVRiVFAxUTZvbmRIaEJEVmwxSEFNcTRvTDAydHhCeGFhaTdjUjhqZ1pVVi01dHlVZVg0MFlqYWhuT2pmeFBQbDh0MXhFbmVfOVZNZWxlMEVocEIzRk5xbTNWMzh1dG5OOGtPLVA4Rll3RXVCeWM5azZOWldHYkcyWVpt?oc=5
+              - cell "该主题在分析样本中出现 1 条，建议结合原文评估商务相关性。" [ref=f4e112]
+            - row [ref=f4e113]:
+              - cell [ref=f4e114]:
+                - strong [ref=f4e115]: 国内
+                - text: · 市场交易
+              - cell "首批智驾数据产品上架汽车行业可信数据空间，如祺上榜 - Sohu" [ref=f4e116]
+              - cell [ref=f4e117]:
+                - text: 2026-07-26T05:28:22+00:00 ·
+                - link "中国数据要素产业新闻" [ref=f4e118] [cursor=pointer]:
+                  - /url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1JpMi13aVRiVFAxUTZvbmRIaEJEVmwxSEFNcTRvTDAydHhCeGFhaTdjUjhqZ1pVVi01dHlVZVg0MFlqYWhuT2pmeFBQbDh0MXhFbmVfOVZNZWxlMEVocEIzRk5xbTNWMzh1dG5OOGtPLVA4Rll3RXVCeWM5azZOWldHYkcyWVpt?oc=5
+              - cell "该主题在分析样本中出现 1 条，建议结合原文评估商务相关性。" [ref=f4e119]
+            - row [ref=f4e120]:
+              - cell [ref=f4e121]:
+                - strong [ref=f4e122]: 全球
+                - text: · AI数据集
+              - cell "陸國安部指日右翼利用AI篡改歷史 恐倒灌中國網路空間 ｜ 兩岸要聞 ｜ 兩岸" [ref=f4e123]
+              - cell [ref=f4e124]:
+                - text: 2026-07-26T09:15:00+00:00 ·
+                - link "GDELT·全球医疗数据产业" [ref=f4e125] [cursor=pointer]:
+                  - /url: https://udn.com/news/story/7331/9651937
+              - cell "该主题在分析样本中出现 17 条，建议结合原文评估商务相关性。" [ref=f4e126]
+            - row [ref=f4e127]:
+              - cell [ref=f4e128]:
+                - strong [ref=f4e129]: 全球
+                - text: · AI数据集
+              - cell "AI医疗智能体加速落地 三大方向投资机遇凸显 - CFi . CN 中财网" [ref=f4e130]
+              - cell [ref=f4e131]:
+                - text: 2026-07-26T09:15:00+00:00 ·
+                - link "GDELT·全球医疗数据产业" [ref=f4e132] [cursor=pointer]:
+                  - /url: http://www.cfi.net.cn/p20260726000191.html
+              - cell "该主题在分析样本中出现 17 条，建议结合原文评估商务相关性。" [ref=f4e133]
+        - heading "值得跟进的机会" [level=2] [ref=f4e134]
+        - table [ref=f4e136]:
+          - rowgroup [ref=f4e137]:
+            - row [ref=f4e138]:
+              - columnheader "优先级" [ref=f4e139]
+              - columnheader "机会与依据" [ref=f4e140]
+              - columnheader "建议动作" [ref=f4e141]
+          - rowgroup [ref=f4e142]:
+            - row [ref=f4e143]:
+              - cell "P1" [ref=f4e144]
+              - cell [ref=f4e145]:
+                - strong [ref=f4e146]:
+                  - link "基于医疗大模型增强的临床辅助决策" [ref=f4e147] [cursor=pointer]:
+                    - /url: https://nidts.chinadep.com/ep-hall/spec?id=4717
+                - text: ：医疗匹配 9 项；商务信号 6 项；时效分 20；数据完备分 13；证据可信度 95
+              - cell "提取字段、样本规模、更新频率、授权方式和价格，制作对标产品卡并联系潜在合作方。" [ref=f4e148]
+            - row [ref=f4e149]:
+              - cell "P2" [ref=f4e150]
+              - cell [ref=f4e151]:
+                - strong [ref=f4e152]:
+                  - link "宜良县第一人民医院影像类大型医疗设备维保及配套服务采购项目公开招标公告" [ref=f4e153] [cursor=pointer]:
+                    - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260724_27002558.htm
+                - text: ：医疗匹配 6 项；商务信号 5 项；时效分 20；数据完备分 11；证据可信度 100
+              - cell "核验预算、截止日期与采购文件，分配负责人并在客户跟进工作台建立下一步行动。" [ref=f4e154]
+            - row [ref=f4e155]:
+              - cell "P3" [ref=f4e156]
+              - cell [ref=f4e157]:
+                - strong [ref=f4e158]:
+                  - link "2026年昆明市延安医院检验设备采购项目的公开招标公告" [ref=f4e159] [cursor=pointer]:
+                    - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260723_26996705.htm
+                - text: ：医疗匹配 7 项；商务信号 7 项；时效分 20；数据完备分 11；证据可信度 100
+              - cell "核验预算、截止日期与采购文件，分配负责人并在客户跟进工作台建立下一步行动。" [ref=f4e160]
+        - heading "未来7天行动" [level=2] [ref=f4e161]
+        - list [ref=f4e162]:
+          - listitem [ref=f4e163]: 优先处理 7 个关键采集告警，避免基于断流数据作出商务判断。
+          - listitem [ref=f4e164]: 将最新政策条目加入医院数据产品合规清单，并核对授权运营、用途限制和交付边界。
+          - listitem [ref=f4e165]: 对近期数据产品与交易案例做价格、授权方式和购买方场景三维对标。
+        - heading "待核验与数据缺口" [level=2] [ref=f4e166]
+        - list [ref=f4e167]:
+          - listitem [ref=f4e168]: GDELT·全球医疗数据产业 抓取失败
+          - listitem [ref=f4e169]: 郑州数据交易中心 抓取结果为0
+          - listitem [ref=f4e170]: 贵阳大数据交易所 抓取结果为0
+        - heading "自动可视化" [level=2] [ref=f4e171]
+        - generic [ref=f4e172]:
+          - generic [ref=f4e173]:
+            - generic [ref=f4e174]:
+              - strong [ref=f4e175]: 产业信号强度
+              - generic [ref=f4e176]: 最新 100 条样本，主题之间可能重叠 · 单位：条
+            - generic [ref=f4e177]: 谨慎解读
+          - img "产业信号强度。最新 100 条样本，主题之间可能重叠 · 单位：条" [ref=f4e178]
+          - generic [ref=f4e181]:
+            - paragraph [ref=f4e182]: 当前仍有 20 个开放采集告警，图表用于发现方向，不替代来源核验。
+            - paragraph [ref=f4e183]: 自动触发：5个分类，合计32条，样本100条。
+        - generic [ref=f4e184]:
+          - generic [ref=f4e185]:
+            - generic [ref=f4e186]:
+              - strong [ref=f4e187]: 资讯收录趋势
+              - generic [ref=f4e188]: 近 8 个自然日 · 单位：条
+            - generic [ref=f4e189]: 谨慎解读
+          - img "资讯收录趋势。近 8 个自然日 · 单位：条" [ref=f4e190]
+          - generic [ref=f4e193]:
+            - paragraph [ref=f4e194]: 优先按来源发布时间归日，缺失时使用抓取时间；采集波动可能影响单日数量。
+            - paragraph [ref=f4e195]: 自动触发：8个时间点，合计1115条。
+        - paragraph [ref=f4e196]:
+          - emphasis [ref=f4e197]: 数据更新时间：2026-07-26T10:38:59.076220+00:00。AI 摘要用于初筛，正式判断请打开来源原文。
+    - generic [ref=f4e198]:
+      - generic [ref=f4e199]:
+        - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=f4e200]
+        - button "发送消息" [ref=f4e201] [cursor=pointer]
+      - generic [ref=f4e204]: V4 Flash · 快速回答 · 最多 800 tokens

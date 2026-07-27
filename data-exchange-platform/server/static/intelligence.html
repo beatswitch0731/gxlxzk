@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>医疗数据交易情报工作台</title>
+  <link rel="stylesheet" href="/static/agent-widget.css">
+  <style>
+    :root { color-scheme: light; --bg:#f5f7fb; --card:#fff; --ink:#172033; --muted:#667085; --line:#e5e9f2; --blue:#2557d6; --green:#087d54; --amber:#a15c00; --red:#b42318; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif; }
+    a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+    button,input,select { font:inherit; }
+    button { border:0; border-radius:8px; background:var(--blue); color:white; padding:9px 14px; cursor:pointer; }
+    button.secondary { background:#eef2fb; color:#263b70; } button.warn { background:#fff4e5; color:#8a4b00; }
+    button:disabled { opacity:.55; cursor:not-allowed; }
+    .shell { max-width:1500px; margin:auto; padding:20px 24px 30px; }
+    .app-header { margin-bottom:18px; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 3px 14px rgba(20,34,66,.05); overflow:hidden; }
+    .brand-row { display:flex; justify-content:space-between; gap:18px; align-items:center; padding:18px 20px 14px; }
+    .brand-kicker { color:var(--blue); font-size:12px; font-weight:700; letter-spacing:.08em; }
+    .primary-nav { display:flex; gap:4px; padding:0 14px 12px; overflow-x:auto; }
+    .primary-nav button { background:transparent; color:#475467; border:1px solid transparent; white-space:nowrap; }
+    .primary-nav button.active { color:var(--blue); background:#edf2ff; border-color:#c8d5f7; font-weight:700; }
+    .primary-nav button:hover { background:#f4f6fb; color:var(--ink); }
+    h1 { margin:0 0 6px; font-size:26px; } h2 { margin:0 0 14px; font-size:17px; } p { margin:0; }
+    .muted { color:var(--muted); } .actions { display:flex; gap:8px; flex-wrap:wrap; }
+    .grid { display:grid; gap:14px; } .metrics { grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin-bottom:16px; }
+    .metric,.card { background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 2px 8px rgba(20,34,66,.04); }
+    .metric { padding:16px; min-height:104px; } .metric strong { display:block; font-size:25px; margin:4px 0 2px; }
+    .metric small { color:var(--muted); font-size:11px; }
+    button.metric { width:100%; color:var(--ink); text-align:left; border:1px solid var(--line); background:var(--card); transition:border-color .16s ease,box-shadow .16s ease,transform .16s ease; }
+    button.metric:hover { border-color:#aebff0; box-shadow:0 8px 22px rgba(20,34,66,.09); }
+    button.metric:active { transform:translateY(1px); }
+    button.metric em { display:block; margin-top:7px; color:var(--blue); font-size:11px; font-style:normal; font-weight:700; }
+    .layout { grid-template-columns:2fr 1fr; margin-bottom:16px; }
+    .operations-layout { grid-template-columns:1fr; margin-bottom:16px; }
+    .card { padding:18px; overflow:hidden; }
+    .card-head { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:12px; }
+    table { width:100%; border-collapse:collapse; } th,td { text-align:left; border-bottom:1px solid var(--line); padding:10px 8px; vertical-align:top; }
+    th { color:var(--muted); font-size:12px; font-weight:600; background:#fafbfc; position:sticky; top:0; }
+    .table-wrap { overflow:auto; max-height:430px; }
+    .badge { display:inline-block; border-radius:999px; padding:2px 8px; font-size:12px; background:#edf2ff; color:#2949a8; white-space:nowrap; }
+    .fresh,.success { background:#e9f8f2; color:var(--green); } .stale,.warning,.empty { background:#fff4e5; color:var(--amber); }
+    .failed,.critical { background:#ffebe9; color:var(--red); } .never,.running { background:#eef2f6; color:#475467; }
+    .alert { border-left:4px solid var(--amber); padding:10px 12px; background:#fffaf2; margin-bottom:9px; border-radius:6px; }
+    .alert.critical { border-color:var(--red); background:#fff5f4; } .alert-title { font-weight:700; }
+    #alerts { max-height:430px; overflow:auto; padding-right:4px; }
+    .tabs { display:flex; gap:4px; margin-bottom:12px; } .tabs button { background:transparent; color:var(--muted); border:1px solid var(--line); }
+    .tabs button.active { background:#edf2ff; color:var(--blue); border-color:#b9c8f5; }
+    .filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+    input,select { border:1px solid var(--line); border-radius:8px; padding:9px 10px; background:white; min-width:150px; }
+    .record { padding:13px 0; border-bottom:1px solid var(--line); } .record:last-child { border-bottom:0; }
+    .record-title { font-weight:700; font-size:15px; } .record-meta { color:var(--muted); font-size:12px; margin:4px 0; }
+    .record-summary { color:#344054; max-width:1000px; }
+    .source-contact-line { display:flex; gap:7px; align-items:center; flex-wrap:wrap; margin:7px 0 4px; color:#344054; font-size:12px; }
+    .contact-card { display:grid; gap:8px; margin-top:9px; padding:10px 12px; border:1px solid #dce3ef; border-radius:9px; background:#f8faff; color:#263b70; }
+    .contact-row { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
+    .contact-main { display:flex; gap:7px; flex-wrap:wrap; align-items:center; }
+    .contact-main a { display:inline-flex; align-items:center; min-height:28px; padding:3px 8px; border:1px solid #cbd6ee; border-radius:7px; background:#fff; font-weight:650; }
+    .contact-proof { flex:0 0 auto; color:#667085; font-size:11px; text-align:right; }
+    .contact-proof a { display:block; font-weight:700; }
+    .contact-note { color:#667085; font-size:11px; }
+    .contact-row.enterprise { border-top:1px dashed #dce3ef; padding-top:8px; }
+    .record-actions { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:10px; }
+    dialog { width:min(720px,calc(100vw - 32px)); border:0; border-radius:14px; padding:0; box-shadow:0 24px 80px rgba(15,23,42,.28); color:var(--text); }
+    dialog::backdrop { background:rgba(15,23,42,.48); backdrop-filter:blur(2px); }
+    .dialog-head { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; padding:20px 22px 14px; border-bottom:1px solid var(--line); }
+    .dialog-body { padding:18px 22px 22px; }
+    .form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+    .form-grid label { display:grid; gap:6px; color:#475467; font-size:12px; font-weight:650; }
+    .form-grid .wide { grid-column:1/-1; }
+    .dialog-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:18px; }
+    #detail-dialog { width:min(1180px,calc(100vw - 32px)); max-height:calc(100dvh - 40px); }
+    #detail-dialog .dialog-body { max-height:calc(100dvh - 135px); overflow:auto; }
+    .detail-list { display:grid; gap:9px; }
+    .detail-item { display:grid; grid-template-columns:minmax(220px,1fr) minmax(260px,1.4fr) 150px; gap:14px; padding:12px; border:1px solid var(--line); border-radius:9px; background:#fff; }
+    .detail-item strong { color:#20376f; }
+    .detail-item-side { text-align:right; color:var(--muted); font-size:12px; }
+    .exchange-list { display:grid; gap:9px; }
+    .exchange-item { display:grid; grid-template-columns:minmax(220px,1fr) minmax(240px,1.1fr) auto; gap:14px; align-items:center; padding:12px 14px; border:1px solid var(--line); border-radius:9px; background:#fff; }
+    .exchange-item .record-meta { margin:2px 0 0; }
+    .exchange-test-result { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:12px; align-items:center; padding:10px 12px; border-radius:8px; background:#f6f8fc; border-left:3px solid #94a3b8; }
+    .exchange-test-result.success { background:#ecfdf3; border-left-color:#12b76a; }
+    .exchange-test-result.warning { background:#fffaeb; border-left-color:#f79009; }
+    .exchange-test-result.failed { background:#fff1f3; border-left-color:#f04438; }
+    .exchange-test-result p { margin:3px 0 0; color:#475467; }
+    .exchange-test-result .actions { justify-content:flex-end; }
+    .exchange-actions { display:flex; gap:7px; align-items:center; justify-content:flex-end; flex-wrap:wrap; }
+    .dialog-pager { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-top:12px; }
+    .realtime-panel[role="button"] { cursor:pointer; transition:border-color .16s ease,background .16s ease; }
+    .realtime-panel[role="button"]:hover { border-color:#9bb1ee; background:#eef3ff; }
+    .realtime-panel[role="button"]:focus-visible { outline:3px solid rgba(37,87,214,.2); outline-offset:2px; }
+    .realtime-panel { position:relative; padding-right:174px; }
+    .realtime-panel-action { position:absolute; right:14px; top:50%; transform:translateY(-50%); white-space:nowrap; }
+    .price-chip { display:inline-flex; padding:4px 8px; border-radius:7px; background:#ecfdf3; color:#067647; font-weight:750; }
+    .tag-list { display:flex; gap:5px; flex-wrap:wrap; margin-top:6px; }
+    .score { font-size:22px; font-weight:800; color:var(--blue); }
+    .opportunity-action { margin-top:7px; padding:8px 10px; border-radius:7px; background:#f6f8fc; color:#263b70; }
+    .opportunity-search { display:grid; gap:11px; margin-bottom:14px; padding:14px; border:1px solid #cfd9f6; border-radius:10px; background:#f7f9ff; }
+    .opportunity-search-row { display:flex; gap:8px; align-items:center; }
+    .opportunity-search-row input { flex:1; min-width:260px; }
+    .rank-tabs { display:flex; gap:7px; overflow-x:auto; padding-bottom:2px; scrollbar-width:thin; }
+    .rank-tabs button { flex:0 0 auto; background:#fff; color:#344054; border:1px solid #d7deea; }
+    .rank-tabs button.active { background:#eaf0ff; color:#1746b2; border-color:#9bb1ee; }
+    .rank-number { display:grid; gap:3px; justify-items:start; min-width:62px; }
+    .rank-number strong { font-size:24px; color:#193c91; }
+    .rank-reason { display:flex; gap:5px; flex-wrap:wrap; margin-top:6px; }
+    .intent-panel { padding:9px 11px; border-left:3px solid var(--blue); background:#f7f9ff; color:#475467; font-size:12px; }
+    .search-panel { padding:16px; margin-bottom:14px; border:1px solid #cfd9f6; border-radius:10px; background:#f7f9ff; }
+    .search-panel .filters { margin:10px 0 6px; }
+    .search-panel input[type="text"] { flex:1; min-width:280px; }
+    .check { display:flex; align-items:center; gap:6px; color:#344054; }
+    .check input { min-width:auto; }
+    .coverage { display:grid; grid-template-columns:repeat(5,minmax(120px,1fr)); gap:8px; margin:12px 0; }
+    .coverage > div { padding:10px; border:1px solid var(--line); border-radius:8px; background:white; }
+    .coverage strong { display:block; font-size:20px; }
+    .view { display:none; }
+    .view.active { display:block; }
+    .overview-hero { display:flex; justify-content:space-between; gap:24px; align-items:center; padding:22px; margin-bottom:16px; border-radius:14px; color:#fff; background:linear-gradient(120deg,#173caa,#2557d6 58%,#3a72ee); box-shadow:0 12px 30px rgba(37,87,214,.2); }
+    .overview-hero h2 { margin:0 0 7px; font-size:22px; }
+    .overview-hero p { max-width:780px; color:#e6edff; }
+    .overview-hero .actions { flex-shrink:0; }
+    .overview-hero button { background:#fff; color:#173caa; font-weight:700; }
+    .overview-grid { display:grid; grid-template-columns:1.5fr 1fr; gap:14px; margin-bottom:16px; }
+    .workflow-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+    .workflow-card { padding:14px; border:1px solid var(--line); border-radius:10px; background:#fafbff; cursor:pointer; text-align:left; color:var(--ink); }
+    .workflow-card:hover { border-color:#aebff0; background:#f3f6ff; }
+    .workflow-card strong { display:block; margin-bottom:4px; font-size:15px; color:#20376f; }
+    .workflow-card span { display:block; color:var(--muted); font-size:12px; }
+    .overview-health { display:grid; gap:9px; }
+    .health-row { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .health-row:last-child { border-bottom:0; }
+    .section-heading { display:flex; justify-content:space-between; gap:16px; align-items:flex-end; margin:4px 0 14px; }
+    .section-heading h2 { margin:0 0 3px; font-size:21px; }
+    .operations-tools { display:flex; gap:8px; flex-wrap:wrap; }
+    .operations-tools button { background:#eef2fb; color:#263b70; }
+    .operations-tools button.primary { background:var(--blue); color:#fff; }
+    .error-summary { color:var(--red); font-weight:600; }
+    .technical-detail { margin-top:5px; color:var(--muted); font-size:11px; }
+    .technical-detail summary { cursor:pointer; }
+    .highlight-list .record { padding:10px 0; }
+    .intel-stream { border:1px solid #d5deef; border-radius:14px; background:#f8faff; overflow:hidden; }
+    .intel-stream-head { display:flex; justify-content:space-between; gap:18px; align-items:flex-start; padding:18px 20px 14px; background:#fff; border-bottom:1px solid #e3e8f2; }
+    .intel-stream-head h2 { margin:0 0 4px; font-size:20px; color:#172033; }
+    .intel-stream-head p { margin:0; max-width:760px; color:#667085; }
+    .intel-stream-state { display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:flex-end; }
+    .intel-stream-controls { display:flex; gap:7px; overflow-x:auto; padding:11px 16px; background:#f3f6fc; border-bottom:1px solid #e3e8f2; scrollbar-width:thin; }
+    .intel-stream-controls button { flex:0 0 auto; padding:7px 11px; border-radius:8px; background:#fff; color:#344054; border:1px solid #d7deea; }
+    .intel-stream-controls button.active { color:#1746b2; border-color:#9bb1ee; background:#eaf0ff; }
+    .intel-stream-window { position:relative; height:560px; overflow-y:auto; overscroll-behavior:contain; padding:14px 16px; background:linear-gradient(180deg,#f8faff 0%,#f2f5fa 100%); scrollbar-width:auto; scrollbar-color:#7d8eaa #e7ecf4; }
+    .intel-stream-window::-webkit-scrollbar { width:12px; }
+    .intel-stream-window::-webkit-scrollbar-track { background:#e7ecf4; }
+    .intel-stream-window::-webkit-scrollbar-thumb { background:#8a9ab3; border-radius:8px; border:3px solid #e7ecf4; }
+    .intel-stream-window::before,.intel-stream-window::after { content:""; position:absolute; left:0; right:0; height:34px; z-index:2; pointer-events:none; }
+    .intel-stream-window::before { top:0; background:linear-gradient(#f8faff,rgba(248,250,255,0)); }
+    .intel-stream-window::after { bottom:0; background:linear-gradient(rgba(242,245,250,0),#f2f5fa); }
+    .intel-stream-track { display:block; }
+    .intel-stream-group { display:grid; gap:10px; padding-bottom:10px; }
+    .intel-news-item { display:grid; grid-template-columns:132px minmax(0,1fr) 118px; gap:16px; align-items:start; padding:15px 16px; border:1px solid #dfe5ef; border-radius:12px; background:#fff; box-shadow:0 6px 18px rgba(39,62,108,.055); }
+    .intel-news-item:hover { border-color:#aebfe9; box-shadow:0 9px 24px rgba(39,62,108,.09); }
+    .intel-news-source { display:grid; gap:5px; color:#667085; font-size:12px; }
+    .intel-news-source strong { color:#263b70; font-size:13px; line-height:1.35; }
+    .intel-news-body { min-width:0; }
+    .intel-news-body h3 { margin:0 0 7px; font-size:16px; line-height:1.4; }
+    .intel-news-body h3 a { color:#193c91; }
+    .intel-news-takeaway { margin:0; color:#344054; line-height:1.65; }
+    .intel-news-takeaway strong { color:#172033; }
+    .intel-news-time { display:grid; gap:5px; justify-items:end; text-align:right; color:#667085; font-size:12px; }
+    .intel-news-time strong { color:#263b70; font-weight:650; }
+    .intel-news-time .unknown-time { color:#9a6700; }
+    .intel-news-time a { margin-top:5px; font-weight:700; }
+    .intel-brief-notes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:14px; }
+    .intel-brief-notes .alert { margin:0; }
+    .news-refresh-result { margin:10px 16px 0; padding:9px 12px; border-radius:8px; background:#eef4ff; color:#344054; }
+    .catalog-toolbar { display:flex; justify-content:space-between; gap:14px; align-items:center; margin-bottom:10px; padding:12px 14px; border:1px solid var(--line); border-radius:10px; background:#f8faff; }
+    .catalog-toolbar .actions { flex-wrap:wrap; }
+    .catalog-records { min-height:180px; }
+    .catalog-record.quarantined { background:#fffaf0; border-left:3px solid #f79009; padding-left:12px; }
+    .catalog-load-footer { display:grid; justify-items:center; gap:8px; padding:16px 8px 4px; }
+    .catalog-sentinel { height:2px; }
+    tr.row-highlight td { animation:source-highlight 2.4s ease; }
+    @keyframes source-highlight { 0%,45%{background:#fff1b8} 100%{background:transparent} }
+    @media(prefers-reduced-motion:reduce){
+      .intel-stream-group[aria-hidden="true"] { display:none; }
+    }
+    .price-frame { width:100%; min-height:1050px; border:0; border-radius:12px; background:#fff; }
+    .footer-note { margin-top:14px; color:var(--muted); font-size:12px; }
+    .toast { position:fixed; right:20px; bottom:20px; background:#172033; color:white; padding:12px 16px; border-radius:9px; display:none; max-width:420px; z-index:20; }
+    @media(max-width:1000px){ .layout,.overview-grid{grid-template-columns:1fr} }
+    @media(max-width:700px){ .shell{padding:10px}.brand-row,.overview-hero{display:block}.brand-row .actions,.overview-hero .actions{margin-top:12px}.workflow-grid{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.primary-nav{padding-left:8px}.price-frame{min-height:1200px}.intel-stream-head{display:block}.intel-stream-state{justify-content:flex-start;margin-top:10px}.intel-stream-window{height:620px;padding:10px}.intel-news-item{grid-template-columns:1fr;gap:9px}.intel-news-time{justify-items:start;text-align:left}.intel-brief-notes,.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:auto}.contact-row{display:grid}.contact-proof{text-align:left}.opportunity-search-row{display:grid}.opportunity-search-row input{min-width:0;width:100%}.detail-item,.exchange-item,.exchange-test-result{grid-template-columns:1fr}.detail-item-side{text-align:left}.exchange-actions{justify-content:flex-start}.realtime-panel{padding-right:14px}.realtime-panel-action{position:static;transform:none;margin-top:8px}.catalog-toolbar{display:grid} }
+  </style>
+  <link rel="stylesheet" href="/static/platform-v2.css">
+</head>
+<body class="platform-page intelligence-page">
+<div class="shell">
+  <header class="app-header">
+    <div class="brand-row">
+      <div>
+        <div class="brand-kicker">公开市场证据 · 价格决策 · 商务推进</div>
+        <h1>医疗数据交易情报工作台</h1>
+        <p class="muted">找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。</p>
+      </div>
+      <div class="actions">
+        <button class="secondary" onclick="refreshAll()">刷新当前数据</button>
+        <button onclick="window.openAgentWidget()">打开 AI 商务助手</button>
+      </div>
+    </div>
+    <nav class="primary-nav" aria-label="主要功能">
+      <button id="nav-overview" class="active" onclick="switchSection('overview')">总览</button>
+      <button id="nav-discovery" onclick="switchSection('discovery')">全国找数据</button>
+      <button id="nav-business" onclick="switchSection('business')">商务机会</button>
+      <button id="nav-pricing" onclick="switchSection('pricing')">价格决策</button>
+      <button id="nav-industry" onclick="switchSection('industry')">产业情报</button>
+      <button id="nav-operations" onclick="switchSection('operations')">数据运营</button>
+    </nav>
+    <div class="realtime-panel" role="button" tabindex="0" aria-live="polite" aria-label="查看全国交易所实时连接状态" onclick="openExchangeStatus()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openExchangeStatus()}">
+      <div class="realtime-label"><span id="network-dot" class="status-dot"></span><span id="network-status">正在检查联网服务</span></div>
+      <div id="network-detail" class="realtime-detail">读取来源覆盖与调度状态</div>
+      <button class="secondary realtime-panel-action" onclick="event.stopPropagation();openExchangeStatus()">查看 23 家并测试</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview-view" class="view active">
+      <div class="overview-hero">
+        <div>
+          <div class="hero-eyebrow"><span class="status-dot"></span> 全国公开来源持续更新</div>
+          <h2>实时检索公开数据市场，保留每次查询证据</h2>
+          <p>全国交易所挂牌、采购需求、价格证据和产业新闻统一进入可追溯工作流，查询结果明确标注覆盖范围与更新时间。</p>
+          <div class="hero-proof"><span>来源快照</span><span>更新时间</span><span>覆盖率</span><span>价格口径</span></div>
+        </div>
+        <div class="actions">
+          <button onclick="switchSection('discovery')">实时搜索数据集</button>
+          <button onclick="switchSection('pricing')">价格防亏审查</button>
+        </div>
+      </div>
+      <section id="metrics" class="grid metrics"></section>
+      <section class="overview-grid">
+        <div class="card">
+          <div class="card-head"><h2>按业务目标开始</h2><span class="muted">结果共享同一套来源证据</span></div>
+          <div class="workflow-grid">
+            <button class="workflow-card" onclick="switchSection('discovery')"><strong>全国找数据</strong><span>查疾病或模态在哪些交易所挂牌，显示来源、更新时间和覆盖缺口。</span></button>
+            <button class="workflow-card" onclick="switchSection('pricing')"><strong>判断价格与防亏</strong><span>分开挂牌价、成交证据和计价单位，识别报价差额与风险。</span></button>
+            <button class="workflow-card" onclick="switchSection('business')"><strong>找项目并推进客户</strong><span>从真实采购需求生成机会榜单，再进入客户跟进工作台。</span></button>
+            <button class="workflow-card" onclick="switchSection('industry')"><strong>跟踪产业趋势</strong><span>查看国内外医疗数据、数据交易和可信计算新闻及咨询摘要。</span></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>当前数据可信度</h2><button class="secondary" onclick="switchSection('operations')">查看详情</button></div>
+          <div id="overview-health" class="overview-health"><p class="muted">正在读取来源状态…</p></div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="card-head"><h2>当前值得关注的商务机会</h2><button class="secondary" onclick="switchSection('business')">进入完整榜单</button></div>
+        <div id="overview-opportunities" class="highlight-list"><p class="muted">正在加载机会摘要…</p></div>
+      </section>
+    </section>
+
+    <section id="operations-monitor" class="view">
+      <div class="section-heading">
+        <div><h2>数据运营</h2><p class="muted">这里处理抓取、来源健康、告警、运行记录和原始快照；不与商务结果混排。</p></div>
+        <div class="operations-tools">
+          <button class="primary" onclick="runKind('dataset')">更新交易所数据</button>
+          <button onclick="runKind('procurement')">更新采购需求</button>
+          <button onclick="runKind('news')">更新产业新闻</button>
+          <button onclick="checkFreshness()">检查数据过期</button>
+          <button onclick="checkContacts()">检查联系方式</button>
+        </div>
+      </div>
+      <section class="grid operations-layout">
+        <div class="card">
+          <div class="card-head"><h2>来源健康与自动调度</h2><span id="source-time" class="muted"></span></div>
+          <div class="table-wrap"><table><thead><tr><th>来源</th><th>业务范围</th><th>数据类型</th><th>运行状态</th><th>最近结果</th><th>最后成功</th><th>操作</th></tr></thead><tbody id="sources"></tbody></table></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h2>需要处理的告警</h2><p class="muted">同类技术错误已归组，先看业务影响，需要时再展开原始详情。</p></div><span id="alert-summary" class="badge warning">加载中</span></div>
+          <div id="alerts"></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="workspace-view" class="view">
+      <div class="section-heading">
+        <div><h2 id="section-title">业务工作区</h2><p id="section-description" class="muted"></p></div>
+        <span class="muted">结果均可追溯至来源链接、抓取时间和原始快照</span>
+      </div>
+      <section class="card">
+        <div class="tabs">
+          <button id="tab-exchange-search" data-section="discovery" onclick="switchTab('exchange-search')">全国交易所检索</button>
+          <button id="tab-catalog" data-section="discovery" onclick="switchTab('catalog')">已收录数据目录</button>
+          <button id="tab-opportunities" data-section="business" onclick="switchTab('opportunities')">机会榜单</button>
+          <button id="tab-leads" data-section="business" onclick="switchTab('leads')">客户跟进</button>
+          <button id="tab-news" data-section="industry" onclick="switchTab('news')">产业新闻</button>
+          <button id="tab-briefing" data-section="industry" onclick="switchTab('briefing')">咨询摘要</button>
+          <button id="tab-runs" data-section="operations" onclick="switchTab('runs')">运行记录</button>
+          <button id="tab-snapshots" data-section="operations" onclick="switchTab('snapshots')">原始快照</button>
+        </div>
+        <div id="content-filters" class="filters" style="display:none">
+          <input id="keyword" placeholder="输入关键词" onkeydown="if(event.key==='Enter')loadActive()">
+          <select id="scope"><option value="">全部地区</option><option value="china">中国</option><option value="global">全球</option></select>
+          <select id="hours"><option value="">不限时间</option><option value="24">近24小时</option><option value="72">近3天</option><option value="168">近7天</option></select>
+          <button onclick="loadActive()">查询</button>
+        </div>
+        <div id="content"></div>
+      </section>
+    </section>
+
+    <section id="pricing-view" class="view">
+      <div class="section-heading">
+        <div><h2>价格决策与防亏审查</h2><p class="muted">区分挂牌总价、单位价格、成交证据和模型估值，避免把不可比价格直接当作市场价。</p></div>
+        <a href="/price-intelligence" target="_blank"><button class="secondary">独立打开价格工作台</button></a>
+      </div>
+      <iframe id="price-frame" class="price-frame" title="价格决策与防亏审查" loading="lazy"></iframe>
+    </section>
+  </main>
+  <div class="footer-note">覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。</div>
+</div>
+<div id="toast" class="toast"></div>
+<dialog id="price-dialog" aria-labelledby="price-dialog-title">
+  <form onsubmit="savePriceObservation(event)">
+    <div class="dialog-head">
+      <div><strong id="price-dialog-title">记录询价 / 成交</strong><div class="record-meta">总价 ÷ 数量自动生成可比较的单位价</div></div>
+      <button type="button" class="secondary" onclick="$('price-dialog').close()" aria-label="关闭">关闭</button>
+    </div>
+    <div class="dialog-body">
+      <input id="price-lead-id" type="hidden">
+      <div class="form-grid">
+        <label>记录类型<select id="price-observation-type"><option value="inquiry_quote">卖方询价</option><option value="counter_offer">我方还价</option><option value="transaction">实际成交</option></select></label>
+        <label>对手方<input id="price-counterparty" required></label>
+        <label>报价总额（CNY）<input id="price-amount" type="number" min="0.000001" step="any" required></label>
+        <label>包含数量<input id="price-quantity" type="number" min="0.000001" step="any" required></label>
+        <label>报价单位<select id="price-unit"><option value="case">例</option><option value="patient">患者</option><option value="record">条</option><option value="image">张</option><option value="study">检查</option><option value="slide">切片</option><option value="dataset">数据集</option><option value="api_call">次 API</option><option value="hour">小时</option></select></label>
+        <label>证据核验<select id="price-verification"><option value="partially_verified">已有沟通/报价证据</option><option value="verified">已复核原始报价或合同</option><option value="unverified">仅口头记录，待核验</option></select></label>
+        <label>询价/成交日期<input id="price-quote-date" type="date" required></label>
+        <label>报价有效期<input id="price-valid-until" type="date"></label>
+        <label class="wide">证据页或商品页<input id="price-evidence-url" type="url" placeholder="https://…"></label>
+        <label><span><input id="price-tax" type="checkbox"> 已含税</span></label>
+        <label><span><input id="price-annotation" type="checkbox"> 已含标注服务</span></label>
+        <label class="wide">补充口径<textarea id="price-notes" rows="3" placeholder="脱敏范围、授权用途、交付方式、是否独家等"></textarea></label>
+      </div>
+      <div class="dialog-actions"><button type="button" class="secondary" onclick="$('price-dialog').close()">取消</button><button type="submit">保存到真实价格库</button></div>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="detail-dialog" aria-labelledby="detail-dialog-title">
+  <div class="dialog-head">
+    <div><strong id="detail-dialog-title">数据明细</strong><div id="detail-dialog-subtitle" class="record-meta">所见数字对应的实际记录</div></div>
+    <button type="button" class="secondary" onclick="$('detail-dialog').close()">关闭</button>
+  </div>
+  <div class="dialog-body">
+    <div id="detail-dialog-toolbar" class="filters"></div>
+    <div id="detail-dialog-content"></div>
+    <div id="detail-dialog-pager" class="dialog-pager"></div>
+  </div>
+</dialog>
+
+<script>
+let activeSection = 'overview';
+let activeTab = null;
+let lastExchangeSources = [];
+let sourceCoverageById = {};
+let sourceCoverageSummary = {};
+let detailState = {kind:'',page:1,pageSize:50,total:0};
+let exchangeTestResults = {};
+let catalogPage = 1;
+let catalogTotal = 0;
+let catalogRawTotal = 0;
+let catalogLoaded = 0;
+let catalogLoading = false;
+let catalogIncludeUnusable = false;
+let catalogObserver = null;
+let lastIndustryRefresh = null;
+const $ = id => document.getElementById(id);
+const esc = value => String(value ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
+const dt = value => value ? new Date(value).toLocaleString('zh-CN', {hour12:false}) : '—';
+const num = value => Number(value || 0).toLocaleString('zh-CN');
+function contactChannel(channel){
+  const value=String(channel?.value||'').trim();
+  if(!value) return '';
+  const label=esc(channel.label||'联系');
+  if(channel.type==='phone') return `<a href="tel:${esc(value)}" title="拨打电话">${label} ${esc(value)}</a>`;
+  if(channel.type==='email') return `<a href="mailto:${esc(value)}" title="发送邮件">${label} ${esc(value)}</a>`;
+  return `<span>${label} ${esc(value)}</span>`;
+}
+function renderContact(contact, fallbackUrl){
+  contact=contact||{};
+  const seller=contact.seller||{};
+  const exchange=contact.exchange||{};
+  const enterprise=contact.enterprise||{};
+  const rows=[];
+  if(seller.available){
+    const channels=[
+      seller.phone?{type:'phone',label:'电话',value:seller.phone}:null,
+      seller.email?{type:'email',label:'邮箱',value:seller.email}:null
+    ].filter(Boolean).map(contactChannel).join('');
+    const proof=seller.source_url||fallbackUrl;
+    rows.push(`<div class="contact-row"><div><strong>供应方公开联系方式</strong><div class="contact-main">${seller.name?`<span>${esc(seller.name)}</span>`:''}${channels}</div></div><div class="contact-proof">${seller.verified_at?`核验 ${esc(seller.verified_at)}`:''}${proof?`<a href="${esc(proof)}" target="_blank" rel="noopener noreferrer">联系证据 →</a>`:''}</div></div>`);
+  }
+  if(exchange.available){
+    const channels=(exchange.channels||[]).map(contactChannel).join('');
+    rows.push(`<div class="contact-row"><div><strong>交易所业务咨询 <span class="badge warning">非卖家直线</span></strong><div class="contact-main">${exchange.name?`<span>${esc(exchange.name)}</span>`:''}${channels}</div>${exchange.note?`<div class="contact-note">${esc(exchange.note)}</div>`:''}</div><div class="contact-proof">${exchange.verified_at?`核验 ${esc(exchange.verified_at)}`:''}${exchange.source_url?`<a href="${esc(exchange.source_url)}" target="_blank" rel="noopener noreferrer">官方联系方式证据 →</a>`:''}</div></div>`);
+  }
+  if(enterprise.available){
+    const channels=[
+      enterprise.phone?{type:'phone',label:'公开总机',value:enterprise.phone}:null,
+      enterprise.email?{type:'email',label:'公开邮箱',value:enterprise.email}:null
+    ].filter(Boolean).map(contactChannel).join('');
+    rows.push(`<div class="contact-row enterprise"><div><strong>企业/机构公开联系 <span class="badge warning">非商品负责人</span></strong><div class="contact-main">${enterprise.name?`<span>${esc(enterprise.name)}</span>`:''}${channels}</div><div class="contact-note">由供应商全名精确匹配企业官网，仅用于转接或核验主体。</div></div><div class="contact-proof">${enterprise.verified_at?`核验 ${esc(enterprise.verified_at)}`:''}${enterprise.source_url?`<a href="${esc(enterprise.source_url)}" target="_blank" rel="noopener noreferrer">企业官网证据 →</a>`:''}</div></div>`);
+  }
+  if(!rows.length) return `<div class="contact-card"><strong>暂无经官方核验的公开联系方式</strong><div class="contact-note">不展示第三方号码或推测信息，请从交易所单产品详情页发起咨询。</div></div>`;
+  return `<div class="contact-card">${rows.join('')}</div>`;
+}
+const statusName={success:'正常',partial:'部分完成',fresh:'新鲜',stale:'已过期',warning:'需关注',empty:'本次无结果',failed:'失败',critical:'严重',never:'尚未运行',running:'运行中',skipped:'已跳过'};
+const kindName={dataset:'交易所数据',procurement:'采购需求',news:'产业新闻',monitor:'监测入口'};
+const collectionName={official_public_api:'公开接口',official_public_index_api:'官方索引（详情需登录）',official_public_catalog:'官方目录',official_browser_rendered_catalog:'公开页面结构化',official_parent_company_signals:'官方业务信号',scraper:'结构化采集',portal_monitor:'仅监测'};
+const sectionConfig={
+  discovery:{title:'全国找数据',description:'先按疾病、模态或机构检索全国交易所，再查看平台已收录的数据目录。',defaultTab:'exchange-search'},
+  business:{title:'商务机会',description:'把采购需求和买方信号排成机会榜单，再进入客户跟进工作台。',defaultTab:'opportunities'},
+  industry:{title:'产业情报',description:'查看国内外医疗数据、数据交易、可信计算和 AI 数据集的时效性信息。',defaultTab:'news'},
+  operations:{title:'运行记录与证据快照',description:'检查采集运行、来源快照和数据更新证据。',defaultTab:'runs'}
+};
+
+function toast(message) { const el=$('toast'); el.textContent=message; el.style.display='block'; setTimeout(()=>el.style.display='none', 4500); }
+async function api(path, options={}) { const response=await fetch(path, options); if(!response.ok) throw new Error(await response.text()); return response.json(); }
+
+async function refreshAll() {
+  try {
+    await Promise.all([loadOverview(), loadOverviewOpportunities(), loadSources(), loadAlerts(), loadRealtimeStatus()]);
+    if(activeTab) await loadActive();
+  }
+  catch(error) { toast('加载失败：'+error.message); }
+}
+
+async function loadRealtimeStatus() {
+  try {
+    const [services,sources,coverage]=await Promise.all([
+      api('/api/intelligence/services'),
+      api('/api/intelligence/sources?kind=dataset&enabled=true'),
+      api('/api/intelligence/source-coverage')
+    ]);
+    sourceCoverageById=Object.fromEntries((coverage.data||[]).map(item=>[item.source_id,item]));
+    sourceCoverageSummary=coverage.summary||{};
+    const serviceHealthy=services.length>0&&services.every(item=>item.healthy);
+    const exchangeSources=sources.filter(item=>item.source_id.startsWith('exchange_'));
+    lastExchangeSources=exchangeSources;
+    const searchable=exchangeSources.filter(item=>item.adapter!=='portal_monitor');
+    const fresh=searchable.filter(item=>item.freshness&&item.freshness.status==='fresh').length;
+    $('network-status').textContent=serviceHealthy?'实时联网与自动调度正常':'部分联网服务需检查';
+    const contactCovered=exchangeSources.filter(item=>(item.config?.exchange_contact_channels||[]).length).length;
+    $('network-detail').textContent=`${sourceCoverageSummary.verified||0}/${exchangeSources.length} 家数量与详情完整可核验 · 部分缺失 ${sourceCoverageSummary.partial||0} · 详情缺失 ${sourceCoverageSummary.link_incomplete||0} · 无官方总数 ${sourceCoverageSummary.unverifiable||0}`;
+    $('network-dot').className='status-dot'+(serviceHealthy?'':' warning');
+  } catch(error) {
+    $('network-status').textContent='联网状态读取失败';
+    $('network-detail').textContent='可到数据运营区查看详细告警';
+    $('network-dot').className='status-dot failed';
+  }
+}
+
+async function loadOverview() {
+  const d=await api('/api/intelligence/overview');
+  const sourceTotal=Object.values(d.sources||{}).reduce((a,b)=>a+b,0);
+  const cards=[
+    ['可用数据产品',d.catalog_items,`详情可打开且字段有效；隔离 ${num(d.catalog_items_quarantined)} 条`],
+    ['可评估商务机会',d.business_opportunities,'采购、买方与产业信号'],
+    ['近24小时新闻',d.news_last_24h,'时效性产业变化'],
+    ['已登记公开来源',sourceTotal,'交易所、采购与新闻来源'],
+    ['保留原始快照',d.snapshots,'用于追溯抓取证据'],
+    ['待处理数据告警',d.open_alerts,'仅在数据运营区处理']
+  ];
+  const detailKinds=['catalog','opportunities','news','sources','snapshots','alerts'];
+  $('metrics').innerHTML=cards.map(([label,value,help],index)=>`<button type="button" class="metric" onclick="openOverviewMetric('${detailKinds[index]}')"><span class="muted">${esc(label)}</span><strong>${num(value)}</strong><small>${esc(help)}</small><em>查看组成 →</em></button>`).join('');
+  $('overview-health').innerHTML=`
+    <div class="health-row"><span>新鲜来源</span><strong class="success">${num(d.fresh_sources)}</strong></div>
+    <div class="health-row"><span>过期来源</span><strong class="${d.stale_sources?'warning':'success'}">${num(d.stale_sources)}</strong></div>
+    <div class="health-row"><span>尚未成功运行</span><strong class="${d.never_run_sources?'warning':'success'}">${num(d.never_run_sources)}</strong></div>
+    <div class="health-row"><span>待处理告警</span><strong class="${d.open_alerts?'critical':'success'}">${num(d.open_alerts)}</strong></div>
+    <div class="record-meta">统计时间：${dt(d.generated_at)}</div>`;
+}
+
+async function openOverviewMetric(kind){
+  if(kind==='opportunities'){
+    switchSection('business');
+    return;
+  }
+  if(kind==='alerts'){
+    switchSection('operations');
+    setTimeout(()=>$('alerts')?.scrollIntoView({behavior:'smooth',block:'start'}),80);
+    return;
+  }
+  detailState={kind,page:1,pageSize:50,total:0};
+  $('detail-dialog').showModal();
+  await loadOverviewMetricPage();
+}
+
+async function loadOverviewMetricPage(){
+  const {kind,page,pageSize}=detailState;
+  const content=$('detail-dialog-content'),toolbar=$('detail-dialog-toolbar'),pager=$('detail-dialog-pager');
+  content.innerHTML='<p class="muted">正在读取具体记录…</p>';toolbar.innerHTML='';pager.innerHTML='';
+  if(kind==='catalog'){
+    $('detail-dialog-title').textContent='可用数据产品';
+    $('detail-dialog-subtitle').textContent='默认排除无名称、unknown、404 和不能直达详情页的记录';
+    const d=await api(`/api/intelligence/catalog?page=${page}&page_size=${pageSize}`);
+    detailState.total=d.total;
+    toolbar.innerHTML=`<span class="badge fresh">可用 ${num(d.total)}</span><span class="badge warning">隔离 ${num(d.excluded_total)}</span><button class="secondary" onclick="$('detail-dialog').close();switchSection('discovery');switchTab('catalog');setTimeout(()=>toggleCatalogUnusable(true),120)">查看隔离记录</button>`;
+    content.innerHTML=`<div class="detail-list">${d.data.map(r=>`<article class="detail-item"><div><a class="record-title" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><div class="record-meta">${esc(r.category||'数据产品')}</div></div><div><strong>${esc(r.provider||'供应方待核验')}</strong><div class="record-summary">${esc(r.description||'暂无公开描述').slice(0,220)}</div></div><div class="detail-item-side">${esc(r.source_name)}<br>${dt(r.source_updated_at||r.published_at||r.captured_at)}</div></article>`).join('')}</div>`;
+    renderDetailPager();
+    return;
+  }
+  if(kind==='news'){
+    $('detail-dialog-title').textContent='近24小时产业新闻';
+    $('detail-dialog-subtitle').textContent='只按来源发布日期统计，逐条可打开原文';
+    const d=await api(`/api/intelligence/news?hours=24&page=${page}&page_size=${pageSize}`);
+    detailState.total=d.total;
+    content.innerHTML=`<div class="detail-list">${d.data.map(r=>`<article class="detail-item"><div><a class="record-title" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><div class="record-meta">${esc(r.topic||'产业信息')}</div></div><div><strong>${esc(r.publisher||r.source_name||'来源待核验')}</strong><div class="record-summary">${esc(r.summary||'暂无摘要').slice(0,220)}</div></div><div class="detail-item-side">发布 ${dt(r.published_at)}<br>抓取 ${dt(r.captured_at)}</div></article>`).join('')}</div>`;
+    renderDetailPager();
+    return;
+  }
+  if(kind==='sources'){
+    $('detail-dialog-title').textContent='已登记公开来源';
+    $('detail-dialog-subtitle').textContent='交易所、采购、新闻和监测来源的实际组成';
+    const rows=await api('/api/intelligence/sources?enabled=true');
+    detailState.total=rows.length;
+    content.innerHTML=`<div class="detail-list">${rows.map(s=>`<article class="detail-item"><div><a class="record-title" href="${esc(sourceDisplayUrl(s))}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a><div class="record-meta">${esc(kindName[s.kind]||s.kind)} · ${esc(s.region||s.scope)}</div></div><div><span class="badge ${esc(s.last_status)}">${esc(statusName[s.last_status]||s.last_status)}</span> <span class="badge ${esc(s.freshness?.status)}">${esc(statusName[s.freshness?.status]||s.freshness?.status)}</span><div class="record-meta">${num(s.last_count)} 条 · 每 ${num(s.interval_minutes)} 分钟</div></div><div class="detail-item-side">最后成功<br>${dt(s.last_success_at)}</div></article>`).join('')}</div>`;
+    pager.innerHTML=`<span class="muted">共 ${num(rows.length)} 个已启用来源</span>`;
+    return;
+  }
+  if(kind==='snapshots'){
+    $('detail-dialog-title').textContent='原始抓取快照';
+    $('detail-dialog-subtitle').textContent='展示最近500条；每条包含来源、时间、大小、哈希和存储路径';
+    const rows=await api('/api/intelligence/snapshots?limit=500');
+    content.innerHTML=`<div class="table-wrap"><table><thead><tr><th>抓取时间</th><th>来源</th><th>大小</th><th>SHA-256</th><th>快照文件</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${dt(r.fetched_at)}</td><td><a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.source_id)}</a></td><td>${num(r.size_bytes)} B</td><td>${esc(r.sha256).slice(0,24)}…</td><td>${esc(r.file_path)}</td></tr>`).join('')}</tbody></table></div>`;
+    pager.innerHTML=`<span class="muted">当前显示最近 ${num(rows.length)} 条。进入“数据运营 → 原始快照”可按来源继续核查。</span><button class="secondary" onclick="$('detail-dialog').close();switchSection('operations');switchTab('snapshots')">进入快照工作区</button>`;
+  }
+}
+
+function renderDetailPager(){
+  const start=(detailState.page-1)*detailState.pageSize+1;
+  const end=Math.min(detailState.total,detailState.page*detailState.pageSize);
+  $('detail-dialog-pager').innerHTML=`<span class="muted">显示 ${num(detailState.total?start:0)}-${num(end)}，共 ${num(detailState.total)} 条</span><div class="actions"><button class="secondary" ${detailState.page<=1?'disabled':''} onclick="changeDetailPage(-1)">上一页</button><button class="secondary" ${end>=detailState.total?'disabled':''} onclick="changeDetailPage(1)">下一页</button></div>`;
+}
+function changeDetailPage(direction){
+  detailState.page=Math.max(1,detailState.page+direction);
+  loadOverviewMetricPage();
+}
+function sourceDisplayUrl(source){
+  const config=source?.config||{};
+  return config.referer||config.exchange_contact_source_url||source?.url||'#';
+}
+function exchangeLiveStatus(source){
+  if(source.last_status==='success'&&source.freshness?.status==='fresh')return {label:'实时可连接',className:'fresh'};
+  if(source.last_status==='empty')return {label:'可连接 · 本轮0结果',className:'warning'};
+  if(source.last_status==='running')return {label:'正在测试',className:'running'};
+  if(source.last_status==='failed')return {label:'连接失败',className:'failed'};
+  if(source.freshness?.status==='stale')return {label:'连接记录已过期',className:'warning'};
+  return {label:'待测试',className:'never'};
+}
+function exchangeRemediation(source,result){
+  const status=String(result?.status||'').toLowerCase();
+  const error=String(result?.error||source?.last_error||'').toLowerCase();
+  if(status==='success')return `已恢复结构化采集，本次取得 ${num(result?.items_seen||result?.items_new||source?.last_count)} 条。下一步抽查详情链接与字段完整性。`;
+  if(status==='empty')return '官方入口可连接，但本轮返回 0 条。请打开官方入口核验目录或关键词；若连续两轮为 0，进入数据运营查看 0 结果告警和分页配置。';
+  if(error.includes('10013')||error.includes('access permissions')||error.includes('权限'))return '本机网络权限拦截。检查 Windows 防火墙、杀毒软件或代理是否禁止 Python/桌面程序联网，再执行重试。';
+  if(error.includes('404')||error.includes('not found'))return '官方入口或接口路径已变更。先打开官方入口定位新目录，再到数据运营更新来源配置；旧链接不会继续作为可用结果。';
+  if(error.includes('403')||error.includes('401')||error.includes('forbidden')||error.includes('unauthorized'))return '来源启用了登录或访问策略。平台不会绕过访问控制；请使用公开入口人工核验，或改接该交易所提供的公开接口。';
+  if(error.includes('timeout')||error.includes('timed out')||error.includes('超时'))return '来源响应超时。已尝试 3 次；建议稍后再试、检查代理线路，或在数据运营中改为浏览器渲染采集。';
+  if(error.includes('ssl')||error.includes('certificate'))return 'TLS/证书校验失败。先确认系统时间和证书链，不要关闭证书校验；必要时更新官方域名配置。';
+  return '连接仍失败。先打开官方入口判断网站是否可达，再进入数据运营查看原始错误、快照和调度记录；修复后可在此再次测试。';
+}
+function openSourceOperations(sourceId){
+  $('detail-dialog').close();
+  switchSection('operations');
+  setTimeout(()=>{
+    const row=document.querySelector(`#sources tr[data-source-id="${CSS.escape(sourceId)}"]`);
+    row?.scrollIntoView({behavior:'smooth',block:'center'});
+    row?.classList.add('row-highlight');
+    setTimeout(()=>row?.classList.remove('row-highlight'),2400);
+  },160);
+}
+async function openExchangeStatus(){
+  if(!lastExchangeSources.length||!Object.keys(sourceCoverageById).length){
+    const [rows,coverage]=await Promise.all([
+      api('/api/intelligence/sources?kind=dataset&enabled=true'),
+      api('/api/intelligence/source-coverage')
+    ]);
+    lastExchangeSources=rows.filter(item=>item.source_id.startsWith('exchange_'));
+    sourceCoverageById=Object.fromEntries((coverage.data||[]).map(item=>[item.source_id,item]));
+    sourceCoverageSummary=coverage.summary||{};
+  }
+  detailState={kind:'exchanges',page:1,pageSize:100,total:lastExchangeSources.length};
+  $('detail-dialog').showModal();
+  renderExchangeStatus();
+}
+function renderExchangeStatus(){
+  const live=lastExchangeSources.filter(s=>exchangeLiveStatus(s).className==='fresh').length;
+  const failed=lastExchangeSources.filter(s=>exchangeLiveStatus(s).className==='failed').length;
+  $('detail-dialog-title').textContent=`全国交易所连接状态 · ${lastExchangeSources.length} 家`;
+  $('detail-dialog-subtitle').textContent='每家均可一键测试并最多自动重连3次；测试后给出针对性处理方法';
+  $('detail-dialog-toolbar').innerHTML=`<span class="badge fresh">数量与详情完整 ${sourceCoverageSummary.verified||0}</span><span class="badge warning">部分缺失 ${sourceCoverageSummary.partial||0}</span><span class="badge warning">详情缺失 ${sourceCoverageSummary.link_incomplete||0}</span><span class="badge">无法核验总数 ${sourceCoverageSummary.unverifiable||0}</span><span class="badge fresh">实时可连接 ${live}</span><span class="badge failed">失败 ${failed}</span>${failed?'<button onclick="retryFailedExchanges()">失败来源全部测试并重连</button>':''}`;
+  $('detail-dialog-content').innerHTML=`<div class="exchange-list">${lastExchangeSources.map(s=>{
+    const status=exchangeLiveStatus(s);
+    const coverage=sourceCoverageById[s.source_id]||{};
+    const coverageLabel={verified:'官方数/本地数/详情一致',partial:'全量不完整',link_incomplete:'详情链接不完整',unverifiable:'官网未提供可核总数'}[coverage.coverage_state]||'待核验';
+    const coverageClass=coverage.coverage_state==='verified'?'fresh':coverage.coverage_state==='partial'||coverage.coverage_state==='link_incomplete'?'warning':'';
+    const tested=exchangeTestResults[s.source_id];
+    const resultClass=tested?.status==='success'?'success':tested?.status==='empty'?'warning':'failed';
+    const attempts=tested?.attempts?.length||0;
+    const resultPanel=tested?`<div class="exchange-test-result ${resultClass}"><div><strong>${tested.status==='success'?'测试通过':tested.status==='empty'?'连接正常但0结果':'测试未通过'} · 已执行 ${attempts} 次</strong><p>${esc(exchangeRemediation(s,tested))}</p><div class="record-meta">测试时间 ${dt(tested.tested_at)}${tested.error?` · ${esc(businessError(tested.error))}`:''}</div></div><div class="actions"><a href="${esc(sourceDisplayUrl(s))}" target="_blank" rel="noopener noreferrer"><button class="secondary">打开官方入口</button></a><button class="secondary" onclick="openSourceOperations('${esc(s.source_id)}')">查看错误与配置</button></div></div>`:'';
+    const countEvidence=coverage.official_listing_rows!=null&&coverage.deduplicated_product_total!=null&&coverage.official_listing_rows!==coverage.deduplicated_product_total
+      ?`官网列表 ${num(coverage.official_listing_rows)} · 去重商品 ${num(coverage.deduplicated_product_total)}`
+      :`官方口径 ${coverage.claimable_total==null?(coverage.advertised_total==null?'未取得':num(coverage.advertised_total)):num(coverage.claimable_total)}`;
+    return `<article class="exchange-item" data-source-id="${esc(s.source_id)}"><div><a class="record-title" href="${esc(sourceDisplayUrl(s))}" target="_blank" rel="noopener noreferrer">${esc(s.name)} →</a><div class="record-meta">${esc(collectionName[s.config?.collection_mode]||'结构化来源')} · ${esc(s.region||'中国')}</div></div><div><span class="badge ${status.className}">${status.label}</span> <span class="badge ${coverageClass}">${coverageLabel}</span><div class="record-meta">规范索引 ${num(coverage.canonical_count)} · 合格详情 ${num(coverage.qualified_count)} · ${countEvidence}</div><div class="record-meta">最近 ${num(s.last_count)} 条 · 成功 ${dt(s.last_success_at)}</div>${s.last_error?`<div class="error-summary">${esc(businessError(s.last_error))}</div>`:''}</div><div class="exchange-actions"><button class="secondary" onclick="retryExchange('${esc(s.source_id)}',this)">一键测试 / 自动重连</button>${coverage.retry_recommended?`<button onclick="retryExchangeFull('${esc(s.source_id)}',this)">全量修复并复核</button>`:''}</div>${resultPanel}</article>`;
+  }).join('')}</div>`;
+  $('detail-dialog-pager').innerHTML=`<span class="muted">${live}/${lastExchangeSources.length} 家当前新鲜且最近采集成功。连接成功不等于结果合格；0 结果、字段空缺和失效详情链接仍会单独隔离与告警。</span>`;
+}
+async function retryExchange(sourceId,button){
+  const source=lastExchangeSources.find(item=>item.source_id===sourceId);
+  if(!source)return;
+  button.disabled=true;
+  let lastResult=null;
+  const attempts=[];
+  for(let attempt=1;attempt<=3;attempt++){
+    button.textContent=`第 ${attempt}/3 次测试`;
+    try{
+      lastResult=await api('/api/intelligence/crawl/'+encodeURIComponent(sourceId),{method:'POST'});
+      attempts.push({attempt,status:lastResult.status,error:lastResult.error||'',finished_at:new Date().toISOString()});
+      if(lastResult.status==='success'||lastResult.status==='empty')break;
+    }catch(error){
+      lastResult={status:'failed',error:error.message};
+      attempts.push({attempt,status:'failed',error:error.message,finished_at:new Date().toISOString()});
+    }
+  }
+  exchangeTestResults[sourceId]={...lastResult,attempts,tested_at:new Date().toISOString()};
+  const [refreshed,coverage]=await Promise.all([
+    api('/api/intelligence/sources?kind=dataset&enabled=true'),
+    api('/api/intelligence/source-coverage')
+  ]);
+  lastExchangeSources=refreshed.filter(item=>item.source_id.startsWith('exchange_'));
+  sourceCoverageById=Object.fromEntries((coverage.data||[]).map(item=>[item.source_id,item]));
+  sourceCoverageSummary=coverage.summary||{};
+  renderExchangeStatus();
+  loadRealtimeStatus();
+  toast(`${source.name}：${statusName[lastResult?.status]||lastResult?.status||'测试完成'}，已生成处理建议`);
+}
+async function retryExchangeFull(sourceId,button){
+  const source=lastExchangeSources.find(item=>item.source_id===sourceId);
+  if(!source)return;
+  button.disabled=true;
+  button.textContent='正在全量复核…';
+  try{
+    const result=await api('/api/intelligence/crawl/'+encodeURIComponent(sourceId)+'?full=true',{method:'POST'});
+    exchangeTestResults[sourceId]={...result,attempts:[{attempt:1,status:result.status,error:result.error||'',finished_at:new Date().toISOString()}],tested_at:new Date().toISOString()};
+    const [sources,coverage]=await Promise.all([
+      api('/api/intelligence/sources?kind=dataset&enabled=true'),
+      api('/api/intelligence/source-coverage')
+    ]);
+    lastExchangeSources=sources.filter(item=>item.source_id.startsWith('exchange_'));
+    sourceCoverageById=Object.fromEntries((coverage.data||[]).map(item=>[item.source_id,item]));
+    sourceCoverageSummary=coverage.summary||{};
+    renderExchangeStatus();
+    loadRealtimeStatus();
+    toast(`${source.name}：${result.status}，官网列表 ${result.advertised_total??'未提供'} / 去重商品 ${result.normalized_total??result.items_seen??0}`);
+  }catch(error){
+    toast(`${source.name} 全量复核失败：${error.message}`);
+    button.disabled=false;
+    button.textContent='全量修复并复核';
+  }
+}
+async function retryFailedExchanges(){
+  const failed=lastExchangeSources.filter(s=>exchangeLiveStatus(s).className==='failed');
+  for(const source of failed){
+    const button=document.querySelector(`[data-source-id="${CSS.escape(source.source_id)}"] button`);
+    if(button)await retryExchange(source.source_id,button);
+  }
+}
+
+async function loadOverviewOpportunities(){
+  const d=await api('/api/intelligence/opportunities?min_score=60&limit=4');
+  $('overview-opportunities').innerHTML=d.data.length?d.data.map(r=>`<article class="record">
+    <a class="record-title" href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>
+    <div class="record-meta">${esc(r.source_name)} · 机会分 ${num(r.score)} · ${dt(r.published_at)}</div>
+    <div class="record-summary">${esc(r.recommended_action||r.summary||'').slice(0,220)}</div>
+  </article>`).join(''):'<p class="muted">当前没有达到60分的机会，建议更新采购需求后重新计算榜单。</p>';
+}
+
+async function loadSources() {
+  const [rows,coverage]=await Promise.all([
+    api('/api/intelligence/sources?enabled=true'),
+    api('/api/intelligence/source-coverage')
+  ]);
+  sourceCoverageById=Object.fromEntries((coverage.data||[]).map(item=>[item.source_id,item]));
+  sourceCoverageSummary=coverage.summary||{};
+  $('source-time').textContent='更新 '+new Date().toLocaleTimeString('zh-CN',{hour12:false});
+  $('sources').innerHTML=rows.map(s=>{const coverage=sourceCoverageById[s.source_id];const coverageLabel=coverage?({verified:'完整可核验',partial:'全量缺失',link_incomplete:'详情缺失',unverifiable:'总数不可核'}[coverage.coverage_state]||coverage.coverage_state):'';return `<tr data-source-id="${esc(s.source_id)}">
+    <td><strong>${esc(s.name)}</strong><div class="source-mode"><span class="badge">${esc(collectionName[s.config?.collection_mode]||'结构化来源')}</span></div><details class="technical-detail"><summary>技术标识</summary>${esc(s.source_id)} · ${esc(s.adapter)}</details></td>
+    <td>${s.scope==='china'?'中国':'全球'} / ${esc(s.region||'未标注')}</td><td><span class="badge">${esc(kindName[s.kind]||s.kind)}</span></td>
+    <td><span class="badge ${esc(s.last_status)}">${esc(statusName[s.last_status]||s.last_status)}</span> <span class="badge ${esc(s.freshness.status)}">${esc(statusName[s.freshness.status]||s.freshness.status)}</span>${coverage?` <span class="badge ${coverage.coverage_state==='verified'?'fresh':'warning'}">${esc(coverageLabel)}</span>`:''}</td>
+    <td>${coverage?`规范 ${num(coverage.canonical_count)} / ${coverage.official_listing_rows!=null&&coverage.deduplicated_product_total!=null&&coverage.official_listing_rows!==coverage.deduplicated_product_total?`官网列表 ${num(coverage.official_listing_rows)} / 去重 ${num(coverage.deduplicated_product_total)}`:`官方 ${coverage.advertised_total==null?'—':num(coverage.advertised_total)}`}`:`${num(s.last_count)} 条`}${s.last_error?`<details class="technical-detail"><summary class="error-summary">查看失败详情</summary>${esc(s.last_error).slice(0,500)}</details>`:''}</td>
+    <td>${dt(s.last_success_at)}<div class="muted">计划每 ${num(s.interval_minutes)} 分钟</div></td>
+    <td><button class="secondary" onclick="runSource('${esc(s.source_id)}')">抓取 / 重连</button></td>
+  </tr>`}).join('');
+}
+
+function businessError(message){
+  const text=String(message||'');
+  if(text.includes('WinError 10013')) return '当前运行环境阻止了网络访问，本轮未更新；自动调度会继续重试。';
+  if(text.includes('SSL')||text.includes('CERTIFICATE')) return '来源网站证书校验失败，本轮数据未更新。';
+  if(text.includes('timed out')||text.includes('timeout')) return '来源响应超时，本轮数据未更新。';
+  if(text.includes('fetch failed')) return '来源暂时不可访问，本轮数据未更新。';
+  return text.slice(0,180);
+}
+
+async function loadAlerts() {
+  const rows=await api('/api/intelligence/alerts?status=open&limit=50');
+  const groups=new Map();
+  rows.forEach(a=>{
+    const key=`${a.source_id||''}|${businessError(a.message)}`;
+    if(!groups.has(key)) groups.set(key,{...a,count:0,ids:[]});
+    const group=groups.get(key); group.count+=1; group.ids.push(a.alert_id);
+  });
+  const grouped=[...groups.values()];
+  $('alert-summary').textContent=`${rows.length} 条 / ${grouped.length} 组`;
+  $('alerts').innerHTML=grouped.length?grouped.map(a=>`<div class="alert ${esc(a.severity)}">
+    <div class="card-head"><div class="alert-title">${esc(a.title)}</div>${a.count>1?`<span class="badge warning">同类 ${a.count} 条</span>`:''}</div>
+    <div>${esc(businessError(a.message))}</div>
+    <details class="technical-detail"><summary>原始技术信息</summary>${esc(a.message)}</details>
+    <div class="record-meta">最近出现 ${dt(a.last_seen_at)}</div>
+    <button class="secondary" onclick="ackAlert('${esc(a.alert_id)}')">确认这一条</button>
+  </div>`).join(''):'<p class="muted">当前没有未处理告警。</p>';
+}
+
+async function runSource(id) { toast('已开始抓取 '+id); try { const r=await api('/api/intelligence/crawl/'+encodeURIComponent(id),{method:'POST'}); toast(`${id}: ${r.status}，${r.items_seen||0} 条，新增 ${r.items_new||0}`); await refreshAll(); } catch(e){toast('抓取失败：'+e.message);} }
+async function runKind(kind) { toast('正在抓取 '+kind+' 来源，请稍候…'); try { const r=await api('/api/intelligence/crawl?kind='+kind,{method:'POST'}); const ok=r.results.filter(x=>x.status==='success').length; const failed=r.results.filter(x=>x.status==='failed').length; toast(`完成：成功 ${ok}，失败 ${failed}`); await refreshAll(); } catch(e){toast('批量抓取失败：'+e.message);} }
+async function checkFreshness() { await api('/api/intelligence/freshness/check',{method:'POST'}); await refreshAll(); }
+async function checkContacts(){
+  toast('正在核验联系方式格式与官方证据页可达性…');
+  try{
+    const r=await api('/api/intelligence/contacts/check',{method:'POST'});
+    toast(`已检查 ${r.targets} 个联系渠道、${r.pages} 个官方证据页`);
+    await Promise.all([loadAlerts(),loadOverview()]);
+  }catch(e){toast('联系方式检查失败：'+e.message);}
+}
+async function ackAlert(id) { await api('/api/intelligence/alerts/'+id+'/acknowledge',{method:'POST'}); await Promise.all([loadAlerts(),loadOverview()]); }
+
+function switchSection(section) {
+  activeSection=section;
+  document.querySelectorAll('.primary-nav button').forEach(b=>b.classList.remove('active'));
+  $('nav-'+section)?.classList.add('active');
+  $('overview-view').classList.toggle('active',section==='overview');
+  $('operations-monitor').classList.toggle('active',section==='operations');
+  $('workspace-view').classList.toggle('active',['discovery','business','industry','operations'].includes(section));
+  $('pricing-view').classList.toggle('active',section==='pricing');
+  if(section==='pricing'){
+    if(!$('price-frame').src) $('price-frame').src='/price-intelligence?embedded=1';
+    activeTab=null;
+    return;
+  }
+  if(sectionConfig[section]){
+    const config=sectionConfig[section];
+    $('section-title').textContent=config.title;
+    $('section-description').textContent=config.description;
+    document.querySelectorAll('.tabs button').forEach(button=>{
+      button.style.display=button.dataset.section===section?'inline-flex':'none';
+    });
+    switchTab(config.defaultTab);
+  }else{
+    activeTab=null;
+  }
+}
+
+function switchTab(tab) {
+  activeTab=tab;
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+  $('tab-'+tab)?.classList.add('active');
+  $('content-filters').style.display=['catalog','news'].includes(tab)?'flex':'none';
+  loadActive();
+}
+function loadActive(){
+  const loader={opportunities:loadOpportunities,leads:loadLeads,'exchange-search':loadExchangeSearch,catalog:loadCatalog,news:loadNews,briefing:loadBriefing,runs:loadRuns,snapshots:loadSnapshots}[activeTab];
+  return loader?loader():Promise.resolve();
+}
+
+function loadExchangeSearch() {
+  $('content').innerHTML=`<div class="search-panel">
+    <div class="search-panel-heading"><div><span class="section-kicker">跨交易所发现</span><strong>全国数据交易所实时检索</strong></div><span class="live-chip"><span class="status-dot"></span>可联网刷新</span></div>
+    <p class="muted">按疾病、模态、机构或数据主题查询。系统并发刷新支持定向检索的公开交易所，并保留本次来源快照。</p>
+    <div class="filters">
+      <input id="exchange-query" type="text" value="前列腺" placeholder="疾病、模态、机构或数据主题" onkeydown="if(event.key==='Enter')runExchangeSearch()">
+      <label class="check"><input id="exchange-high-quality" type="checkbox" checked> 高质量数据集</label>
+      <label class="check"><input id="exchange-force-refresh" type="checkbox" checked> 本次强制联网</label>
+      <button id="exchange-search-button" onclick="runExchangeSearch()">实时检索</button>
+    </div>
+    <div class="query-chips" aria-label="常用检索示例"><span>常用：</span><button onclick="setExchangeQuery('前列腺')">前列腺</button><button onclick="setExchangeQuery('肺癌影像')">肺癌影像</button><button onclick="setExchangeQuery('病理切片')">病理切片</button><button onclick="setExchangeQuery('真实世界数据')">真实世界数据</button></div>
+    <p class="muted">强制联网通常需要 5-15 秒。平台不绕过登录或付费访问；未检出不等于全国不存在。</p>
+  </div><div id="exchange-search-result"><p class="muted">输入主题后开始检索。智能体收到相同问题时也会自动调用这条工作流。</p></div>`;
+}
+
+function setExchangeQuery(value){ $('exchange-query').value=value; $('exchange-query').focus(); }
+
+async function runExchangeSearch() {
+  const query=$('exchange-query').value.trim();
+  if(!query){ toast('请填写要检索的疾病或数据主题'); return; }
+  const button=$('exchange-search-button'); button.disabled=true; button.textContent='正在检索…';
+  $('exchange-search-result').innerHTML='<div class="loading-panel" aria-live="polite"><div class="loading-copy"><span class="spinner"></span><div><strong>正在更新公开市场证据</strong><span>查询索引、刷新来源并核对更新时间</span></div></div><div class="skeleton-row"></div><div class="skeleton-row short"></div><div class="skeleton-row"></div></div>';
+  try {
+    const d=await api('/api/intelligence/exchange-search',{
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        query, high_quality:$('exchange-high-quality').checked,
+        refresh:true, force_refresh:$('exchange-force-refresh').checked, max_pages:3, limit:20
+      })
+    });
+    renderExchangeSearch(d);
+    await Promise.all([loadSources(),loadOverview()]);
+  } catch(e) {
+    $('exchange-search-result').innerHTML=`<div class="alert critical"><strong>检索失败</strong><div>${esc(e.message)}</div></div>`;
+  } finally {
+    button.disabled=false; button.textContent='实时检索';
+  }
+}
+
+let lastExchangeResults=[];
+let lastLeadsById={};
+function renderExchangeSearch(d) {
+  const conclusionName={
+    confirmed_high_quality_matches:'发现来源明确声明的高质量匹配',
+    subject_matches_quality_unconfirmed:'发现主题匹配，但高质量属性待核验',
+    subject_matches_found:'发现主题匹配',
+    broad_candidates_only:'仅发现宽泛候选',
+    status_candidates_only:'发现状态候选，但暂无当前可交易结果',
+    no_indexed_match:'当前索引和本次可检索来源未发现匹配'
+  };
+  const qualityName={claimed_high_quality:'来源声明“高质量”',quality_signals:'存在质量信号',unknown:'质量信息不足'};
+  const matchName={exact:'精确',strong:'强匹配',alias:'别名匹配',broad:'宽泛候选'};
+  const c=d.coverage;
+  lastExchangeResults=d.results||[];
+  const cards=d.results.length?d.results.map((r,index)=>`<article class="record">
+    <div class="tag-list"><span class="badge fresh">${esc((r.listing_verification||{}).label||'官方挂牌')}</span>${(r.listing_verification||{}).detail_live_verified?'<span class="badge fresh">官方详情接口已复核</span>':''}<span class="badge">${esc(matchName[r.match_level]||r.match_level)}</span><span class="badge">${esc(qualityName[r.quality_status]||r.quality_status)}</span></div>
+    <a class="record-title" href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>
+    <div class="record-meta">${esc(r.exchange_name)} · ${esc(r.provider||'供应方待核验')} · 抓取 ${dt(r.captured_at)}</div>
+    <div class="source-contact-line"><strong>来源旁联系：</strong>${r.contact?.primary_type==='seller'
+      ?`供应方直联 · ${esc(r.contact.phone||r.contact.email||'已公开')}`
+      :r.contact?.primary_type==='exchange'
+        ?`交易所业务咨询（非卖家直线） · ${esc(r.contact.phone||r.contact.email||'已公开')}`
+        :r.contact?.primary_type==='enterprise'
+          ?`企业/机构公开总机（非商品负责人） · ${esc(r.contact.phone||r.contact.email||'已公开')}`
+        :'暂无经官方核验的公开联系方式'}</div>
+    <div class="record-summary">${esc(r.description||'').slice(0,420)}</div>
+    ${r.price&&r.price.display?`<div class="opportunity-action">公开价格：${r.price.amount?'¥'+num(r.price.amount):esc(r.price.display)}${r.price.negotiable?' · 可议价':''}<div class="record-meta">${esc(r.price.purchase_pattern||'')} ${esc(r.price.benchmark_note||'')}</div></div>`:''}
+    ${renderContact(r.contact,r.source_url)}
+    <div class="record-actions"><a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">打开交易所单产品详情页 →</a><button class="secondary" onclick="addLeadFromExchange(${index})">一键创建跟进客户</button></div>
+    <div class="record-meta">匹配词：${esc((r.matched_terms||[]).join('、')||'—')} · 来源证据分 ${num(r.evidence_score)}</div>
+  </article>`).join(''):'<div class="alert warning">没有可展示的匹配记录。请查看下方覆盖率；这不能证明全国不存在。</div>';
+  const candidateName={prelisted:'预挂牌',inactive:'暂失效 / 已下架',availability_unconfirmed:'可交易状态未确认',detail_unverified:'详情待验证',policy_excluded:'证据待补'};
+  const candidateCards=(d.status_candidates||[]).length?`<details class="record" open><summary><strong>状态候选 ${num(d.status_candidates.length)} 条</strong> <span class="muted">不作为当前在售结果</span></summary>
+    ${(d.status_candidates||[]).map(r=>`<div class="opportunity-action"><div class="tag-list"><span class="badge warning">${esc(candidateName[r.candidate_status]||r.candidate_status_label)}</span><span class="badge">${esc(matchName[r.match_level]||r.match_level)}</span></div><a href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><div class="record-meta">${esc(r.exchange_name||'交易所待核验')} · ${esc(r.provider||'供应方待核验')} · ${esc(r.candidate_status_label||'')}</div></div>`).join('')}
+  </details>`:'';
+  const outcomes=(d.refresh.source_results||[]).map(r=>`<span class="badge ${esc(r.status)}" title="${esc((r.search_terms||[]).join('、')+(r.error?' · '+r.error:''))}">${esc(r.source_name)} ${esc(statusName[r.status]||r.status)}</span>`).join('');
+  const refreshLabel=d.refresh.cache_hit?'复用6小时缓存':(d.refresh.executed?'已执行当前检索':'仅查询现有索引');
+  const confidence=Number(d.query.understanding_confidence||0);
+  $('exchange-search-result').innerHTML=`<div class="card-head"><div><strong>${esc(conclusionName[d.conclusion]||d.conclusion)}</strong><div class="record-meta">理解为 ${esc(d.query.subject)} · 置信度 ${confidence?Math.round(confidence*100)+'%':'待确认'} · 完成 ${dt(d.finished_at)}</div></div><span class="badge ${d.refresh.cache_hit?'warning':'fresh'}">${refreshLabel}</span></div>
+  <div class="alert"><strong>本次检索理解</strong>：联网使用 ${esc((d.query.remote_terms||[]).join('、')||'—')}；本地索引扩展为 ${esc((d.query.expanded_terms||[]).slice(0,14).join('、')||'—')}。${(d.query.understanding_warnings||[]).length?`<div class="record-meta">${esc(d.query.understanding_warnings.join('；'))}</div>`:''}</div>
+  <div class="coverage">
+    <div><span class="muted">登记交易所</span><strong>${num(c.registered_exchanges)}</strong></div>
+    <div><span class="muted">索引可检索</span><strong>${num(c.searchable_exchanges)}</strong></div>
+    <div><span class="muted">本次成功</span><strong>${num(c.successful_now)}</strong></div>
+    <div><span class="muted">本次失败</span><strong>${num(c.failed_now)}</strong></div>
+    <div><span class="muted">主题匹配</span><strong>${num(d.counts.specific_matches)}</strong></div>
+  </div>
+  <div class="alert"><strong>详情页级严格口径</strong>：主结果只展示可直达、带稳定产品 ID 且当前未标记失效的交易所单产品详情页；预挂牌、暂失效和详情待验证记录保留在“状态候选”，但不冒充在售产品。</div>
+  <div class="tag-list">${outcomes}</div>${cards}${candidateCards}
+  <div class="footer-note">公开索引覆盖率 ${num(c.operational_coverage_percent)}%；${num(c.keyword_search_exchanges)} 个来源支持服务端关键词检索，${num(c.catalog_index_exchanges)} 个完整目录来源由调度器维护，本次复用其中 ${num(c.fresh_catalog_skipped)} 个新鲜索引；另有 ${num(c.indexed_only_exchanges)} 个旧版来源使用最近索引、${num(c.portal_only_exchanges)} 个仅监测入口暂不能结构化检索。${esc(d.limitations.join(' '))}</div>`;
+}
+
+async function addLeadFromExchange(index){
+  const item=lastExchangeResults[index];
+  if(!item)return;
+  try{
+    const lead=await api('/api/intelligence/leads/from-catalog/'+encodeURIComponent(item.id),{method:'POST'});
+    toast('已创建跟进：'+lead.title);
+  }catch(e){toast('创建跟进失败：'+e.message);}
+}
+
+let activeOpportunityDimension='overall';
+let opportunitySearchQuery='';
+let opportunityIncludeRaw=false;
+let opportunityOffset=0;
+let opportunityTotal=0;
+let opportunityLoading=false;
+let opportunityObserver=null;
+async function setOpportunityDimension(dimension){
+  activeOpportunityDimension=dimension;
+  await loadOpportunities(true);
+}
+async function runOpportunitySemanticSearch(){
+  opportunitySearchQuery=$('opportunity-query')?.value.trim()||'';
+  if(!opportunitySearchQuery){toast('请用一句话描述要找的机会');return;}
+  await loadOpportunities(true);
+}
+async function clearOpportunitySearch(){
+  opportunitySearchQuery='';
+  await loadOpportunities(true);
+}
+async function toggleOpportunityRaw(checked){
+  opportunityIncludeRaw=Boolean(checked);
+  await loadOpportunities(true);
+}
+async function fetchOpportunityPage(offset=0) {
+  if(opportunitySearchQuery){
+    return api('/api/intelligence/opportunities/search',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({query:opportunitySearchQuery,dimension:activeOpportunityDimension,offset,limit:100,use_ai:true,include_raw:opportunityIncludeRaw})
+    });
+  }
+  return api('/api/intelligence/opportunities?min_score=0&limit=100&offset='+offset+'&include_raw='+opportunityIncludeRaw+'&dimension='+encodeURIComponent(activeOpportunityDimension));
+}
+function opportunityRow(r,index){
+  const typeName={benchmark_product:'对标产品',buyer_signal:'买方需求',policy_window:'政策窗口',industry_signal:'产业信号'};
+  return `<tr><td><div class="rank-number"><strong>#${index+1}</strong><span class="score">${num(r.rank_score)}</span><span class="badge">${esc(typeName[r.opportunity_type]||r.opportunity_type)}</span></div></td><td><a class="record-title" href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><div class="record-meta">${esc(r.buyer||r.provider||'主体待核验')} ${r.budget_amount?'· 预算 ¥'+num(r.budget_amount):''}</div><div class="record-summary">${esc(r.summary||'暂无干净摘要').slice(0,360)}</div><div class="tag-list">${(r.matched_keywords||[]).slice(0,8).map(t=>`<span class="badge">${esc(t)}</span>`).join('')}</div></td><td>${esc(r.source_name)}<div class="record-meta">${dt(r.published_at)}</div>${r.deadline?`<div class="record-meta">截止 ${esc(r.deadline)}</div>`:''}</td><td><div class="rank-reason"><span class="badge">当前维度 ${num(r.rank_score)}</span><span class="badge">原综合 ${num(r.score)}</span><span class="badge">战略 ${num(r.strategic_fit_score)}</span><span class="badge">商务 ${num(r.commercial_signal_score)}</span><span class="badge">时效 ${num(r.freshness_score)}</span><span class="badge">语义 ${num(r.semantic_score)}</span></div><div class="record-meta">可信 ${num(r.confidence_score)} · 证据完整 ${num(r.evidence_completeness)}</div></td><td><div class="opportunity-action">${esc(r.recommended_action)}</div><button class="secondary" style="margin-top:7px" onclick="addLeadFromOpportunity('${esc(r.id)}')">加入跟进</button></td></tr>`;
+}
+function updateOpportunityLoadState(){
+  const label=$('opportunity-loaded-count');
+  if(label) label.textContent=`已展示 ${num(opportunityOffset)} / ${num(opportunityTotal)} 条`;
+  const button=$('opportunity-load-more');
+  if(button){
+    const done=opportunityOffset>=opportunityTotal;
+    button.disabled=done||opportunityLoading;
+    button.textContent=done?'已浏览到候选池末尾':(opportunityLoading?'正在读取下一批…':'继续加载下一 100 条');
+  }
+}
+function watchOpportunityEnd(){
+  if(opportunityObserver) opportunityObserver.disconnect();
+  const sentinel=$('opportunity-scroll-sentinel');
+  if(!sentinel||!('IntersectionObserver' in window)) return;
+  opportunityObserver=new IntersectionObserver(entries=>{
+    if(entries[0]?.isIntersecting) loadMoreOpportunities();
+  },{rootMargin:'240px 0px'});
+  opportunityObserver.observe(sentinel);
+}
+async function loadMoreOpportunities(){
+  if(opportunityLoading||opportunityOffset>=opportunityTotal) return;
+  opportunityLoading=true;
+  updateOpportunityLoadState();
+  try{
+    const d=await fetchOpportunityPage(opportunityOffset);
+    const rows=d.data||[];
+    $('opportunity-rows')?.insertAdjacentHTML('beforeend',rows.map((r,index)=>opportunityRow(r,opportunityOffset+index)).join(''));
+    opportunityOffset+=rows.length;
+    opportunityTotal=d.total||opportunityTotal;
+  }catch(error){
+    toast('继续加载失败：'+error.message);
+  }finally{
+    opportunityLoading=false;
+    updateOpportunityLoadState();
+  }
+}
+async function loadOpportunities(reset=true) {
+  if(opportunityObserver) opportunityObserver.disconnect();
+  opportunityLoading=true;
+  const d=await fetchOpportunityPage(0);
+  opportunityOffset=(d.data||[]).length;
+  opportunityTotal=d.total||0;
+  opportunityLoading=false;
+  const dimensions=Object.entries(d.dimensions||{}).map(([key,value])=>`<button class="${activeOpportunityDimension===key?'active':''}" onclick="setOpportunityDimension('${esc(key)}')" title="${esc(value.description)}">${esc(value.label)}</button>`).join('');
+  const aiStatus=d.ai?`${d.ai.used?'DeepSeek 已解析':'规则解析'}${d.ai.cache_hit?' · 已复用，不重复扣费':''}`:'未启用语义检索';
+  const intent=d.intent?`<div class="intent-panel"><strong>检索理解：</strong>${esc(d.intent.subject||opportunitySearchQuery)} · 核心词 ${esc((d.intent.keywords||[]).join('、')||'—')} · ${esc(aiStatus)}</div>`:'';
+  $('content').innerHTML=`<div class="opportunity-search">
+    <div class="opportunity-search-row"><input id="opportunity-query" value="${esc(opportunitySearchQuery)}" placeholder="例如：找华东地区一月内截止、预算较高的医疗影像AI采购需求" onkeydown="if(event.key==='Enter')runOpportunitySemanticSearch()"><button onclick="runOpportunitySemanticSearch()">AI 语义搜索</button>${opportunitySearchQuery?'<button class="secondary" onclick="clearOpportunitySearch()">清除搜索</button>':''}<label class="check"><input id="opportunity-include-raw" type="checkbox" ${opportunityIncludeRaw?'checked':''} onchange="toggleOpportunityRaw(this.checked)"> 包含低相关原始候选</label><button class="secondary" onclick="refreshOpportunities()">重算候选池</button></div>
+    <div class="rank-tabs" aria-label="商务机会排行维度">${dimensions}</div>${intent}
+    <p class="muted">候选池匹配 ${num(d.total)} 条；先给出“${esc((d.dimensions||{})[activeOpportunityDimension]?.label||'综合商务价值')}”Top 100，继续向下滚动会按 100 条加载直到刷完整个候选池。${opportunityIncludeRaw?'当前包含被规则降级的低相关原始记录，便于完整审计。':'默认仅隐藏明确的物业、保洁、防水等非本业务记录；打开“包含低相关原始候选”即可完整复核。'}</p>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th>名次 / 维度分</th><th>机会</th><th>来源 / 时间</th><th>证据与分项</th><th>建议动作</th></tr></thead><tbody id="opportunity-rows">${(d.data||[]).map((r,index)=>opportunityRow(r,index)).join('')||'<tr><td colspan="5"><div class="alert warning">当前维度和语义条件下没有可执行机会，请放宽地区、预算或截止时间。</div></td></tr>'}</tbody></table></div>
+  <div id="opportunity-scroll-sentinel" class="detail-pager"><span id="opportunity-loaded-count"></span><button id="opportunity-load-more" class="secondary" onclick="loadMoreOpportunities()">继续加载下一 100 条</button></div>`;
+  updateOpportunityLoadState();
+  watchOpportunityEnd();
+}
+async function refreshOpportunities(){ toast('正在重新计算医疗商务机会榜单…'); const r=await api('/api/intelligence/opportunities/refresh',{method:'POST'}); toast(`榜单已更新：${r.candidates} 条候选，最高 ${r.top_score} 分`); await Promise.all([loadOpportunities(),loadOverview()]); }
+
+const leadStatus={new:'新线索',qualified:'已核验',contacted:'已联系',proposal:'方案/报价',won:'已成交',lost:'已失单',paused:'暂缓'};
+async function addLeadFromOpportunity(id){
+  try { const lead=await api('/api/intelligence/leads/from-opportunity/'+encodeURIComponent(id),{method:'POST'}); toast('已加入跟进：'+lead.title); }
+  catch(e){ toast('加入失败：'+e.message); }
+}
+async function updateLead(id, patch){
+  try { await api('/api/intelligence/leads/'+encodeURIComponent(id),{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(patch)}); toast('跟进信息已保存'); await loadLeads(); }
+  catch(e){ toast('保存失败：'+e.message); }
+}
+async function addLeadActivity(id){
+  const content=prompt('填写本次沟通、核验结果或下一步：'); if(!content)return;
+  await api('/api/intelligence/leads/'+encodeURIComponent(id)+'/activities',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({activity_type:'follow_up',content})});
+  toast('跟进记录已保存'); await loadLeads();
+}
+async function createManualLead(){
+  const title=$('new-lead-title').value.trim(); if(!title){toast('请填写线索标题');return;}
+  const payload={title,buyer:$('new-lead-buyer').value.trim(),owner:$('new-lead-owner').value.trim(),priority:'medium',next_action:'核验需求并建立首次联系'};
+  await api('/api/intelligence/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  toast('手工线索已建立'); await loadLeads();
+}
+function openPriceObservation(id){
+  const lead=lastLeadsById[id]; if(!lead)return;
+  $('price-lead-id').value=id;
+  $('price-dialog-title').textContent='记录询价 / 成交 · '+lead.title;
+  $('price-counterparty').value=lead.provider||lead.buyer||'';
+  $('price-evidence-url').value=lead.source_url||'';
+  $('price-quote-date').value=new Date().toISOString().slice(0,10);
+  $('price-amount').value='';
+  $('price-quantity').value='';
+  $('price-notes').value='';
+  $('price-dialog').showModal();
+}
+async function savePriceObservation(event){
+  event.preventDefault();
+  const id=$('price-lead-id').value;
+  const payload={
+    observation_type:$('price-observation-type').value,
+    counterparty:$('price-counterparty').value.trim(),
+    price_amount:Number($('price-amount').value),
+    quantity:Number($('price-quantity').value),
+    unit:$('price-unit').value,
+    quote_date:$('price-quote-date').value,
+    valid_until:$('price-valid-until').value||null,
+    evidence_url:$('price-evidence-url').value.trim(),
+    verification_status:$('price-verification').value,
+    tax_included:$('price-tax').checked,
+    annotation_included:$('price-annotation').checked,
+    notes:$('price-notes').value.trim()
+  };
+  try{
+    const saved=await api('/api/intelligence/leads/'+encodeURIComponent(id)+'/price-observations',{
+      method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
+    });
+    $('price-dialog').close();
+    toast(`已入价格库：${num(saved.unit_price)} ${saved.currency}/${unitName[saved.unit]||saved.unit}`);
+    await loadLeads();
+  }catch(e){toast('价格记录失败：'+e.message);}
+}
+const unitName={case:'例',patient:'患者',record:'条',image:'张',study:'检查',slide:'切片',dataset:'数据集',specialty:'专科',year:'年',api_call:'次',hour:'小时'};
+const observationName={inquiry_quote:'卖方询价',counter_offer:'我方还价',transaction:'实际成交'};
+async function loadLeads(){
+  const [d,prices]=await Promise.all([
+    api('/api/intelligence/leads'),
+    api('/api/intelligence/price-observations?limit=200')
+  ]);
+  lastLeadsById=Object.fromEntries(d.data.map(item=>[item.lead_id,item]));
+  const recentByLead={};
+  (prices.data||[]).forEach(item=>{if(!recentByLead[item.lead_id])recentByLead[item.lead_id]=item;});
+  const stat=Object.entries(leadStatus).map(([key,label])=>`<span class="badge">${label} ${num((d.stats||{})[key]||0)}</span>`).join(' ');
+  $('content').innerHTML=`<div class="card-head"><div><strong>客户跟进工作台</strong><div class="tag-list">${stat}</div></div><a href="/api/intelligence/leads-export.csv"><button class="secondary">导出 Excel/CSV</button></a></div>
+  <div class="alert"><strong>真实询价价格库：${num(prices.total||0)} 条</strong>　总价、数量和报价单位同时保存，系统自动计算每例/每条单价；企业总机、交易所业务电话与商品负责人保持独立口径。</div>
+  <div class="filters"><input id="new-lead-title" placeholder="手工线索标题"><input id="new-lead-buyer" placeholder="采购方/客户"><input id="new-lead-owner" placeholder="负责人"><button onclick="createManualLead()">新建线索</button></div>
+  <div class="table-wrap"><table><thead><tr><th>优先级 / 阶段</th><th>客户与项目</th><th>预算 / 截止</th><th>负责人</th><th>下一步</th><th>操作</th></tr></thead><tbody>${d.data.map(r=>`<tr>
+    <td><span class="badge">${esc(r.priority)}</span><div><select onchange="updateLead('${esc(r.lead_id)}',{status:this.value})">${Object.entries(leadStatus).map(([k,v])=>`<option value="${k}" ${r.status===k?'selected':''}>${v}</option>`).join('')}</select></div></td>
+    <td><a class="record-title" href="${esc(r.source_url||'#')}" target="_blank">${esc(r.title)}</a><div class="record-meta">${esc(r.buyer||r.provider||'待核验客户')}</div><div>${esc(r.contact_name||'')} ${esc(r.contact_phone||'')}</div></td>
+    <td>${r.budget_amount?'¥'+num(r.budget_amount):'待核验'}<div class="record-meta">${r.deadline?'截止 '+esc(r.deadline):'无明确截止日期'}</div></td>
+    <td><input value="${esc(r.owner||'')}" placeholder="负责人" onchange="updateLead('${esc(r.lead_id)}',{owner:this.value})"></td>
+    <td><div>${esc(r.next_action||'待制定')}</div><div class="record-meta">${dt(r.next_action_at)}</div><div class="record-summary">${esc(r.notes||'').slice(0,160)}</div></td>
+    <td><button class="secondary" onclick="addLeadActivity('${esc(r.lead_id)}')">记跟进</button><button class="secondary" style="margin-top:6px" onclick="openPriceObservation('${esc(r.lead_id)}')">记录询价/成交</button>${recentByLead[r.lead_id]?`<div class="record-meta">最近 <span class="price-chip">${num(recentByLead[r.lead_id].unit_price)} / ${esc(unitName[recentByLead[r.lead_id].unit]||recentByLead[r.lead_id].unit)}</span></div>`:''}</td>
+  </tr>`).join('')}</tbody></table></div>`;
+  if(prices.data?.length){
+    $('content').innerHTML+=`<div class="card-head" style="margin-top:22px"><div><strong>询价 / 成交明细</strong><div class="record-meta">内部证据默认不公开，对外报价前可在价格情报中复核可比口径。</div></div></div>
+    <div class="table-wrap"><table><thead><tr><th>类型 / 日期</th><th>商品与对手方</th><th>总价与数量</th><th>归一单价</th><th>证据</th></tr></thead><tbody>${prices.data.map(p=>`<tr><td><span class="badge">${esc(observationName[p.observation_type]||p.observation_type)}</span><div class="record-meta">${esc(p.quote_date)}</div></td><td>${esc(p.lead_title)}<div class="record-meta">${esc(p.counterparty||p.provider||'')}</div></td><td>${num(p.price_amount)} ${esc(p.currency)}<div class="record-meta">${num(p.quantity)} ${esc(unitName[p.unit]||p.unit)}</div></td><td><span class="price-chip">${num(p.unit_price)} ${esc(p.currency)}/${esc(unitName[p.unit]||p.unit)}</span></td><td>${p.evidence_url?`<a href="${esc(p.evidence_url)}" target="_blank" rel="noopener noreferrer">证据页 →</a>`:'内部沟通记录'}<div class="record-meta">${esc(p.verification_status)}</div></td></tr>`).join('')}</tbody></table></div>`;
+  }
+}
+
+function catalogQuery(page){
+  const q=new URLSearchParams({page:String(page),page_size:'50',include_unusable:String(catalogIncludeUnusable)});
+  if($('keyword').value)q.set('keyword',$('keyword').value);
+  if($('scope').value)q.set('scope',$('scope').value);
+  return q;
+}
+function observeCatalogSentinel(){
+  catalogObserver?.disconnect();
+  const sentinel=$('catalog-scroll-sentinel');
+  if(!sentinel||catalogLoaded>=catalogTotal)return;
+  catalogObserver=new IntersectionObserver(entries=>{
+    if(entries.some(entry=>entry.isIntersecting))loadMoreCatalog();
+  },{rootMargin:'420px 0px'});
+  catalogObserver.observe(sentinel);
+}
+function updateCatalogProgress(){
+  const count=$('catalog-loaded-count');
+  if(count)count.textContent=`已显示 ${num(catalogLoaded)} / ${num(catalogTotal)} 条`;
+  const button=$('catalog-load-more');
+  if(button){
+    button.disabled=catalogLoading||catalogLoaded>=catalogTotal;
+    button.textContent=catalogLoading?'正在读取…':catalogLoaded>=catalogTotal?'已浏览完全部结果':'继续加载 50 条';
+  }
+}
+async function loadCatalog(){
+  catalogObserver?.disconnect();
+  catalogPage=1;catalogLoaded=0;catalogTotal=0;catalogRawTotal=0;
+  const d=await api('/api/intelligence/catalog?'+catalogQuery(1));
+  catalogTotal=d.total;catalogRawTotal=d.raw_total;catalogLoaded=d.data.length;
+  $('content').innerHTML=`<div class="catalog-toolbar"><div><strong>${catalogIncludeUnusable?'原始审计目录':'可用数据产品目录'}</strong><div class="record-meta">可用 ${num(d.usable_total)} · 原始收录 ${num(d.raw_total)} · 已隔离 ${num(d.excluded_total)}。向下滚动会持续加载，直到全部浏览完成。</div></div><div class="actions"><label><input type="checkbox" ${catalogIncludeUnusable?'checked':''} onchange="toggleCatalogUnusable(this.checked)"> 显示待核验/无效原始记录</label></div></div>
+  <div id="catalog-records" class="catalog-records">${d.data.map(recordCard).join('')||'<div class="alert">当前条件下没有合格的可用详情记录。可打开“显示待核验/无效原始记录”核查被隔离原因。</div>'}</div>
+  <div id="catalog-scroll-sentinel" class="catalog-sentinel"></div>
+  <div class="catalog-load-footer"><span id="catalog-loaded-count" class="muted"></span><button id="catalog-load-more" class="secondary" onclick="loadMoreCatalog()">继续加载 50 条</button></div>`;
+  updateCatalogProgress();observeCatalogSentinel();
+}
+async function loadMoreCatalog(){
+  if(catalogLoading||catalogLoaded>=catalogTotal)return;
+  catalogLoading=true;updateCatalogProgress();
+  try{
+    const nextPage=catalogPage+1;
+    const d=await api('/api/intelligence/catalog?'+catalogQuery(nextPage));
+    $('catalog-records').insertAdjacentHTML('beforeend',d.data.map(recordCard).join(''));
+    catalogPage=nextPage;catalogLoaded+=d.data.length;catalogTotal=d.total;
+  }catch(error){toast('继续读取目录失败：'+error.message);}
+  finally{catalogLoading=false;updateCatalogProgress();observeCatalogSentinel();}
+}
+function toggleCatalogUnusable(checked){
+  catalogIncludeUnusable=Boolean(checked);
+  return loadCatalog();
+}
+let activeNewsTheme='';
+let newsScrollFrame=0;
+let newsManualPauseUntil=0;
+function newsItemCard(r){
+  const sourceNames=[r.source_name,r.publisher].filter((value,index,array)=>value&&array.indexOf(value)===index);
+  const aiSummary=['deepseek','deepseek_cached'].includes(r.summary_method);
+  const published=r.published_at
+    ?`<strong>发布时间</strong><span>${dt(r.published_at)}</span>`
+    :`<strong class="unknown-time">发布时间未公开</strong><span>不以抓取时间代替</span>`;
+  return `<article class="intel-news-item">
+    <div class="intel-news-source">
+      <span class="badge fresh">${esc(r.trust_label)}</span>
+      <strong>${esc(sourceNames.join(' / ')||'来源待核验')}</strong>
+      <span>${esc(r.scope==='global'?'全球':'国内')} · ${esc(r.theme)}</span>
+    </div>
+    <div class="intel-news-body">
+      <h3><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></h3>
+      <p class="intel-news-takeaway"><strong>${aiSummary?'AI 要点':'智能提要'}：</strong>${esc(r.takeaway)}</p>
+      <div class="tag-list">${(r.matched_terms||[]).slice(0,5).map(t=>`<span class="badge">${esc(t)}</span>`).join('')}</div>
+    </div>
+    <div class="intel-news-time">
+      ${published}
+      <span>抓取于 ${dt(r.captured_at)}</span>
+      <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">查看可信原文</a>
+    </div>
+  </article>`;
+}
+function toggleNewsPause(){
+  const win=$('intel-stream-window'),button=$('news-pause-button'); if(!win||!button)return;
+  const paused=win.classList.toggle('is-paused');
+  button.textContent=paused?'继续滚动':'暂停滚动';
+  button.setAttribute('aria-pressed',String(paused));
+}
+function scrollNewsBy(direction){
+  const win=$('intel-stream-window');if(!win)return;
+  newsManualPauseUntil=Date.now()+3200;
+  win.scrollBy({top:direction*Math.max(240,win.clientHeight*.72),behavior:'smooth'});
+}
+async function refreshIndustryNews(button){
+  if(button){button.disabled=true;button.textContent='正在抓取全部新闻源…';}
+  lastIndustryRefresh={status:'running',started_at:new Date().toISOString()};
+  try{
+    const result=await api('/api/intelligence/crawl?kind=news',{method:'POST'});
+    const rows=result.results||[];
+    const success=rows.filter(x=>x.status==='success').length;
+    const empty=rows.filter(x=>x.status==='empty').length;
+    const failed=rows.filter(x=>x.status==='failed').length;
+    lastIndustryRefresh={status:failed?'warning':'success',success,empty,failed,finished_at:new Date().toISOString()};
+    if(activeTab==='briefing')await loadBriefing();else await loadNews();
+    await Promise.all([loadOverview(),loadAlerts()]);
+  }catch(error){
+    lastIndustryRefresh={status:'failed',error:error.message,finished_at:new Date().toISOString()};
+    if(activeTab==='briefing')await loadBriefing();else await loadNews();
+  }
+}
+function startNewsAutoScroll(){
+  cancelAnimationFrame(newsScrollFrame);
+  const win=$('intel-stream-window');
+  if(!win)return;
+  const group=win.querySelector('.intel-stream-group');
+  let previous=performance.now();
+  let position=win.scrollTop;
+  win.addEventListener('wheel',()=>{
+    newsManualPauseUntil=Date.now()+2600;
+    position=win.scrollTop;
+  },{passive:true});
+  const step=now=>{
+    const delta=Math.min(40,now-previous);
+    previous=now;
+    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const paused=win.classList.contains('is-paused')||win.matches(':hover')||win.matches(':focus-within')||Date.now()<newsManualPauseUntil;
+    if(!reduced&&!paused){
+      position+=delta*.06;
+      win.scrollTop=position;
+      const resetAt=group?.scrollHeight||0;
+      if(resetAt&&win.scrollTop>=resetAt){
+        position-=resetAt;
+        win.scrollTop=position;
+      }
+    }else{
+      position=win.scrollTop;
+    }
+    newsScrollFrame=requestAnimationFrame(step);
+  };
+  newsScrollFrame=requestAnimationFrame(step);
+}
+async function setNewsTheme(theme){
+  activeNewsTheme=theme||'';
+  if(activeTab==='briefing')await loadBriefing();else await loadNews();
+}
+function renderIndustryFeed(d,{briefing=false,recommendations=[]}={}){
+  const aiStatusName={generated:'本次已生成AI要点',cached:'使用已缓存AI要点',fallback:'AI不可用，已降级提要',not_requested:'未调用AI'};
+  const themeButtons=['',...(d.themes||[])].map(theme=>`<button class="${activeNewsTheme===theme?'active':''}" data-news-theme="${esc(theme)}" onclick="setNewsTheme(this.dataset.newsTheme)">${esc(theme||'全部主题')}</button>`).join('');
+  const refreshSummary=lastIndustryRefresh?.status==='running'
+    ?'<div class="news-refresh-result">正在连接全部产业新闻来源并保存原始快照…</div>'
+    :lastIndustryRefresh
+      ?`<div class="news-refresh-result"><strong>${lastIndustryRefresh.status==='failed'?'实时抓取失败':'最近一次实时抓取'}</strong>：${lastIndustryRefresh.status==='failed'?esc(businessError(lastIndustryRefresh.error)): `成功 ${num(lastIndustryRefresh.success)} · 0结果 ${num(lastIndustryRefresh.empty)} · 失败 ${num(lastIndustryRefresh.failed)}`} · ${dt(lastIndustryRefresh.finished_at)} ${lastIndustryRefresh.failed?'<button class="secondary" onclick="switchSection(\'operations\')">查看数据运营告警</button>':''}</div>`
+      :'';
+  if(!d.data.length){
+    $('content').innerHTML=`<div class="intel-stream"><div class="intel-stream-head"><div><h2>数据交易行业实时情报</h2><p>当前筛选条件下没有可信来源信息，请扩大时间范围或立即联网抓取。</p></div><button onclick="refreshIndustryNews(this)">实时抓取资讯</button></div>${refreshSummary}</div>`;
+    return;
+  }
+  const cards=d.data.map(newsItemCard).join('');
+  const duration=Math.max(42,d.data.length*8);
+  const notes=briefing&&recommendations.length?`<div class="intel-brief-notes">${recommendations.slice(0,4).map(x=>`<div class="alert">${esc(x)}</div>`).join('')}</div>`:'';
+  $('content').innerHTML=`<section class="intel-stream">
+    <div class="intel-stream-head">
+      <div><h2>${briefing?'数据交易咨询速览':'数据交易行业实时情报'}</h2><p>覆盖交易市场、数据资产化、流通合规、可信技术、AI数据供给和采购合作。移开鼠标自动滚动；悬停暂停，也可用滚轮或上下按钮浏览。</p></div>
+      <div class="intel-stream-state">
+        <span class="badge fresh">${num(d.count)} 条可信信息</span>
+        <span class="badge">${esc(aiStatusName[d.ai.status]||d.ai.status)}</span>
+        <button onclick="refreshIndustryNews(this)">实时抓取资讯</button>
+        <button class="secondary" onclick="scrollNewsBy(-1)" aria-label="查看上一组情报">↑ 上一组</button>
+        <button class="secondary" onclick="scrollNewsBy(1)" aria-label="查看下一组情报">↓ 下一组</button>
+        <button id="news-pause-button" class="secondary" aria-pressed="false" onclick="toggleNewsPause()">暂停滚动</button>
+      </div>
+    </div>
+    ${refreshSummary}
+    <div class="intel-stream-controls" aria-label="行业情报主题">${themeButtons}</div>
+    <div id="intel-stream-window" class="intel-stream-window" aria-label="滚动行业情报，悬停暂停">
+      <div class="intel-stream-track" style="--feed-duration:${duration}s">
+        <div class="intel-stream-group">${cards}</div>
+        <div class="intel-stream-group" aria-hidden="true" inert>${cards}</div>
+      </div>
+    </div>
+  </section>${notes}`;
+  startNewsAutoScroll();
+}
+async function getIndustryFeed(){
+  const q=new URLSearchParams({limit:'50',ai:'true',hours:$('hours').value||'168'});
+  if($('keyword').value)q.set('keyword',$('keyword').value);
+  if($('scope').value)q.set('scope',$('scope').value);
+  if(activeNewsTheme)q.set('theme',activeNewsTheme);
+  return api('/api/intelligence/news-feed?'+q);
+}
+async function loadNews(){ renderIndustryFeed(await getIndustryFeed()); }
+function recordCard(r){
+  const quarantined=r.catalog_quality_status==='quarantined';
+  const tags=(r.tags||[]).filter(t=>String(t).toLowerCase()!=='unknown').slice(0,8).map(t=>`<span class="badge">${esc(t)}</span>`).join('');
+  const title=quarantined
+    ?`<strong class="record-title">${esc(r.title||'未命名记录')}</strong>`
+    :`<a class="record-title" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>`;
+  const quality=quarantined?`<div class="alert"><strong>已隔离，不作为可用挂牌产品</strong>：${esc((r.catalog_quality_reasons||['字段或链接不完整']).join('；'))}</div>`:'';
+  return `<article class="record catalog-record ${quarantined?'quarantined':''}">${title}<div class="record-meta">${esc(r.source_name)} · ${esc(r.provider||r.publisher||(quarantined?'供应方未解析':'供应方待核验'))} · ${dt(r.source_updated_at||r.published_at||r.captured_at)}</div>${r.description||r.summary?`<div class="record-summary">${esc(r.description||r.summary).slice(0,500)}</div>`:''}${quality}<div class="tag-list">${tags}${quarantined?'<span class="badge warning">字段待核验</span>':''}</div></article>`;
+}
+
+async function loadBriefing(){
+  const hours=$('hours').value||'168';
+  const [feed,brief]=await Promise.all([getIndustryFeed(),api('/api/intelligence/briefing?hours='+encodeURIComponent(hours))]);
+  renderIndustryFeed(feed,{briefing:true,recommendations:brief.recommendations||[]});
+}
+async function loadRuns(){ const rows=await api('/api/intelligence/runs?limit=100'); $('content').innerHTML=`<div class="table-wrap"><table><thead><tr><th>时间</th><th>来源</th><th>状态</th><th>结果</th><th>耗时</th><th>快照</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${dt(r.started_at)}</td><td>${esc(r.source_name)}</td><td><span class="badge ${esc(r.status)}">${esc(statusName[r.status]||r.status)}</span></td><td>${num(r.items_seen)} / 新增 ${num(r.items_new)} / 更新 ${num(r.items_updated)}</td><td>${num(r.duration_ms)} ms</td><td>${esc(r.snapshot_id||'—')}</td></tr>`).join('')}</tbody></table></div>`; }
+async function loadSnapshots(){ const rows=await api('/api/intelligence/snapshots?limit=100'); $('content').innerHTML=`<div class="table-wrap"><table><thead><tr><th>抓取时间</th><th>来源</th><th>大小</th><th>SHA-256</th><th>存储路径</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${dt(r.fetched_at)}</td><td><a href="${esc(r.source_url)}" target="_blank">${esc(r.source_id)}</a></td><td>${num(r.size_bytes)} B</td><td>${esc(r.sha256).slice(0,20)}…</td><td>${esc(r.file_path)}</td></tr>`).join('')}</tbody></table></div>`; }
+
+switchSection('overview');
+refreshAll();
+setInterval(()=>Promise.all([loadOverview(),loadOverviewOpportunities(),loadSources(),loadAlerts()]).catch(()=>{}),60000);
+</script>
+<script src="/static/agent-widget.js"></script>
+</body>
+</html>

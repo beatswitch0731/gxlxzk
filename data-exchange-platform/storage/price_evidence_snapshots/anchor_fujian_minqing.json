@@ -1,0 +1,30 @@
+{
+  "benchmark_eligible": true,
+  "canonical_deal_key": "minqing_3specialty_2026",
+  "captured_at": "2026-07-24T07:26:26.146131+00:00",
+  "claim_type": "listing",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "evidence_id": "anchor:fujian_minqing",
+  "evidence_score": 58,
+  "exclusion_reason": "缺少可归一的直接交易证据。",
+  "metadata": {
+    "note": "北数所县域医疗首单。注意：是3个专科专病库评估值，非整院全量。",
+    "origin": "pricing.anchors"
+  },
+  "modality": "文本EMR",
+  "price_amount": 450000,
+  "price_raw": "450000",
+  "published_at": "2026-01",
+  "quantity": 3,
+  "quantity_raw": "县域医院首单",
+  "source_authority": "reputable_secondary",
+  "source_id": "anchor:c260285f966b",
+  "source_name": "新华网/闽清新闻网",
+  "source_url": "https://www.mqxww.com/html/35/20260119/696ddc735b9fa.shtml",
+  "specialty": "综合专病",
+  "title": "福建闽清县总医院专病库数据集",
+  "unit": "specialty",
+  "unit_price": 150000.0,
+  "verification_status": "partially_verified"
+}

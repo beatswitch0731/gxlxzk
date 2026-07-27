@@ -1,0 +1,9 @@
+- generic [ref=e17]:
+  - generic [ref=e18]:
+    - generic [ref=e19] [cursor=pointer]: 北京国际大数据交易所
+    - generic [ref=e21] [cursor=pointer]: 交易市场
+    - generic [ref=e22] [cursor=pointer]: 登记查询
+  - generic [ref=e23]:
+    - generic [ref=e24] [cursor=pointer]: 产品&交易管理
+    - generic [ref=e26] [cursor=pointer]: 登记中心
+    - generic [ref=e29] [cursor=pointer]: 登录

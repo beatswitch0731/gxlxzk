@@ -1,0 +1,341 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - list [ref=f1e10]:
+        - listitem [ref=f1e11]:
+          - generic [ref=f1e12] [cursor=pointer]: 交易市场
+        - listitem [ref=f1e16]:
+          - generic [ref=f1e17] [cursor=pointer]: 数商生态
+        - listitem [ref=f1e21]:
+          - generic [ref=f1e22] [cursor=pointer]: 规章制度
+        - listitem [ref=f1e26]:
+          - generic [ref=f1e27] [cursor=pointer]: 通知公告
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32] [cursor=pointer]: 登录
+        - generic [ref=f1e35] [cursor=pointer]: 注册
+    - generic [ref=f1e60]:
+      - generic [ref=f1e61]:
+        - generic [ref=f1e62]: 数据产品
+        - textbox "请输入您想搜索的数据产品" [ref=f1e65]
+      - generic [ref=f1e69]:
+        - generic [ref=f1e70]:
+          - generic [ref=f1e71]:
+            - generic [ref=f1e72]:
+              - generic [ref=f1e73] [cursor=pointer]: 登记区
+              - generic [ref=f1e74] [cursor=pointer]: 交易区
+            - generic [ref=f1e75]: 仅作为数据产品展示使用，尚未提供合规评估等认证材料。
+            - button "收起筛选框" [ref=f1e77] [cursor=pointer]
+          - generic [ref=f1e80]:
+            - button [ref=f1e82] [cursor=pointer]
+            - generic [ref=f1e85]: 数据产品分类
+            - generic [ref=f1e86]:
+              - generic [ref=f1e87] [cursor=pointer]: 全部
+              - generic [ref=f1e88] [cursor=pointer]: 数据集
+              - generic [ref=f1e89] [cursor=pointer]: 数据应用
+              - generic [ref=f1e90] [cursor=pointer]: 数据服务
+          - generic [ref=f1e91]:
+            - generic [ref=f1e92]: 应用板块
+            - generic [ref=f1e94]:
+              - generic [ref=f1e95] [cursor=pointer]:
+                - checkbox "现代农业"
+                - generic [ref=f1e98]: 现代农业
+              - generic [ref=f1e99] [cursor=pointer]:
+                - checkbox "商贸流通"
+                - generic [ref=f1e102]: 商贸流通
+              - generic [ref=f1e103] [cursor=pointer]:
+                - checkbox "交通运输"
+                - generic [ref=f1e106]: 交通运输
+              - generic [ref=f1e107] [cursor=pointer]:
+                - checkbox "金融服务"
+                - generic [ref=f1e110]: 金融服务
+              - generic [ref=f1e111] [cursor=pointer]:
+                - checkbox "科技创新"
+                - generic [ref=f1e114]: 科技创新
+              - generic [ref=f1e115] [cursor=pointer]:
+                - checkbox "文化旅游"
+                - generic [ref=f1e118]: 文化旅游
+              - generic [ref=f1e119] [cursor=pointer]:
+                - checkbox "医疗健康"
+                - generic [ref=f1e122]: 医疗健康
+              - generic [ref=f1e123] [cursor=pointer]:
+                - checkbox "应急管理"
+                - generic [ref=f1e126]: 应急管理
+              - generic [ref=f1e127] [cursor=pointer]:
+                - checkbox "气象服务"
+                - generic [ref=f1e130]: 气象服务
+              - generic [ref=f1e131] [cursor=pointer]:
+                - checkbox "城市治理"
+                - generic [ref=f1e134]: 城市治理
+              - generic [ref=f1e135] [cursor=pointer]:
+                - checkbox "绿色低碳"
+                - generic [ref=f1e138]: 绿色低碳
+              - generic [ref=f1e139] [cursor=pointer]:
+                - checkbox "低空经济"
+                - generic [ref=f1e142]: 低空经济
+              - generic [ref=f1e143] [cursor=pointer]:
+                - checkbox "就业创业"
+                - generic [ref=f1e146]: 就业创业
+              - generic [ref=f1e147] [cursor=pointer]:
+                - checkbox "社会应用"
+                - generic [ref=f1e150]: 社会应用
+              - generic [ref=f1e151] [cursor=pointer]:
+                - checkbox "生物制造"
+                - generic [ref=f1e154]: 生物制造
+              - generic [ref=f1e155] [cursor=pointer]:
+                - checkbox "其他"
+                - generic [ref=f1e158]: 其他
+            - button "收起" [ref=f1e159] [cursor=pointer]
+          - generic [ref=f1e160]:
+            - generic [ref=f1e161]: 区域专板
+            - generic [ref=f1e163]:
+              - generic [ref=f1e164] [cursor=pointer]:
+                - radio "全部" [checked]
+                - generic [ref=f1e167]: 全部
+              - generic [ref=f1e168] [cursor=pointer]:
+                - radio "江苏省"
+                - generic [ref=f1e171]: 江苏省
+              - generic [ref=f1e172] [cursor=pointer]:
+                - radio "南京市"
+                - generic [ref=f1e175]: 南京市
+              - generic [ref=f1e176] [cursor=pointer]:
+                - radio "无锡市"
+                - generic [ref=f1e179]: 无锡市
+              - generic [ref=f1e180] [cursor=pointer]:
+                - radio "徐州市"
+                - generic [ref=f1e183]: 徐州市
+              - generic [ref=f1e184] [cursor=pointer]:
+                - radio "常州市"
+                - generic [ref=f1e187]: 常州市
+              - generic [ref=f1e188] [cursor=pointer]:
+                - radio "苏州市"
+                - generic [ref=f1e191]: 苏州市
+              - generic [ref=f1e192] [cursor=pointer]:
+                - radio "南通市"
+                - generic [ref=f1e195]: 南通市
+              - generic [ref=f1e196] [cursor=pointer]:
+                - radio "连云港市"
+                - generic [ref=f1e199]: 连云港市
+              - generic [ref=f1e200] [cursor=pointer]:
+                - radio "淮安市"
+                - generic [ref=f1e203]: 淮安市
+              - generic [ref=f1e204] [cursor=pointer]:
+                - radio "盐城市"
+                - generic [ref=f1e207]: 盐城市
+              - generic [ref=f1e208] [cursor=pointer]:
+                - radio "扬州市"
+                - generic [ref=f1e211]: 扬州市
+              - generic [ref=f1e212] [cursor=pointer]:
+                - radio "镇江市"
+                - generic [ref=f1e215]: 镇江市
+              - generic [ref=f1e216] [cursor=pointer]:
+                - radio "泰州市"
+                - generic [ref=f1e219]: 泰州市
+              - generic [ref=f1e220] [cursor=pointer]:
+                - radio "宿迁市"
+                - generic [ref=f1e223]: 宿迁市
+              - generic [ref=f1e224] [cursor=pointer]:
+                - radio "青海省"
+                - generic [ref=f1e227]: 青海省
+            - button "收起" [ref=f1e228] [cursor=pointer]
+          - generic [ref=f1e229]:
+            - generic [ref=f1e230]: 创新中心
+            - generic [ref=f1e232]:
+              - generic [ref=f1e233] [cursor=pointer]:
+                - radio "全部" [checked]
+                - generic [ref=f1e236]: 全部
+              - generic [ref=f1e237] [cursor=pointer]:
+                - radio "宜宾创新中心"
+                - generic [ref=f1e240]: 宜宾创新中心
+              - generic [ref=f1e241] [cursor=pointer]:
+                - radio "昆山创新中心"
+                - generic [ref=f1e244]: 昆山创新中心
+              - generic [ref=f1e245] [cursor=pointer]:
+                - radio "江北新区创新中心"
+                - generic [ref=f1e248]: 江北新区创新中心
+              - generic [ref=f1e249] [cursor=pointer]:
+                - radio "常州高新区创新中心"
+                - generic [ref=f1e252]: 常州高新区创新中心
+            - button "收起" [ref=f1e253] [cursor=pointer]
+          - generic [ref=f1e254]:
+            - generic [ref=f1e255]: 行业专区
+            - generic [ref=f1e257]:
+              - generic [ref=f1e258] [cursor=pointer]:
+                - radio "全部" [checked]
+                - generic [ref=f1e261]: 全部
+              - generic [ref=f1e262] [cursor=pointer]:
+                - radio "数字物流"
+                - generic [ref=f1e265]: 数字物流
+              - generic [ref=f1e266] [cursor=pointer]:
+                - radio "医疗保障"
+                - generic [ref=f1e269]: 医疗保障
+              - generic [ref=f1e270] [cursor=pointer]:
+                - radio "气象服务"
+                - generic [ref=f1e273]: 气象服务
+              - generic [ref=f1e274] [cursor=pointer]:
+                - radio "金融服务"
+                - generic [ref=f1e277]: 金融服务
+              - generic [ref=f1e278] [cursor=pointer]:
+                - radio "绿色低碳"
+                - generic [ref=f1e281]: 绿色低碳
+              - generic [ref=f1e282] [cursor=pointer]:
+                - radio "人工智能"
+                - generic [ref=f1e285]: 人工智能
+              - generic [ref=f1e286] [cursor=pointer]:
+                - radio "文化传媒"
+                - generic [ref=f1e289]: 文化传媒
+              - generic [ref=f1e290] [cursor=pointer]:
+                - radio "文化科技"
+                - generic [ref=f1e293]: 文化科技
+              - generic [ref=f1e294] [cursor=pointer]:
+                - radio "IVD"
+                - generic [ref=f1e297]: IVD
+              - generic [ref=f1e298] [cursor=pointer]:
+                - radio "医药服务"
+                - generic [ref=f1e301]: 医药服务
+              - generic [ref=f1e302] [cursor=pointer]:
+                - radio "工程机械"
+                - generic [ref=f1e305]: 工程机械
+              - generic [ref=f1e306] [cursor=pointer]:
+                - radio "高原农数"
+                - generic [ref=f1e309]: 高原农数
+            - button "收起" [ref=f1e310] [cursor=pointer]
+          - generic [ref=f1e311]:
+            - generic [ref=f1e312]: 特色专区
+            - generic [ref=f1e314]:
+              - generic [ref=f1e315] [cursor=pointer]:
+                - radio "全部" [checked]
+                - generic [ref=f1e318]: 全部
+              - generic [ref=f1e319] [cursor=pointer]:
+                - radio "公共治理服务"
+                - generic [ref=f1e322]: 公共治理服务
+              - generic [ref=f1e323] [cursor=pointer]:
+                - radio "数据要素×江苏分赛"
+                - generic [ref=f1e326]: 数据要素×江苏分赛
+              - generic [ref=f1e327] [cursor=pointer]:
+                - radio "高质量数据集"
+                - generic [ref=f1e330]: 高质量数据集
+              - generic [ref=f1e331] [cursor=pointer]:
+                - radio "AI-Agent"
+                - generic [ref=f1e334]: AI-Agent
+            - button "收起" [ref=f1e335] [cursor=pointer]
+          - generic [ref=f1e336]:
+            - generic [ref=f1e337] [cursor=pointer]: 综合排序
+            - generic [ref=f1e338] [cursor=pointer]: 最新上架
+            - generic [ref=f1e339]:
+              - generic "2" [ref=f1e340]:
+                - textbox "2"
+              - generic [ref=f1e345]: 个产品/行
+        - generic [ref=f1e346]:
+          - generic [ref=f1e351] [cursor=pointer]:
+            - generic [ref=f1e352]:
+              - generic [ref=f1e353]: 环保专题项目数据查询
+              - generic [ref=f1e354]: 数据集
+            - generic [ref=f1e355]: 北京明树数据科技有限公司
+            - generic [ref=f1e356]: 构建全国环保行业专题项目实时追踪体系，全面覆盖水务及水环境、固废处理、大气治理、工业水处理等领域，囊括PPP、EPC、EPCO、OM等多种项目运作模式。该体系支持企业动态监测环保市场运行态势，精准识别潜在需求与业务增长点，为战略布局、项目遴选及市场拓展提供数据支撑与决策参考。
+            - generic [ref=f1e357]: 应用板块：金融服务
+          - generic [ref=f1e362] [cursor=pointer]:
+            - generic [ref=f1e363]:
+              - generic [ref=f1e364]: 基建投融资政策数据查询
+              - generic [ref=f1e365]: 数据集
+            - generic [ref=f1e366]: 北京明树数据科技有限公司
+            - generic [ref=f1e367]: 构建中央与地方两级协同的基础设施投融资政策数据查询体系，涵盖新基建、交通运输、乡村振兴、EOD及城市更新等重点领域，实现政策数据的系统归集与动态更新。该体系支持用户快速获取最新政策动态及趋势研判，为项目策划、融资决策及市场布局提供及时、精准的信息支撑。
+            - generic [ref=f1e368]: 应用板块：金融服务
+          - generic [ref=f1e373] [cursor=pointer]:
+            - generic [ref=f1e374]:
+              - generic [ref=f1e375]: 企业业绩图谱查询
+              - generic [ref=f1e376]: 数据集
+            - generic [ref=f1e377]: 北京明树数据科技有限公司
+            - generic [ref=f1e378]: 针对基础设施领域，实时追踪企业中标业绩，全面整合企业基本工商信息及其在全国公开市场中涉及特许经营、EPC、EPC+F等多类项目的中标记录。辅助用户快速获取企业中标动态，系统评估其市场表现与竞争格局，为投资研判及合作遴选提供可靠数据支撑与决策依据。
+            - generic [ref=f1e379]: 应用板块：金融服务
+          - generic [ref=f1e384] [cursor=pointer]:
+            - generic [ref=f1e385]:
+              - generic [ref=f1e386]: 基建项目中标速递查询
+              - generic [ref=f1e387]: 数据集
+            - generic [ref=f1e388]: 北京明树数据科技有限公司
+            - generic [ref=f1e389]: 针对全国3000余个省、市、区县级主体发布的基础设施项目，实现实时追踪与动态监测，精准解析特许经营、EPC、EPC+F等多类项目成交态势，形成全方位、全覆盖的信息聚合体系，一站式满足项目信息采集与整合需求，显著提升信息获取效率与决策响应能力。
+            - generic [ref=f1e390]: 应用板块：金融服务
+          - generic [ref=f1e395] [cursor=pointer]:
+            - generic [ref=f1e396]:
+              - generic [ref=f1e397]: 专项债项目数据查询
+              - generic [ref=f1e398]: 数据集
+            - generic [ref=f1e399]: 北京明树数据科技有限公司
+            - generic [ref=f1e400]: 专项债项目总量已突破10万个，涵盖交通基础设施、新型城镇化、市政与产业园区、收费公路、生态环保等10大细分领域。该体系可支撑政府部门对项目发行及资金使用全过程跟踪管理，助力金融机构及时掌握市场动态，为投资机构提供风险评估、精准投资与科学决策依据，同时为咨询机构开展专业咨询与项目申报服务提供系统化数据支撑。
+            - generic [ref=f1e401]: 应用板块：金融服务
+          - generic [ref=f1e406] [cursor=pointer]:
+            - generic [ref=f1e407]:
+              - generic [ref=f1e408]: LBS大数据人群热力分析服务
+              - generic [ref=f1e409]: 数据服务
+            - generic [ref=f1e410]: 南京虎牙信息科技有限公司
+            - generic [ref=f1e411]: 人群热力分析平台是一款基于海量定位信息，对指定区域人流进行监看、分析及预测的 SaaS 平台，可以帮助使用者高效运行大型客流安保规划，合理制定安保方案，实时观察人员动向，科学调控安保部署、精准预测热力趋势，可用于跨年、庙会等重大活动的安保，也可用于演唱会、体育赛事等场景的人员疏散监测。
+            - generic [ref=f1e412]: 应用板块：文化旅游,应急管理,城市治理
+          - generic [ref=f1e417] [cursor=pointer]:
+            - generic [ref=f1e418]:
+              - generic [ref=f1e419]: 区域经济财政债务数据查询
+              - generic [ref=f1e420]: 数据集
+            - generic [ref=f1e421]: 北京明树数据科技有限公司
+            - generic [ref=f1e422]: 以全国3000余个省市及区县级行政单元的经济财政债务数据库为支撑，涵盖GDP、人口、一般公共预算收支、政府性基金收支、国有资本经营收支、社会保险收支、政府债务余额、综合财力及固定资产投资等核心指标。旨在为政府部门及金融机构等用户提供精准的区域经济基本面数据获取、多维度分析与持续监测能力，全面支持区域发展水平评估、财政健康度研判及债务风险防控。
+            - generic [ref=f1e423]: 应用板块：金融服务
+          - generic [ref=f1e428] [cursor=pointer]:
+            - generic [ref=f1e429]:
+              - generic [ref=f1e430]: 生物质颗粒工艺参数及生产加工数据集
+              - generic [ref=f1e431]: 数据集
+            - generic [ref=f1e432]: 南京伊顿新能源有限公司
+            - generic [ref=f1e433]: 本数据集记录了生物质颗粒生产加工过程中各环节的关键工艺参数与产品质量指标，涵盖原料预处理（粉碎粒度、含水率调控）、成型加工（成型温度、成型压力、主轴转速）及产品质检（颗粒密度、机械耐久性、热值、灰分、结渣率）等全流程数据。数据集包含不同原料配比（如烟秆与木屑混合、稻壳与杨木混合等）及不同工艺条件下的正交试验与响应面优化结果。可为生物质颗粒生产企业提供工艺参数优化、产品质量控制及新品研发数据基础。
+            - generic [ref=f1e434]: 应用板块：绿色低碳,生物制造
+          - generic [ref=f1e439] [cursor=pointer]:
+            - generic [ref=f1e440]:
+              - generic [ref=f1e441]: 生物质原料采购及销售价格数据集
+              - generic [ref=f1e442]: 数据集
+            - generic [ref=f1e443]: 南京伊顿新能源有限公司
+            - generic [ref=f1e444]: 本数据集采集了生物质颗粒行业全链条价格信息，涵盖原料端（秸秆、木屑、稻壳等农林废弃物的田间收购价、到厂价、区域价差）和产品端（生物质颗粒燃料的工业直供价、供热公司集采价等）。数据来源包括产地调研、交易平台、招标公告及行业报告，覆盖全国主要产区与消费区，时间跨度连续，并包含热值、水分、灰分等品质指标对应的价格修正系数。旨在打破生物质颗粒行业供需信息不匹配的痛点，为市场参与者提供透明价格参考。
+            - generic [ref=f1e445]: 应用板块：商贸流通,绿色低碳,生物制造
+          - generic [ref=f1e450] [cursor=pointer]:
+            - generic [ref=f1e451]:
+              - generic [ref=f1e452]: 生物质颗粒加工设备运行参数及能耗数据集
+              - generic [ref=f1e453]: 数据集
+            - generic [ref=f1e454]: 南京伊顿新能源有限公司
+            - generic [ref=f1e455]: 本数据集系统收录了生物质颗粒加工全流程中各类核心设备的运行参数与能耗数据，涵盖粉碎机、烘干机、制粒机（环模/平模）、冷却机、打包机等关键设备。数据维度包括设备型号与规格、模辊间隙、主轴转速、模孔直径、运行功率、电流电压、吨燃料能耗、生产率、设备综合效率（OEE）及故障记录等。通过长期、连续的设备运行监测与能耗采集，可为生物质颗粒加工企业的设备选型、能效评估、生产调度及节能改造提供精准的数据支撑。
+            - generic [ref=f1e456]: 应用板块：绿色低碳,生物制造
+        - generic [ref=f1e458]:
+          - generic [ref=f1e459]: 共 3429 条
+          - list [ref=f1e460]:
+            - generic [ref=f1e461]: .
+            - listitem [ref=f1e464] [cursor=pointer]: "1"
+            - listitem [ref=f1e465] [cursor=pointer]: "2"
+            - listitem [ref=f1e466] [cursor=pointer]: "3"
+            - listitem [ref=f1e467] [cursor=pointer]: "4"
+            - listitem [ref=f1e468] [cursor=pointer]: "5"
+            - listitem [ref=f1e469] [cursor=pointer]
+            - listitem [ref=f1e473] [cursor=pointer]: "343"
+            - generic [ref=f1e474] [cursor=pointer]: .
+          - generic "10 条/页" [ref=f1e478] [cursor=pointer]:
+            - textbox
+          - generic [ref=f1e484]:
+            - generic [ref=f1e485]: 前往
+            - spinbutton [ref=f1e487]
+    - generic [ref=f1e44]:
+      - generic [ref=f1e48]:
+        - generic [ref=f1e488]:
+          - generic [ref=f1e489]: 快速入口
+          - generic [ref=f1e490]: 规章制度
+        - generic [ref=f1e492]:
+          - generic [ref=f1e493]: 友情链接
+          - generic [ref=f1e494]:
+            - generic [ref=f1e495] [cursor=pointer]: 江苏省数据集团
+            - generic [ref=f1e496] [cursor=pointer]: 联合征信
+            - generic [ref=f1e497] [cursor=pointer]: 数字科技
+        - generic [ref=f1e498]:
+          - generic [ref=f1e499]: 联系方式
+          - generic [ref=f1e500]:
+            - generic [ref=f1e501]: 客服电话：025-66780092
+            - generic [ref=f1e502]: 客户服务邮箱：service@jsdataex.com
+            - generic [ref=f1e503]: 举报投诉邮箱：alarm@jsdataex.com
+      - generic [ref=f1e49]:
+        - generic [ref=f1e50]: 版权所有：江苏省数据交易所有限公司
+        - generic [ref=f1e51]: 咨询电话：025-66780092
+        - generic [ref=f1e52]: 公司地址：南京市玄武区玄武大道108号聚慧园2号楼
+        - generic [ref=f1e504]: 苏ICP备2024129172号-3
+  - generic [ref=f1e511]:
+    - generic [ref=f1e512]: 用户登录
+    - generic [ref=f1e517]: 当前操作需要用户权限，请点击“跳转登录”获取
+    - button "跳转登录" [ref=f1e518] [cursor=pointer]

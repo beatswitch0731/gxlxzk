@@ -1,0 +1,104 @@
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - menubar [ref=e11]:
+        - menuitem [ref=e12] [cursor=pointer]:
+          - link "首页" [ref=e13]:
+            - /url: /
+        - listitem [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: 数据产品
+        - menuitem [ref=e18] [cursor=pointer]:
+          - link "业务中心" [ref=e19]:
+            - /url: /business/dataTransaction/
+        - menuitem [ref=e21] [cursor=pointer]:
+          - link "服务中心" [ref=e22]:
+            - /url: /service/category
+        - menuitem [ref=e24] [cursor=pointer]:
+          - link "政策支持" [ref=e25]:
+            - /url: /policy/country/
+        - menuitem [ref=e27] [cursor=pointer]:
+          - link "关于我们" [ref=e28]:
+            - /url: /aboutus/profile
+        - menuitem [ref=e30] [cursor=pointer]:
+          - link "产业联盟" [ref=e31]:
+            - /url: /union
+      - generic [ref=e33]:
+        - link "合作招商" [ref=e34] [cursor=pointer]:
+          - /url: /aboutus/contact
+        - 'button "language: 中文 " [ref=e36]':
+          - text: "language: 中文"
+          - generic [ref=e37]: 
+  - generic [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]: 
+      - navigation "Breadcrumb" [ref=e43]:
+        - generic [ref=e44]:
+          - link "首页" [ref=e45]
+          - text: /
+        - generic [ref=e46]:
+          - link "业务中心" [ref=e47]
+          - text: /
+        - generic [ref=e48]:
+          - link "数据交易" [ref=e49]
+          - text: /
+        - generic:
+          - link
+    - generic [ref=e51]:
+      - generic [ref=e52]: 数据交易
+      - list [ref=e58]:
+        - listitem [ref=e59]: 为解决数据交易市场交易流程不规范、个人隐私数据泄露、产品价格不透明等问题。北部湾大数据交易中心打造了涵盖数据产品展示、数据产品管理、数据产品交易的一站式线上数据产品交易平台，旨在为数据产品的展示和推广提供一个公开、透明、便捷、优质的线上交易平台。
+      - generic [ref=e60]:
+        - generic [ref=e62]:
+          - generic [ref=e63]: 数据产品登记
+          - generic [ref=e64]: 数据产品登记是按照规定的形式和程序对数据产品进行审查，对符合条件的数据产品进行登记、公示，登记者可领取交易中心颁发的数据产品登记证书。
+          - link "查看详情" [ref=e65] [cursor=pointer]:
+            - /url: /business/dataTransaction/register
+        - generic [ref=e70]:
+          - generic [ref=e71]: 数据产品商城
+          - generic [ref=e72]: 数据产品商城是交易平台内数据产品展示、管理的核心模块，商城具备数据产品登记、产品审核、产品预公示、产品上架、颁发产品登记证书等一系列完整、规范的产品发布流程。
+          - link "查看详情" [ref=e73] [cursor=pointer]:
+            - /url: /business/dataTransaction/market
+        - generic [ref=e78]:
+          - generic [ref=e79]: 数据产品交易
+          - generic [ref=e80]: 数据产品交易平台作为广西数据交易的核心通道，具备资金管理、合同管理、交易管理、清算结算等功能，具有交易模式丰富、交易流程规范、资金存管安全、清算快速准确等特点，可提高数据产品的交易效率，推动广西数据产品交易市场的快速发展。
+          - link "查看详情" [ref=e81] [cursor=pointer]:
+            - /url: /business/dataTransaction/transaction
+    - generic [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e90]:
+            - generic [ref=e91]: 南宁总部地址：
+            - generic [ref=e92]: 中国广西南宁市秋月路18号，530200
+            - generic [ref=e93]: 联系电话：400-6716-888
+            - generic [ref=e94]: 联系邮箱：kf1001@caih.com
+          - generic [ref=e95]:
+            - generic [ref=e96]: 订阅号-数交所
+            - generic [ref=e98]: 服务号-数交所
+        - generic [ref=e100]:
+          - generic [ref=e102]:
+            - generic [ref=e103] [cursor=pointer]: 关于我们
+            - generic [ref=e104] [cursor=pointer]: 企业介绍
+            - generic [ref=e105] [cursor=pointer]: 企业文化
+            - generic [ref=e106] [cursor=pointer]: 联系我们
+            - generic [ref=e107] [cursor=pointer]: 通知公告
+          - generic [ref=e109]:
+            - generic [ref=e110] [cursor=pointer]: 业务平台
+            - generic [ref=e111] [cursor=pointer]: 数据需求平台
+            - generic [ref=e112] [cursor=pointer]: 数据产品登记平台
+            - generic [ref=e113] [cursor=pointer]: 数据产品商城
+            - generic [ref=e114] [cursor=pointer]: 数据交易平台
+          - generic [ref=e116]:
+            - generic [ref=e117] [cursor=pointer]: 业务与服务
+            - generic [ref=e118] [cursor=pointer]: 数据资产
+            - generic [ref=e119] [cursor=pointer]: 数据交易
+            - generic [ref=e120] [cursor=pointer]: 产品登记
+          - generic [ref=e122]:
+            - generic [ref=e123] [cursor=pointer]: 产业联盟
+            - generic [ref=e124] [cursor=pointer]: 大数据交易
+      - generic [ref=e125]:
+        - generic [ref=e126]: Copyright 北部湾大数据交易中心 All Rights Reserved 广西北部湾大数据交易中心有限公司
+        - generic [ref=e127]:
+          - link "桂公网安备 45010802001079号" [ref=e128] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=45010802001079
+          - link "桂ICP备2025071027号-1" [ref=e129] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/

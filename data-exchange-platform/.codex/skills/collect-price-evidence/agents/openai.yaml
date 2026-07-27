@@ -1,0 +1,4 @@
+interface:
+  display_name: "价格证据采集"
+  short_description: "采集、标准化、审计并持续追踪数据交易价格证据与来源"
+  default_prompt: "Use $collect-price-evidence to collect and audit dataset price evidence for this platform."

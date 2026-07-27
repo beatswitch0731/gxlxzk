@@ -1,0 +1,119 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - button "打开会话菜单" [ref=f2e3]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e14]:
+        - heading "数据交易助手" [level=1] [ref=f2e15]
+        - generic [ref=f2e16]: 市场情报与价格参考
+      - button "新建分析 ⌘ K" [ref=f2e17] [cursor=pointer]:
+        - generic [ref=f2e21]: 新建分析
+        - generic [ref=f2e22]: ⌘ K
+      - generic [ref=f2e23]: 最近对话
+      - generic [ref=f2e25] [cursor=pointer]:
+        - generic [ref=f2e29]: 会话 33d75763
+        - generic [ref=f2e30]: 11分钟前
+      - generic [ref=f2e31]:
+        - generic [ref=f2e32]: 数据源持续监测
+        - generic [ref=f2e36]: 来源可追溯，结论需人工核验
+    - main [ref=f2e37]:
+      - generic [ref=f2e38]:
+        - generic [ref=f2e39]: 医疗商务助手
+        - generic [ref=f2e41]:
+          - combobox "DeepSeek 模型" [ref=f2e46] [cursor=pointer]:
+            - option "V4 Flash · 省额度" [selected]
+            - option "V4 Pro · 高质量"
+          - combobox "思考模式" [ref=f2e60] [cursor=pointer]:
+            - option "快速回答" [selected]
+            - option "思考模式"
+          - generic [ref=f2e61]: AI 服务在线
+          - button "7日产业情报看板" [ref=f2e64] [cursor=pointer]:
+            - generic [ref=f2e66]: 7日看板
+          - button "设置" [ref=f2e67] [cursor=pointer]
+      - generic [ref=f2e70]:
+        - heading "今天想了解什么？" [level=2] [ref=f2e75]
+        - paragraph [ref=f2e76]: 我可以帮你查询挂牌数据产品、比较市场价格、核验来源并整理下一步商务行动。
+        - generic [ref=f2e77]:
+          - button "今日重点商务机会 按时效、预算与证据完整度排序" [ref=f2e78] [cursor=pointer]:
+            - generic [ref=f2e82]:
+              - strong [ref=f2e83]: 今日重点商务机会
+              - generic [ref=f2e84]: 按时效、预算与证据完整度排序
+          - button "客户跟进建议 聚焦高价值客户与下一步待办" [ref=f2e88] [cursor=pointer]:
+            - generic [ref=f2e94]:
+              - strong [ref=f2e95]: 客户跟进建议
+              - generic [ref=f2e96]: 聚焦高价值客户与下一步待办
+          - button "近7日产业简报 国内外动态、图表与简练结论" [ref=f2e100] [cursor=pointer]:
+            - generic [ref=f2e109]:
+              - strong [ref=f2e110]: 近7日产业简报
+              - generic [ref=f2e111]: 国内外动态、图表与简练结论
+          - button "检查数据可信度 来源、快照、更新时间与采集告警" [ref=f2e115] [cursor=pointer]:
+            - generic [ref=f2e120]:
+              - strong [ref=f2e121]: 检查数据可信度
+              - generic [ref=f2e122]: 来源、快照、更新时间与采集告警
+      - generic [ref=f2e126]:
+        - generic [ref=f2e127]:
+          - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=f2e132]
+          - button "发送消息" [ref=f2e133] [cursor=pointer]
+        - generic [ref=f2e136]:
+          - generic [ref=f2e137]: V4 Flash · 快速回答 · 最多 800 tokens
+          - generic [ref=f2e139]: AI 结论需核验来源
+  - dialog [ref=f2e143]:
+    - generic [ref=f2e144]:
+      - generic [ref=f2e145]:
+        - heading "DeepSeek 与额度设置" [level=3] [ref=f2e146]
+        - paragraph [ref=f2e147]: 密钥仅保存到本机、已被 Git 忽略的 .env 文件，页面不会回显。
+      - button "关闭" [ref=f2e148] [cursor=pointer]
+    - region [ref=f2e152]:
+      - generic [ref=f2e153]:
+        - generic [ref=f2e154]:
+          - strong [ref=f2e155]: 模型与生成参数
+          - paragraph [ref=f2e156]: Flash 适合日常检索与工具调用，建议作为默认模型。
+        - button "恢复推荐" [ref=f2e157] [cursor=pointer]
+      - generic "模型预设" [ref=f2e158]:
+        - button "省额度" [ref=f2e159] [cursor=pointer]
+        - button "业务分析" [ref=f2e160] [cursor=pointer]
+        - button "深度推演" [ref=f2e161] [cursor=pointer]
+      - generic [ref=f2e162]:
+        - generic [ref=f2e163]:
+          - text: 模型
+          - combobox "模型" [ref=f2e164]:
+            - option "DeepSeek V4 Flash" [selected]
+            - option "DeepSeek V4 Pro"
+        - generic [ref=f2e165]:
+          - text: 思考
+          - combobox "思考" [ref=f2e166]:
+            - option "关闭 · 更省额度" [selected]
+            - option "开启 · 复杂问题"
+        - generic [ref=f2e167]:
+          - text: 推理强度
+          - combobox "推理强度" [ref=f2e168]:
+            - option "High · 默认" [selected]
+            - option "Max · 仅疑难任务"
+        - generic [ref=f2e169]:
+          - text: 最大输出 Tokens
+          - spinbutton "最大输出 Tokens" [ref=f2e170]: "800"
+        - generic [ref=f2e171]:
+          - text: 稳定性 / 创造性
+          - generic [ref=f2e172]:
+            - slider "稳定性 / 创造性" [ref=f2e173]: "0.2"
+            - status [ref=f2e174]: "0.20"
+      - generic [ref=f2e175]: 推荐商务检索使用 0.2。最大输出受每日 Token 和月度预算硬限制；不开放已失效的惩罚参数，也不同时调整 top_p。
+    - generic [ref=f2e176]: 新的 DeepSeek API Key
+    - generic [ref=f2e177]:
+      - textbox "新的 DeepSeek API Key" [active] [ref=f2e178]:
+        - /placeholder: sk-...
+      - button "保存密钥" [ref=f2e179] [cursor=pointer]
+    - generic [ref=f2e180]: 请先撤销之前发到聊天里的旧密钥，再在这里填写新密钥。不要使用浏览器密码保存功能。
+    - generic [ref=f2e181]:
+      - generic [ref=f2e182]:
+        - generic [ref=f2e183]: 今日调用
+        - strong [ref=f2e184]: 2 / 100
+      - generic [ref=f2e185]:
+        - generic [ref=f2e186]: 今日 Tokens
+        - strong [ref=f2e187]: 13,573
+      - generic [ref=f2e188]:
+        - generic [ref=f2e189]: 本月估算
+        - strong [ref=f2e190]: ¥0.1285
+      - generic [ref=f2e191]:
+        - generic [ref=f2e192]: 月度上限
+        - strong [ref=f2e193]: ¥50
+    - button "删除本机密钥" [ref=f2e195] [cursor=pointer]

@@ -1,0 +1,167 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "logo" [ref=e7]
+      - generic [ref=e8]:
+        - navigation [ref=e9]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - link "首页" [ref=e12] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e13]:
+              - generic [ref=e14] [cursor=pointer]: 交易市场
+            - listitem [ref=e15]:
+              - generic [ref=e16] [cursor=pointer]: 数纽中心NDP
+            - listitem [ref=e17]:
+              - link "交易制度" [ref=e18] [cursor=pointer]:
+                - /url: /trading-system
+        - generic [ref=e21]:
+          - link "登录" [ref=e22] [cursor=pointer]:
+            - /url: javascript:;
+          - text: "|"
+          - link "注册" [ref=e23] [cursor=pointer]:
+            - /url: javascript:;
+  - generic [ref=e536]:
+    - navigation "Breadcrumb" [ref=e537]:
+      - generic [ref=e538]:
+        - link "数据产品" [ref=e539]
+        - generic [ref=e540]: 
+      - generic [ref=e541]:
+        - link "医疗机构库" [ref=e542]
+        - text: 
+    - generic [ref=e543]:
+      - generic [ref=e545]:
+        - generic [ref=e546]:
+          - generic "医疗机构库" [ref=e547]
+          - generic [ref=e548]: 供方：广州众成大数据科技有限公司 / 挂牌代码：15112763q28-ZHEⅡGH6201
+          - generic "医疗机构含卫健委、医保局和医院官网等发布的医院和定点基层医疗机构信息；记录医疗机构名称、医院等级、医院类型等内容" [ref=e549]
+          - generic [ref=e550]:
+            - generic [ref=e552]:
+              - generic [ref=e553]: 产品价格
+              - generic [ref=e554]: 认证付费后查看
+            - generic [ref=e555]:
+              - generic [ref=e556]: 议价金额
+              - spinbutton "请输入金额（非必填）" [ref=e560]
+            - generic [ref=e561]:
+              - generic [ref=e562]: 购买方式
+              - radiogroup [ref=e564]:
+                - radio "全量购买" [checked] [ref=e565] [cursor=pointer]
+            - generic [ref=e568]:
+              - generic [ref=e569]: 交付方式
+              - radiogroup [ref=e571]:
+                - radio "自主交付" [ref=e572] [cursor=pointer]
+            - generic [ref=e575]:
+              - generic [ref=e576]: 备注
+              - generic [ref=e578]:
+                - textbox "购买定制产品时，请输入定制名称" [ref=e579]
+                - generic [ref=e580]: 0/50
+            - generic [ref=e582]:
+              - button "立即购买" [ref=e583] [cursor=pointer]
+              - generic: 
+              - generic: 
+        - text: 
+      - generic [ref=e585]:
+        - generic [ref=e586]:
+          - tablist [ref=e590]:
+            - tab "基本信息" [selected] [ref=e592]
+            - tab "交易信息" [ref=e593]
+            - tab "产品资质" [ref=e594]
+            - tab "用户评价" [ref=e595]
+            - tab "主体信息" [ref=e596]
+          - generic:
+            - tabpanel "基本信息"
+        - generic [ref=e597]:
+          - table [ref=e600]:
+            - rowgroup [ref=e601]:
+              - row [ref=e602]:
+                - rowheader "产品名称" [ref=e603]
+                - cell "医疗机构库" [ref=e604]
+            - rowgroup [ref=e605]:
+              - row [ref=e606]:
+                - rowheader "挂牌代码" [ref=e607]
+                - cell "15112763q28-ZHEⅡGH6201" [ref=e608]
+            - rowgroup [ref=e609]:
+              - row [ref=e610]:
+                - rowheader "产品类型" [ref=e611]
+                - cell "数据集" [ref=e612]
+            - rowgroup [ref=e613]:
+              - row [ref=e614]:
+                - rowheader "供方名称" [ref=e615]
+                - cell "广州众成大数据科技有限公司" [ref=e616]
+            - rowgroup [ref=e617]:
+              - row [ref=e618]:
+                - rowheader "产品描述" [ref=e619]
+                - cell "医疗机构含卫健委、医保局和医院官网等发布的医院和定点基层医疗机构信息；记录医疗机构名称、医院等级、医院类型等内容" [ref=e620]
+            - rowgroup [ref=e621]:
+              - row [ref=e622]:
+                - rowheader "应用场景" [ref=e623]
+                - cell "商贸流通,医疗健康" [ref=e624]
+            - rowgroup [ref=e625]:
+              - row [ref=e626]:
+                - rowheader "挂牌时间" [ref=e627]
+                - cell "2024-02-27 17:14:41" [ref=e628]
+          - table [ref=e631]:
+            - rowgroup [ref=e632]:
+              - row [ref=e633]:
+                - rowheader "更新频率" [ref=e634]
+                - cell "动态" [ref=e635]
+            - rowgroup [ref=e636]:
+              - row [ref=e637]:
+                - rowheader "存储大小" [ref=e638]
+                - cell "64.58 MB" [ref=e639]
+            - rowgroup [ref=e640]:
+              - row [ref=e641]:
+                - rowheader "增量存储大小" [ref=e642]
+                - cell "0.64 MB" [ref=e643]
+            - rowgroup [ref=e644]:
+              - row [ref=e645]:
+                - rowheader "覆盖范围" [ref=e646]
+                - cell "全国" [ref=e647]
+            - rowgroup [ref=e648]:
+              - row [ref=e649]:
+                - rowheader "底层数据维度" [ref=e650]
+                - cell "65" [ref=e651]
+          - table [ref=e654]:
+            - rowgroup [ref=e655]:
+              - row [ref=e656]:
+                - rowheader "使用案例" [ref=e657]
+                - cell [ref=e658]:
+                  - paragraph [ref=e660]: 某医械厂家购买医疗机构数据，用于市场战略布局
+  - generic [ref=e500]:
+    - generic [ref=e501]:
+      - generic [ref=e502]:
+        - paragraph [ref=e503]: 邮箱：zixun@chinadep.com
+        - paragraph [ref=e504]: 地址：浦东新区丹桂路999号张江国创中心一期A3
+      - generic [ref=e505]:
+        - generic [ref=e506]:
+          - img "上海数据交易所微信服务号" [ref=e507]
+          - generic [ref=e508]: 微信服务号
+        - generic [ref=e509]:
+          - img "上海数据交易所微信订阅号" [ref=e510]
+          - generic [ref=e511]: 浦江数据交易之声
+    - generic [ref=e512]:
+      - text: 友情链接：
+      - link "上海数据交易所官网" [ref=e513] [cursor=pointer]:
+        - /url: https://www.chinadep.com/
+      - link "niDts 新一代智能数据交易系统" [ref=e514] [cursor=pointer]:
+        - /url: https://nidts.chinadep.com/
+      - link "中国数据市场服务商系统" [ref=e515] [cursor=pointer]:
+        - /url: https://echosystem.chinadep.com/
+      - link "中国数字资产网" [ref=e516] [cursor=pointer]:
+        - /url: https://math.chinadep.com/
+    - generic [ref=e517]:
+      - generic [ref=e518]: © 上海数据交易所
+      - generic [ref=e519]: 地址：浦东新区丹桂路999号张江国创中心一期A3号楼
+      - link "沪ICP备2022032917号-2" [ref=e521] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - link "隐私政策" [ref=e523] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=e524]:
+        - img "上海工商" [ref=e525]
+        - link "上海工商" [ref=e526] [cursor=pointer]:
+          - /url: http://scjgj.sh.gov.cn/
+        - img "沪公安网备" [ref=e527]
+        - link "沪公安网备31011502019600" [ref=e528] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011502019600

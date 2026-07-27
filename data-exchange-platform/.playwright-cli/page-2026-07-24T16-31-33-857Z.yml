@@ -1,0 +1,66 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e8]:
+        - generic [ref=f1e12]:
+          - generic [ref=f1e13] [cursor=pointer]: 首页
+          - generic [ref=f1e15] [cursor=pointer]: 数场景
+          - generic [ref=f1e18] [cursor=pointer]:
+            - text: 数资源
+            - img "down" [ref=f1e19]
+          - generic [ref=f1e23] [cursor=pointer]:
+            - text: 数商品
+            - img "down" [ref=f1e24]
+          - generic [ref=f1e27] [cursor=pointer]: 数企业
+          - generic [ref=f1e29] [cursor=pointer]: 数政策
+          - generic [ref=f1e32] [cursor=pointer]: 公示公告
+          - generic [ref=f1e34] [cursor=pointer]: 帮助中心
+        - textbox [ref=f1e42]
+        - generic [ref=f1e44] [cursor=pointer]: 返回官网
+        - generic [ref=f1e45]: 登录/注册
+      - generic [ref=f1e51]:
+        - generic [ref=f1e52]:
+          - generic [ref=f1e53]:
+            - generic [ref=f1e54]:
+              - generic [ref=f1e55]: 快速入口
+              - generic [ref=f1e56]:
+                - generic [ref=f1e57] [cursor=pointer]: 首页
+                - generic [ref=f1e58] [cursor=pointer]: 数场景
+                - generic [ref=f1e59] [cursor=pointer]: 数资源
+                - generic [ref=f1e60] [cursor=pointer]: 数商品
+                - generic [ref=f1e61] [cursor=pointer]: 数企业
+                - generic [ref=f1e62] [cursor=pointer]: 数政策
+                - generic [ref=f1e63] [cursor=pointer]: 帮助中心
+            - generic [ref=f1e64]:
+              - paragraph [ref=f1e65]: 服务与支持
+              - generic [ref=f1e66]:
+                - generic [ref=f1e67]: 地址：杭州市滨江区西兴街道缤纷街615号自贸大厦21楼
+                - generic [ref=f1e74]:
+                  - text: 邮箱：
+                  - link "hss@hzfi.cn" [ref=f1e79] [cursor=pointer]:
+                    - /url: mailto:hss@hzfi.cn
+                - generic [ref=f1e80]: 工作时间 9:00-17:30（工作日）
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]: 关注或联系我们
+            - generic [ref=f1e87]: 关注杭州数据交易所公众号，获取云资讯，掌握数字经济新动态
+            - generic [ref=f1e92]:
+              - generic [ref=f1e93]: 微信小程序
+              - generic [ref=f1e96]: 杭州数据交易所
+            - generic [ref=f1e99]:
+              - generic [ref=f1e101]: "客服电话:"
+              - generic [ref=f1e102]: 0571-87918713
+              - generic [ref=f1e104]: "商务合作:"
+              - generic [ref=f1e105]: 0571-87918692
+        - generic [ref=f1e106]:
+          - paragraph [ref=f1e107]:
+            - text: 杭州数据交易所 版权所有©2023-2024
+            - link "浙ICP备11002929号-3" [ref=f1e108] [cursor=pointer]:
+              - /url: https://beian.miit.gov.cn
+          - paragraph [ref=f1e109]:
+            - link "浙公网安备 33010202004663号" [ref=f1e111] [cursor=pointer]:
+              - /url: https://beian.mps.gov.cn/#/query/webSearch?code=33010202004663
+    - generic [ref=f1e112]:
+      - generic [ref=f1e115] [cursor=pointer]: 联系平台
+      - generic [ref=f1e118] [cursor=pointer]: 用户反馈
+      - generic [ref=f1e121] [cursor=pointer]: 回到顶部
+  - alert [ref=f1e124]: 杭州数据交易所

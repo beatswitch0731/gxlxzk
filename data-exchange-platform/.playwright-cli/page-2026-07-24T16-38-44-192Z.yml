@@ -1,0 +1,250 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img "logo" [ref=e9] [cursor=pointer]
+      - list [ref=e11]:
+        - generic [ref=e12]:
+          - listitem [ref=e14]: 首页
+          - text:  
+        - generic [ref=e15]:
+          - listitem [ref=e17]: 供给大厅
+          - text:  
+        - generic [ref=e18]:
+          - listitem [ref=e20]: 需求大厅
+          - text:  
+        - generic [ref=e21]:
+          - listitem [ref=e23]:
+            - text: 交易专区
+            - generic [ref=e24]: 
+          - text:  
+        - generic [ref=e25]:
+          - listitem [ref=e27]:
+            - text: 交易服务
+            - generic [ref=e28]: 
+          - text:  
+        - generic [ref=e29]:
+          - listitem [ref=e31]:
+            - text: 了解我们
+            - generic [ref=e32]: 
+          - text:  
+    - generic [ref=e33]:
+      - generic [ref=e34] [cursor=pointer]: 登录
+      - generic [ref=e36] [cursor=pointer]: 立即注册
+  - generic [ref=e39]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - text:  
+        - generic [ref=e46]:
+          - generic [ref=e47]: 热烈庆祝高质量数据集专区正式发布上线
+          - generic [ref=e48]: 以高质量数据集建设驱动技术创新、赋能产业升级、提升治理能力，助力构建支撑“人工智能+”行动的高质量数据要素市场。
+          - paragraph [ref=e49] [cursor=pointer]: 加入我们
+      - list
+    - generic [ref=e50]:
+      - paragraph [ref=e51]: 高质量数据集案例夯实人工智能发展数据基础，推动“人工智能+”场景加速落地
+      - generic [ref=e53]:
+        - button [ref=e54]
+        - generic [ref=e57]:
+          - generic [ref=e58] [cursor=pointer]: 工业制造
+          - generic [ref=e59] [cursor=pointer]: 医疗卫生
+          - generic [ref=e60] [cursor=pointer]: 交通运输
+          - generic [ref=e61] [cursor=pointer]: 城市治理
+          - generic [ref=e62] [cursor=pointer]: 教育教学
+          - generic [ref=e63] [cursor=pointer]: 金融服务
+          - generic [ref=e64] [cursor=pointer]: 科技创新
+          - generic [ref=e65] [cursor=pointer]: 文化旅游
+          - generic [ref=e66] [cursor=pointer]: 具身智能
+          - generic [ref=e67] [cursor=pointer]: 智能驾驶
+          - generic [ref=e68] [cursor=pointer]: 农业农村
+          - generic [ref=e69] [cursor=pointer]: 绿色低碳
+          - generic [ref=e70] [cursor=pointer]: 气象服务
+          - generic [ref=e71] [cursor=pointer]: 低空经济
+          - generic [ref=e72] [cursor=pointer]: 智慧海洋
+          - generic [ref=e73] [cursor=pointer]: 商贸流通
+        - button [ref=e74] [cursor=pointer]
+      - generic [ref=e77]:
+        - text: 
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - paragraph [ref=e81]: 客户案例 / 数据集 / 工业制造
+            - heading "高端装备行业高质量数据集" [level=4] [ref=e82]
+            - paragraph [ref=e83]: 基于自主可控工业制造底座，构建涵盖高端装备、汽车及零部件、工业机器人、先进核能、军工科技等领域的多模态、大规模、高知识密度的行业高质量数据集。
+            - paragraph [ref=e84]: 高质量数据集能力创新
+          - generic [ref=e85]:
+            - paragraph [ref=e86]: 客户案例 / 数据集 / 工业制造
+            - heading "驱动厨电行业数值化的高质量数据集" [level=4] [ref=e87]
+            - paragraph [ref=e88]: 包含菜谱数据集、烹饪数据集、营养数据集、产品数据集、托研发数据集、客服数据集、坐席数据集、技师数据集、CDP系统海量用户数据集9个数据集。
+            - paragraph [ref=e89]: 有效提升模型性能
+          - generic [ref=e90]:
+            - paragraph [ref=e91]: 客户案例 / 数据集 / 工业制造
+            - heading "家居行业大模型数据集" [level=4] [ref=e92]
+            - paragraph [ref=e93]: 通过整合企业自有数据、公开数据集及用户提供的生产数据，构建完整的工业设计数据治理体系，构建覆盖家居全品类的多模态基础数据池，通过“三阶精炼法”，打造该高质量数据集。
+            - paragraph [ref=e94]: 训练高效人工智能模型的关键支撑
+        - button "" [ref=e95] [cursor=pointer]
+    - generic [ref=e97]:
+      - paragraph [ref=e98]: 高质量数据集征集携手共建高质量数据要素供给生态
+      - generic [ref=e99]:
+        - generic [ref=e100]:
+          - paragraph [ref=e101]: 高质量数据集是指经过采集、加工等数据处理，可直接用于人工智能模型开发训练，能有效提升模型性能的数据的集合，已成为训练高效人工智能模型的关键支撑。
+          - paragraph [ref=e102]: 随着“人工智能+”行动的深入推进，部分垂类模型缺乏高质量数据集支持的情况日益突出，基于此，浙江大数据交易中心特此开展高质量数据集征集工作，征集工业制造、医疗卫生、交通运输、城市治理、教育教学、金融服务、科技创新、文化旅游、具身智能、智能驾驶、农业农村、绿色低碳、气象服务、低空经济、智慧海洋、商贸流通、应急管理、人力资源等领域的高质量数据集。
+          - paragraph [ref=e103]: 热忱欢迎掌握相关领域高质量数据集的单位参与征集，携手共建高质量数据要素供给生态，推动数据要素市场化配置改革和“人工智能+”行动同频共振。
+          - paragraph [ref=e104]:
+            - img "电话" [ref=e105]
+            - generic [ref=e106]: 致电 0571-56132050
+        - paragraph [ref=e108]
+    - paragraph [ref=e110]: 高质量数据集建设方法覆盖数据集全生命周期的系统性工程
+    - generic [ref=e111]:
+      - paragraph [ref=e112]: 专区特色主题安全、可信、持续创新的数据产品与服务
+      - generic [ref=e113]:
+        - generic [ref=e114]:
+          - generic [ref=e115] [cursor=pointer]: 全部
+          - generic [ref=e116] [cursor=pointer]: API
+          - generic [ref=e117] [cursor=pointer]: 数据集
+          - generic [ref=e118] [cursor=pointer]: 数据服务
+        - generic [ref=e123]:
+          - paragraph [ref=e124]: "1"
+          - paragraph [ref=e125]: /
+          - paragraph [ref=e126]: "2"
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - generic [ref=e131] [cursor=pointer]:
+            - generic [ref=e132]:
+              - paragraph [ref=e133]:
+                - generic [ref=e134]: 大模型语料
+              - paragraph [ref=e136]:
+                - generic [ref=e137]:
+                  - generic [ref=e138]: 多模态数据
+                  - generic [ref=e139]: 大模型训练
+              - paragraph [ref=e140]: 为大模型的预训练提供核心“知识输入”
+            - paragraph [ref=e141]: 大模型语料
+          - generic [ref=e142] [cursor=pointer]:
+            - generic:
+              - paragraph [ref=e143]:
+                - generic [ref=e144]: 海洋高质量数据集
+              - paragraph [ref=e146]:
+                - generic [ref=e147]:
+                  - generic [ref=e148]: 海洋生态
+                  - generic [ref=e149]: 海域环境
+              - paragraph: 赋能海洋经济高质量发展
+            - paragraph [ref=e151]: 海洋高质量数据集
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - generic [ref=e154]: 热门
+            - generic [ref=e155]:
+              - generic [ref=e156]: 进口商品归类与风险识别数据集
+              - generic [ref=e157]: 本数据集以不小于1TB的建设规模为目标，覆盖进口清单数据、商品基本要素、HS编码与税率等多维数据，共同构成可检索、可追溯、可建模、可复用的数据底座。
+              - generic [ref=e158]:
+                - generic [ref=e159]: 人工交付
+                - generic [ref=e160]: 金融科技
+                - generic [ref=e161]: 风险管控
+            - generic [ref=e162]:
+              - paragraph: 面议
+              - paragraph [ref=e163]:
+                - generic [ref=e164]: 立即咨询
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e168]: 多病种诊疗数据集
+              - generic [ref=e169]: 覆盖就诊全过程的就诊时间、科室分类、诊断信息、病史信息及就诊路径等全病程结构化数据。
+              - generic [ref=e170]:
+                - generic [ref=e171]: 人工交付
+                - generic [ref=e172]: 医疗卫生
+                - generic [ref=e173]: 智能诊断
+            - generic [ref=e174]:
+              - paragraph: 面议
+              - paragraph [ref=e175]:
+                - generic [ref=e176]: 立即咨询
+          - generic [ref=e178]:
+            - generic [ref=e179]: 热门
+            - generic [ref=e180]:
+              - generic [ref=e181]: 电动工具与配件销售稳定度数据
+              - generic [ref=e182]: 分析电动工具及配件在各省的销售稳定系数与级别，评估产品表现，识别市场波动，科学预测需求，指导企业采购与库存决策。
+              - generic [ref=e183]:
+                - generic [ref=e184]: 人工交付
+                - generic [ref=e185]: 电商消费
+                - generic [ref=e186]: 供应链管理
+            - generic [ref=e187]:
+              - paragraph: 面议
+              - paragraph [ref=e188]:
+                - generic [ref=e189]: 立即咨询
+          - generic [ref=e191]:
+            - generic [ref=e192]:
+              - generic [ref=e193]: "\"AI+准度领航\"数据质控合规系统"
+              - generic [ref=e194]: "\"AI+准度领航\"针对政务数据 “找不全、管不细、用不好” 痛点，以 “三库协同” 构建全生命周期治理体系，智能探查、诊断、治理并监控，助力数据资产化，夯实数字化治理底座。"
+              - generic [ref=e195]:
+                - generic [ref=e196]: 人工交付
+                - generic [ref=e197]: 企业服务
+                - generic [ref=e198]: 运营优化
+            - generic [ref=e199]:
+              - paragraph: 面议
+              - paragraph [ref=e200]:
+                - generic [ref=e201]: 立即咨询
+          - generic [ref=e203]:
+            - generic [ref=e204]: 热门
+            - generic [ref=e205]:
+              - generic [ref=e206]: 健康人群多模态数据集
+              - generic [ref=e207]: 本数据集为健康个体提供个性化报告与风险识别，助力健康管理公司制定干预计划，辅助企业识别亚健康人群、降低医疗支出，支撑医美机构定制护理方案，供科研/AI企业训练预测模型。
+              - generic [ref=e208]:
+                - generic [ref=e209]: 人工交付
+                - generic [ref=e210]: 医疗卫生
+                - generic [ref=e211]: 智能诊断
+            - generic [ref=e212]:
+              - paragraph: 面议
+              - paragraph [ref=e213]:
+                - generic [ref=e214]: 立即咨询
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - generic [ref=e218]: 肿瘤人群临床多模态综合数据集
+              - generic [ref=e219]: 确诊肿瘤患者的血液（血浆/血清）、尿液或组织样本经高通量代谢组学分析得到的数据集，可反映体内代谢网络变化，是探索肿瘤机制、筛选标志物、构建早筛及辅助诊断模型的重要基础。
+              - generic [ref=e220]:
+                - generic [ref=e221]: 人工交付
+                - generic [ref=e222]: 医疗卫生
+                - generic [ref=e223]: 智能诊断
+            - generic [ref=e224]:
+              - paragraph: 面议
+              - paragraph [ref=e225]:
+                - generic [ref=e226]: 立即咨询
+    - generic [ref=e228]:
+      - paragraph [ref=e229]: 专区动态政策了解行业前线资讯和政策
+      - generic [ref=e232]:
+        - generic [ref=e233] [cursor=pointer]:
+          - generic [ref=e234]: 专区动态
+          - generic [ref=e236]: 国家数据局高质量数据集建设先行先试工作启动
+        - generic [ref=e237] [cursor=pointer]:
+          - generic [ref=e238]: 专区动态
+          - generic [ref=e240]: 高质量数据集典型案例发布
+        - generic [ref=e241] [cursor=pointer]:
+          - generic [ref=e242]: 专区动态
+          - generic [ref=e244]: 《高质量数据集建设指引》发布
+        - generic [ref=e245] [cursor=pointer]:
+          - generic [ref=e246]: 专家解读
+          - generic [ref=e248]: 推进高质量数据集建设 筑牢数智时代新基座
+    - generic [ref=e251]:
+      - generic [ref=e252]: 浙江大数据交易服务平台邀请您一起共建数据生态
+      - generic [ref=e253]:
+        - img "email" [ref=e255]
+        - generic [ref=e256]: service@zjdex.com
+  - generic [ref=e259]:
+    - generic [ref=e260]:
+      - generic [ref=e261]:
+        - list [ref=e262]:
+          - listitem [ref=e263] [cursor=pointer]: 首页
+          - listitem [ref=e264] [cursor=pointer]: 供给大厅
+          - listitem [ref=e265] [cursor=pointer]: 交易服务
+          - listitem [ref=e266] [cursor=pointer]: 新闻资讯
+        - list [ref=e267]:
+          - listitem [ref=e268]: 友情链接
+          - listitem [ref=e269] [cursor=pointer]: 浙报数字文化集团股份有限公司
+          - listitem [ref=e270] [cursor=pointer]: 浙江省金融控股有限公司
+          - listitem [ref=e271] [cursor=pointer]: 杭州安恒信息技术股份有限公司
+        - list [ref=e272]:
+          - listitem [ref=e273]: 关于我们
+          - listitem [ref=e274] [cursor=pointer]: 公司简介
+          - listitem [ref=e275] [cursor=pointer]: 加入我们
+        - list [ref=e276]:
+          - listitem [ref=e277]: 联系方式
+          - listitem [ref=e278]: 浙江大数据交易中心有限公司
+          - listitem [ref=e279]: 杭州市滨江区缤纷街615号自贸大厦6层
+          - listitem [ref=e280]: 0571-56132050工作日（9:00～17:30）
+      - paragraph [ref=e282]: 关注公众号
+    - generic [ref=e284]:
+      - generic [ref=e285]: 浙江大数据交易中心有限公司 版权所有©2016-2025
+      - generic [ref=e286] [cursor=pointer]: 浙ICP备20000757号-1

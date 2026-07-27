@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - heading "全国数据集与全球产业情报" [level=1] [ref=e5]
+      - paragraph [ref=e6]: 公开数据集目录、数据要素产业资讯、全球医疗数据动态统一采集；每次运行保留来源快照与更新时间。
+    - generic [ref=e7]:
+      - link [ref=e8] [cursor=pointer]:
+        - /url: /
+        - button "返回资产平台" [ref=e9]
+      - button "刷新页面" [ref=e10] [cursor=pointer]
+      - button "抓取数据集" [ref=e11] [cursor=pointer]
+      - button "抓取采购需求" [ref=e12] [cursor=pointer]
+      - button "抓取新闻" [ref=e13] [cursor=pointer]
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - heading "来源健康与调度" [level=2] [ref=e17]
+      - table [ref=e19]:
+        - rowgroup [ref=e20]:
+          - row [ref=e21]:
+            - columnheader "来源" [ref=e22]
+            - columnheader "范围" [ref=e23]
+            - columnheader "类型" [ref=e24]
+            - columnheader "状态" [ref=e25]
+            - columnheader "最近结果" [ref=e26]
+            - columnheader "更新时间" [ref=e27]
+            - columnheader "操作" [ref=e28]
+        - rowgroup
+    - generic [ref=e30]:
+      - heading "当前告警" [level=2] [ref=e31]
+      - button "检查过期" [ref=e32] [cursor=pointer]
+  - generic [ref=e33]:
+    - generic [ref=e34]:
+      - heading "情报内容" [level=2] [ref=e35]
+      - generic [ref=e36]: 所有结果均可追溯至来源链接和抓取快照
+    - generic [ref=e37]:
+      - button "医疗商务机会" [ref=e38] [cursor=pointer]
+      - button "客户跟进工作台" [ref=e39] [cursor=pointer]
+      - button "数据集目录" [ref=e40] [cursor=pointer]
+      - button "产业新闻" [ref=e41] [cursor=pointer]
+      - button "咨询摘要" [ref=e42] [cursor=pointer]
+      - button "运行记录" [ref=e43] [cursor=pointer]
+      - button "原始快照" [ref=e44] [cursor=pointer]
+  - generic [ref=e45]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。

@@ -1,0 +1,60 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - generic [ref=f4e5]:
+          - generic [ref=f4e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=f4e7]
+          - paragraph [ref=f4e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=f4e9]:
+          - button "刷新当前数据" [ref=f4e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=f4e11] [cursor=pointer]
+      - navigation "主要功能" [ref=f4e12]:
+        - button "总览" [ref=f4e13] [cursor=pointer]
+        - button "全国找数据" [active] [ref=f4e14] [cursor=pointer]
+        - button "商务机会" [ref=f4e15] [cursor=pointer]
+        - button "价格决策" [ref=f4e16] [cursor=pointer]
+        - button "产业情报" [ref=f4e17] [cursor=pointer]
+        - button "数据运营" [ref=f4e18] [cursor=pointer]
+      - generic [ref=f4e19]:
+        - generic [ref=f4e20]: 实时联网与自动调度正常
+        - generic [ref=f4e23]: 23/23 家交易所有结构化索引 · 23 家索引新鲜 · 严格结果仅含可打开详情
+    - main [ref=f4e24]:
+      - text: 公开市场证据
+      - generic [ref=f4e75]:
+        - generic [ref=f4e76]:
+          - generic [ref=f4e77]:
+            - heading "全国找数据" [level=2] [ref=f4e78]
+            - paragraph [ref=f4e79]: 先按疾病、模态或机构检索全国交易所，再查看平台已收录的数据目录。
+          - generic [ref=f4e80]: 结果均可追溯至来源链接、抓取时间和原始快照
+        - generic [ref=f4e81]:
+          - generic [ref=f4e82]:
+            - button "全国交易所检索" [ref=f4e83] [cursor=pointer]
+            - button "已收录数据目录" [ref=f4e84] [cursor=pointer]
+          - generic [ref=f4e85]:
+            - generic [ref=f4e86]:
+              - generic [ref=f4e87]:
+                - generic [ref=f4e88]:
+                  - generic [ref=f4e89]: 跨交易所发现
+                  - strong [ref=f4e90]: 全国数据交易所实时检索
+                - generic [ref=f4e91]: 可联网刷新
+              - paragraph [ref=f4e93]: 按疾病、模态、机构或数据主题查询。系统并发刷新支持定向检索的公开交易所，并保留本次来源快照。
+              - generic [ref=f4e94]:
+                - textbox "疾病、模态、机构或数据主题" [ref=f4e95]: 前列腺
+                - generic [ref=f4e96]:
+                  - checkbox "高质量数据集" [checked] [ref=f4e97]
+                  - text: 高质量数据集
+                - generic [ref=f4e98]:
+                  - checkbox "本次强制联网" [checked] [ref=f4e99]
+                  - text: 本次强制联网
+                - button "实时检索" [ref=f4e100] [cursor=pointer]
+              - generic "常用检索示例" [ref=f4e101]:
+                - generic [ref=f4e102]: 常用：
+                - button "前列腺" [ref=f4e103] [cursor=pointer]
+                - button "肺癌影像" [ref=f4e104] [cursor=pointer]
+                - button "病理切片" [ref=f4e105] [cursor=pointer]
+                - button "真实世界数据" [ref=f4e106] [cursor=pointer]
+              - paragraph [ref=f4e107]: 强制联网通常需要 5-15 秒。平台不绕过登录或付费访问；未检出不等于全国不存在。
+            - paragraph [ref=f4e109]: 输入主题后开始检索。智能体收到相同问题时也会自动调用这条工作流。
+    - generic [ref=f4e71]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=f4e72] [cursor=pointer]

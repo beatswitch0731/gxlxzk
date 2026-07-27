@@ -1,0 +1,57 @@
+- generic [ref=f2e2]:
+  - button "打开会话菜单" [ref=f2e3]
+  - complementary [ref=f2e6]:
+    - generic [ref=f2e14]:
+      - heading "数据交易助手" [level=1] [ref=f2e15]
+      - generic [ref=f2e16]: 市场情报与价格参考
+    - button "新建分析 ⌘ K" [ref=f2e17] [cursor=pointer]:
+      - generic [ref=f2e21]: 新建分析
+      - generic [ref=f2e22]: ⌘ K
+    - generic [ref=f2e23]: 最近对话
+    - generic [ref=f2e25] [cursor=pointer]:
+      - generic [ref=f2e29]: 会话 33d75763
+      - generic [ref=f2e30]: 11分钟前
+    - generic [ref=f2e31]:
+      - generic [ref=f2e32]: 数据源持续监测
+      - generic [ref=f2e36]: 来源可追溯，结论需人工核验
+  - main [ref=f2e37]:
+    - generic [ref=f2e38]:
+      - generic [ref=f2e39]: 医疗商务助手
+      - generic [ref=f2e41]:
+        - combobox "DeepSeek 模型" [ref=f2e46] [cursor=pointer]:
+          - option "V4 Flash · 省额度" [selected]
+          - option "V4 Pro · 高质量"
+        - combobox "思考模式" [ref=f2e60] [cursor=pointer]:
+          - option "快速回答" [selected]
+          - option "思考模式"
+        - generic [ref=f2e61]: AI 服务在线
+        - button "7日产业情报看板" [ref=f2e64] [cursor=pointer]:
+          - generic [ref=f2e66]: 7日看板
+        - button "设置" [ref=f2e67] [cursor=pointer]
+    - generic [ref=f2e70]:
+      - heading "今天想了解什么？" [level=2] [ref=f2e75]
+      - paragraph [ref=f2e76]: 我可以帮你查询挂牌数据产品、比较市场价格、核验来源并整理下一步商务行动。
+      - generic [ref=f2e77]:
+        - button "今日重点商务机会 按时效、预算与证据完整度排序" [ref=f2e78] [cursor=pointer]:
+          - generic [ref=f2e82]:
+            - strong [ref=f2e83]: 今日重点商务机会
+            - generic [ref=f2e84]: 按时效、预算与证据完整度排序
+        - button "客户跟进建议 聚焦高价值客户与下一步待办" [ref=f2e88] [cursor=pointer]:
+          - generic [ref=f2e94]:
+            - strong [ref=f2e95]: 客户跟进建议
+            - generic [ref=f2e96]: 聚焦高价值客户与下一步待办
+        - button "近7日产业简报 国内外动态、图表与简练结论" [ref=f2e100] [cursor=pointer]:
+          - generic [ref=f2e109]:
+            - strong [ref=f2e110]: 近7日产业简报
+            - generic [ref=f2e111]: 国内外动态、图表与简练结论
+        - button "检查数据可信度 来源、快照、更新时间与采集告警" [ref=f2e115] [cursor=pointer]:
+          - generic [ref=f2e120]:
+            - strong [ref=f2e121]: 检查数据可信度
+            - generic [ref=f2e122]: 来源、快照、更新时间与采集告警
+    - generic [ref=f2e126]:
+      - generic [ref=f2e127]:
+        - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=f2e132]
+        - button "发送消息" [ref=f2e133] [cursor=pointer]
+      - generic [ref=f2e136]:
+        - generic [ref=f2e137]: V4 Flash · 快速回答 · 最多 800 tokens
+        - generic [ref=f2e139]: AI 结论需核验来源

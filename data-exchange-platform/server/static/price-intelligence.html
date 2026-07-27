@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>数据交易价格情报与防亏审查</title>
+  <link rel="stylesheet" href="/static/agent-widget.css">
+  <script>if(new URLSearchParams(location.search).get('embedded')==='1')document.documentElement.classList.add('embedded')</script>
+  <style>
+    :root{--ink:#182027;--muted:#65727c;--line:#dce2e5;--paper:#fff;--bg:#f2f5f3;--green:#0b6b4f;--green2:#dff3eb;--amber:#a75c00;--amber2:#fff0d6;--red:#a83232;--red2:#fee8e5;--blue:#315d89}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+    a{color:var(--blue)} button,input,select{font:inherit} button{cursor:pointer}
+    .wrap{max-width:1320px;margin:auto;padding:24px}.header{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:20px}
+    h1{font-size:27px;margin:0 0 8px}.subtitle{color:var(--muted);font-size:14px}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav a{padding:9px 13px;border:1px solid var(--line);background:#fff;border-radius:8px;text-decoration:none;color:var(--ink);font-size:13px}
+    .notice{padding:12px 15px;border-left:4px solid var(--amber);background:var(--amber2);border-radius:6px;margin-bottom:18px;font-size:14px}
+    .metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}.metric,.card{background:var(--paper);border:1px solid var(--line);border-radius:11px;box-shadow:0 3px 12px rgba(35,50,45,.04)}
+    .metric{padding:15px}.metric strong{display:block;font-size:25px;margin-bottom:4px}.metric span{color:var(--muted);font-size:12px}
+    button.metric{width:100%;border:1px solid var(--line);color:var(--ink);text-align:left;transition:border-color .16s ease,transform .16s ease,box-shadow .16s ease}
+    button.metric:hover{border-color:#9fb5aa;box-shadow:0 7px 20px rgba(35,50,45,.09)}button.metric:active{transform:translateY(1px)}button.metric:focus-visible{outline:3px solid rgba(11,107,79,.2);outline-offset:2px}
+    button.metric small{display:block;color:var(--green);font-size:11px;margin-top:7px;font-weight:700}
+    .grid{display:grid;grid-template-columns:380px 1fr;gap:18px}.card{padding:18px;margin-bottom:18px}.card h2{font-size:18px;margin:0 0 5px}.help{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:15px}
+    .fields{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field.full{grid-column:1/-1}.field label{display:block;font-size:12px;color:#536069;margin-bottom:5px}.field input,.field select{width:100%;padding:9px 10px;border:1px solid #cfd7db;border-radius:7px;background:#fff}.actions{display:flex;gap:9px;margin-top:15px}
+    .primary,.secondary{border:0;border-radius:7px;padding:10px 15px;font-weight:700}.primary{background:var(--green);color:#fff;flex:1}.secondary{background:#edf1f2;color:#344149}
+    .empty{min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:30px}.loading{opacity:.65;pointer-events:none}
+    .result-top{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;flex-wrap:wrap}.result-top .badge{max-width:100%;white-space:normal}.verdict{font-size:24px;font-weight:800}.badge{display:inline-block;padding:4px 9px;border-radius:999px;font-size:12px;font-weight:700}.badge.low,.badge.insufficient{background:var(--amber2);color:var(--amber)}.badge.medium{background:#e6eff9;color:var(--blue)}.badge.high,.badge.accept{background:var(--green2);color:var(--green)}.badge.negotiate{background:var(--red2);color:var(--red)}.badge.verify{background:var(--amber2);color:var(--amber)}
+    .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:17px 0}.price{padding:12px;background:#f6f8f7;border-radius:8px}.price span{display:block;color:var(--muted);font-size:11px}.price strong{font-size:20px;display:block;margin-top:5px}
+    .formula{font-family:Consolas,monospace;background:#202b2f;color:#dff3eb;border-radius:7px;padding:10px 12px;font-size:13px}.band{position:relative;height:58px;margin:18px 8px 8px}.band-line{position:absolute;left:0;right:0;top:27px;height:8px;border-radius:10px;background:linear-gradient(90deg,#dae8e2,#4a9b7e,#f3b65e)}.mark{position:absolute;top:12px;transform:translateX(-50%);text-align:center;font-size:10px;white-space:nowrap}.mark:after{content:"";display:block;width:2px;height:24px;background:#26353b;margin:3px auto}.mark.quote{font-weight:800;color:var(--red)}.mark.quote:after{background:var(--red);width:3px}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.list{margin:8px 0 0;padding-left:20px;font-size:13px;line-height:1.8}.section-title{font-size:14px;margin:17px 0 8px}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;font-size:12px;min-width:850px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e8edef;vertical-align:top}th{background:#f4f7f6;color:#526068;position:sticky;top:0}tr:last-child td{border-bottom:0}.source{max-width:220px}.muted{color:var(--muted)}.danger{color:var(--red);font-weight:700}.good{color:var(--green);font-weight:700}
+    .record-button{border:0;background:transparent;color:var(--blue);padding:0;text-align:left;font-weight:800}.record-button:hover{text-decoration:underline}.source-proof{display:inline-flex;align-items:center;gap:5px;margin-top:4px;font-weight:700}.source-proof.pending{color:var(--amber);font-weight:650}
+    dialog{width:min(1120px,calc(100vw - 32px));max-height:calc(100dvh - 40px);padding:0;border:0;border-radius:12px;color:var(--ink);box-shadow:0 25px 80px rgba(18,32,28,.25)}dialog::backdrop{background:rgba(24,32,39,.48);backdrop-filter:blur(2px)}.dialog-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:18px 20px;border-bottom:1px solid var(--line)}.dialog-head h2{margin:0 0 4px}.dialog-head button{flex:0 0 auto}.dialog-body{padding:16px 20px 20px;overflow:auto;max-height:calc(100dvh - 145px)}.dialog-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.dialog-tools input{flex:1;min-width:220px}.dialog-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}.evidence-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.evidence-detail-grid>div{padding:11px;background:#f5f8f6;border-radius:8px}.evidence-detail-grid span{display:block;color:var(--muted);font-size:11px}.evidence-detail-grid strong{display:block;margin-top:3px;overflow-wrap:anywhere}.evidence-note{margin-top:12px;padding:12px;border-left:3px solid var(--amber);background:var(--amber2)}
+    details summary{cursor:pointer;font-weight:700}.toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.toolbar .actions{margin:0}.check{display:flex;align-items:center;gap:7px;font-size:13px}.check input{width:auto}.error{padding:12px;background:var(--red2);color:var(--red);border-radius:7px;font-size:13px}
+    html.embedded .header{display:none}html.embedded .wrap{max-width:none;padding:16px}html.embedded body{background:#fff}
+    @media(max-width:1000px){.metrics{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.header{display:block}.nav{margin-top:12px}html.embedded .header{display:none}}@media(max-width:640px){.wrap{padding:14px}.fields,.two,.price-grid,.evidence-detail-grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.dialog-head,.dialog-body{padding-left:14px;padding-right:14px}}
+  </style>
+  <link rel="stylesheet" href="/static/platform-v2.css">
+</head>
+<body class="platform-page pricing-page">
+<div class="wrap">
+  <header class="header">
+    <div>
+      <div class="price-kicker">单位价格 · 可比口径 · 证据置信度</div>
+      <h1>数据交易价格情报与防亏审查</h1>
+      <div class="subtitle">把“听说的价格”拆成可追溯证据，把报价差额算成明确的利润或多付风险。</div>
+    </div>
+    <nav class="nav">
+      <a href="/intelligence">统一工作台</a><a href="#agent" onclick="window.openAgentWidget();return false;">智能助手</a><a href="/docs">API</a>
+    </nav>
+  </header>
+
+  <div class="pricing-steps" aria-label="报价审查流程">
+    <div><span>1</span><strong>描述交易</strong><small>角色、单价、数量与授权</small></div>
+    <div><span>2</span><strong>匹配证据</strong><small>单位归一与可比度筛选</small></div>
+    <div><span>3</span><strong>形成策略</strong><small>目标价、底线与谈判问题</small></div>
+  </div>
+  <div id="notice" class="notice">正在加载证据可信度状态…</div>
+  <section id="metrics" class="metrics"></section>
+
+  <main class="grid">
+    <div>
+      <section class="card" id="review-card">
+        <div class="section-kicker">核心决策工具</div>
+        <h2>报价防亏审查</h2>
+        <div class="help">先选你在交易中的角色。同样是 30 元/例对比 50 元/例：卖方可能少收 20 元，买方则可能节省 20 元，但都要先看证据置信度。</div>
+        <form id="review-form">
+          <div class="fields">
+            <div class="field full"><label>交易角色</label><select id="role"><option value="seller">我是卖方 / 对客户报价</option><option value="buyer">我是买方 / 向供应商采购</option><option value="intermediary">我是中间商 / 同时看进货与销售</option></select></div>
+            <div class="field"><label>当前报价单价（元）</label><input id="quote" type="number" min="0.01" step="0.01" value="30" required></div>
+            <div class="field"><label>数量</label><input id="quantity" type="number" min="1" step="1" value="1000" required></div>
+            <div class="field"><label>计价单位</label><select id="unit"><option value="case">例</option><option value="patient">患者</option><option value="record">条记录</option><option value="image">张影像</option><option value="study">次检查</option><option value="slide">张切片</option><option value="specialty">专科</option><option value="dataset">数据集</option></select></div>
+            <div class="field"><label>数据模态</label><select id="modality"><option value="">不限 / 先看大类</option><option>文本EMR</option><option>影像DICOM</option><option>病理WSI</option><option>多模态融合</option><option>手术数据</option></select></div>
+            <div class="field"><label>疾病 / 专科</label><input id="specialty" placeholder="如：肝癌、心血管"></div>
+            <div class="field"><label>授权范围</label><select id="license"><option value="">未明确</option><option>科研使用</option><option>商业模型训练</option><option>商业使用</option><option>可转授权</option></select></div>
+            <div class="field full" id="acquisition-field" style="display:none"><label>进货单价（元）</label><input id="acquisition" type="number" min="0.01" step="0.01" value="20"></div>
+          </div>
+          <div class="actions"><button class="primary" type="submit">计算价格差与交易风险</button></div>
+        </form>
+      </section>
+
+      <section class="card">
+        <details>
+          <summary>录入一条真实成交 / 报价证据</summary>
+          <div class="help" style="margin-top:10px">内部报价可设为不公开；仍会进入内部基准，但页面不会暴露来源名称和链接。</div>
+          <form id="evidence-form">
+            <div class="fields">
+              <div class="field full"><label>证据标题</label><input id="ev-title" required placeholder="如：某医院肝癌多模态数据供应商报价"></div>
+              <div class="field"><label>价格口径</label><select id="ev-claim"><option value="transaction">已成交</option><option value="quote">供应商/客户报价</option><option value="listing">挂牌价</option><option value="procurement">采购预算/中标价</option><option value="research">调研参考</option></select></div>
+              <div class="field"><label>来源权威性</label><select id="ev-authority"><option value="official_transaction">官方成交</option><option value="official_award">官方中标</option><option value="official_listing">官方挂牌</option><option value="official_budget">官方预算</option><option value="internal_quote">内部可归因报价</option><option value="reputable_secondary">权威二手来源</option><option value="research">行业调研</option></select></div>
+              <div class="field"><label>总价（元）</label><input id="ev-price" type="number" min="0.01" step="0.01" required></div>
+              <div class="field"><label>数量</label><input id="ev-quantity" type="number" min="0.01" step="0.01" required></div>
+              <div class="field"><label>单位</label><select id="ev-unit"><option value="case">例</option><option value="patient">患者</option><option value="record">条</option><option value="image">张影像</option><option value="study">次检查</option><option value="slide">张切片</option><option value="specialty">专科</option><option value="dataset">数据集</option></select></div>
+              <div class="field"><label>模态</label><input id="ev-modality" placeholder="文本EMR / 影像DICOM"></div>
+              <div class="field"><label>专科</label><input id="ev-specialty" placeholder="肝癌 / 心血管"></div>
+              <div class="field"><label>发布日期</label><input id="ev-date" type="date"></div>
+              <div class="field"><label>来源名称</label><input id="ev-source" required placeholder="交易所 / 供应商 / 公告"></div>
+              <div class="field full"><label>来源链接或内部引用</label><input id="ev-url" required placeholder="https://… 或 internal://quote/编号"></div>
+              <div class="field full"><label class="check"><input id="ev-public" type="checkbox" checked> 来源可在页面公开</label></div>
+            </div>
+            <div class="actions"><button class="primary" type="submit">保存并进入证据账本</button></div>
+          </form>
+          <div id="ev-message" style="margin-top:10px"></div>
+        </details>
+      </section>
+    </div>
+
+    <div>
+      <section id="result" class="card empty"><div class="empty-state"><span class="empty-mark">¥</span><strong>等待一笔待审查报价</strong><p>填写左侧报价后，这里会显示价格区间、潜在损益、计算公式、证据来源与谈判问题。</p></div></section>
+    </div>
+  </main>
+
+  <section class="card">
+    <div class="toolbar">
+      <div><h2>价格证据账本</h2><div class="help" style="margin:0">“可入基准”不等于高置信度；至少 3 个观察、2 个独立来源才形成低置信度参考。</div></div>
+      <div class="actions"><button class="secondary" id="sync">同步现有价格数据</button><select id="evidence-filter"><option value="">全部证据</option><option value="true">仅可入基准</option><option value="false">仅排除项</option></select></div>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th>状态</th><th>数据 / 口径</th><th>单位价格</th><th>来源</th><th>核验</th><th>日期</th><th>说明</th></tr></thead><tbody id="evidence-body"></tbody></table></div>
+  </section>
+</div>
+
+<dialog id="evidence-dialog" aria-labelledby="evidence-dialog-title">
+  <div class="dialog-head">
+    <div><h2 id="evidence-dialog-title">价格证据明细</h2><p id="evidence-dialog-subtitle" class="muted">逐条查看数据、计价单位和证据详情页</p></div>
+    <button class="secondary" type="button" onclick="document.getElementById('evidence-dialog').close()">关闭</button>
+  </div>
+  <div class="dialog-body">
+    <div id="evidence-dialog-tools" class="dialog-tools"></div>
+    <div id="evidence-dialog-content"></div>
+    <div id="evidence-dialog-footer" class="dialog-footer"></div>
+  </div>
+</dialog>
+
+<script>
+const API='/api/price-intelligence';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>v===null||v===undefined?'-':Number(v).toLocaleString('zh-CN',{maximumFractionDigits:2});
+async function request(path, options={}) {
+  const res=await fetch(API+path,{headers:{'Content-Type':'application/json'},...options});
+  const data=await res.json().catch(()=>({detail:'服务返回异常'}));
+  if(!res.ok) throw new Error(typeof data.detail==='string'?data.detail:JSON.stringify(data.detail));
+  return data;
+}
+async function loadOverview(){
+  const o=await request('/overview');
+  document.getElementById('notice').textContent=o.warning;
+  const cards=[
+    ['证据总数',o.total_evidence,'all'],
+    ['可入基准',o.eligible_evidence,'eligible'],
+    ['独立来源',o.distinct_sources,'sources'],
+    ['完全核验',o.verified_evidence,'verified'],
+    ['报价审查',o.quote_reviews,'reviews']
+  ];
+  document.getElementById('metrics').innerHTML=cards.map(([a,b,mode])=>`<button type="button" class="metric" onclick="openMetricDetail('${mode}')"><strong>${money(b)}</strong><span>${a}</span><small>查看明细 →</small></button>`).join('');
+}
+function sourceProof(r,label){
+  if(r.source_link_status==='detail')return `<a class="source-proof" href="${esc(r.source_url)}" target="_blank" rel="noopener noreferrer">${esc(label||r.source_name)} · 打开详情页 →</a>`;
+  if(r.source_link_status==='internal')return `<span class="source-proof pending">内部证据，不公开链接</span>`;
+  return `<span class="source-proof pending">${esc(label||r.source_name||'来源')} · 仅门户或缺少详情页</span>`;
+}
+function evidenceRow(r){
+  const eligible=r.benchmark_eligible?'<span class="badge accept">可入基准</span>':'<span class="badge insufficient">排除</span>';
+  return `<tr><td>${eligible}</td><td><button class="record-button" type="button" onclick="openEvidenceRecord('${esc(r.evidence_id)}')">${esc(r.title)}</button><br><span class="muted">${esc(r.claim_type)} · ${esc(r.modality||'模态未标注')} · ${esc(r.specialty||'专科未标注')}</span></td><td><strong>${r.unit_price?money(r.unit_price)+' 元/'+esc(r.unit_label):'-'}</strong><br><span class="muted">总价 ${money(r.price_amount)} / 数量 ${money(r.quantity)} ${esc(r.unit_label||'')}</span></td><td class="source">${sourceProof(r,r.source_name)}<br><span class="muted">${esc(r.source_authority)}</span></td><td>${esc(r.verification_status)}<br><span class="muted">证据分 ${money(r.evidence_score)}</span></td><td>${esc(r.published_at||r.captured_at?.slice(0,10)||'-')}</td><td>${esc(r.exclusion_reason||r.derivation_note||'—')}</td></tr>`;
+}
+async function loadEvidence(){
+  const filter=document.getElementById('evidence-filter').value;
+  const q=filter?`?eligible=${filter}`:'';
+  const rows=(await request('/evidence'+q)).data;
+  document.getElementById('evidence-body').innerHTML=rows.map(evidenceRow).join('')||'<tr><td colspan="7" class="muted">暂无证据</td></tr>';
+}
+let evidenceExplorer={mode:'all',offset:0,limit:50,query:''};
+async function openMetricDetail(mode){
+  const dialog=document.getElementById('evidence-dialog');
+  evidenceExplorer={mode,offset:0,limit:50,query:''};
+  dialog.showModal();
+  await loadMetricDetail();
+}
+async function loadMetricDetail(){
+  const {mode,offset,limit,query}=evidenceExplorer;
+  const title={all:'全部价格证据',eligible:'可入基准证据',sources:'独立证据来源',verified:'完全核验证据',reviews:'报价审查记录'}[mode]||'价格证据明细';
+  document.getElementById('evidence-dialog-title').textContent=title;
+  document.getElementById('evidence-dialog-subtitle').textContent='数字来自数据库实时统计；点击证据名称可查看计价口径和具体来源。';
+  const tools=document.getElementById('evidence-dialog-tools');
+  const content=document.getElementById('evidence-dialog-content');
+  const footer=document.getElementById('evidence-dialog-footer');
+  tools.innerHTML=mode==='sources'||mode==='reviews'?'':`<input id="evidence-dialog-query" value="${esc(query)}" placeholder="搜索数据、来源、专科或模态" onkeydown="if(event.key==='Enter')searchEvidenceDialog()"><button type="button" onclick="searchEvidenceDialog()">搜索</button>`;
+  content.innerHTML='<div class="muted">正在读取明细…</div>';footer.innerHTML='';
+  if(mode==='sources'){
+    const d=await request('/sources?eligible=true');
+    content.innerHTML=`<div class="table-wrap"><table><thead><tr><th>来源</th><th>可入基准证据</th><th>完全核验</th><th>最高证据分</th><th>最近采集</th></tr></thead><tbody>${d.data.map(r=>`<tr><td><strong>${esc(r.source_name)}</strong><div class="muted">${esc(r.source_authority)}</div>${r.source_link_status==='detail'?`<a href="${esc(r.representative_url)}" target="_blank" rel="noopener noreferrer">查看代表证据详情 →</a>`:'<span class="source-proof pending">缺少合格详情页</span>'}</td><td>${money(r.evidence_count)} 条</td><td>${money(r.verified_count)} 条</td><td>${money(r.max_score)}</td><td>${esc(r.last_captured_at?.slice(0,19)||'—')}</td></tr>`).join('')}</tbody></table></div>`;
+    footer.innerHTML=`<span class="muted">共 ${money(d.total)} 个独立来源</span>`;
+    return;
+  }
+  if(mode==='reviews'){
+    const d=await request(`/reviews?offset=${offset}&limit=${limit}`);
+    content.innerHTML=`<div class="table-wrap"><table><thead><tr><th>时间</th><th>审查对象</th><th>报价与数量</th><th>结论</th><th>潜在总差额</th></tr></thead><tbody>${d.data.map(r=>`<tr><td>${esc(r.created_at?.slice(0,19)||'—')}</td><td><strong>${esc(r.title||'未命名报价')}</strong><div class="muted">${esc(r.role)}</div></td><td>${money(r.quote_unit_price)} ${esc(r.currency)}/${esc(r.unit_label)}<div class="muted">${money(r.quantity)} ${esc(r.unit_label)}</div></td><td>${esc(r.verdict_label||r.verdict||'—')}<div class="muted">${esc(r.confidence||'')}</div></td><td>${money(r.total_exposure)} ${esc(r.currency)}</td></tr>`).join('')||'<tr><td colspan="5">暂无报价审查记录</td></tr>'}</tbody></table></div>`;
+    renderEvidencePager(d.total);
+    return;
+  }
+  const params=new URLSearchParams({offset:String(offset),limit:String(limit)});
+  if(mode==='eligible')params.set('eligible','true');
+  if(mode==='verified')params.set('verification_status','verified');
+  if(query)params.set('query',query);
+  const d=await request('/evidence?'+params);
+  content.innerHTML=`<div class="table-wrap"><table><thead><tr><th>状态</th><th>数据 / 口径</th><th>单位价格</th><th>来源</th><th>核验</th><th>日期</th><th>说明</th></tr></thead><tbody>${d.data.map(evidenceRow).join('')||'<tr><td colspan="7">没有符合条件的证据</td></tr>'}</tbody></table></div>`;
+  renderEvidencePager(d.total);
+}
+function renderEvidencePager(total){
+  const start=total?evidenceExplorer.offset+1:0;
+  const end=Math.min(total,evidenceExplorer.offset+evidenceExplorer.limit);
+  document.getElementById('evidence-dialog-footer').innerHTML=`<span class="muted">显示 ${money(start)}-${money(end)}，共 ${money(total)} 条</span><div class="actions"><button class="secondary" type="button" ${evidenceExplorer.offset<=0?'disabled':''} onclick="changeEvidencePage(-1)">上一页</button><button class="secondary" type="button" ${end>=total?'disabled':''} onclick="changeEvidencePage(1)">下一页</button></div>`;
+}
+function changeEvidencePage(direction){
+  evidenceExplorer.offset=Math.max(0,evidenceExplorer.offset+direction*evidenceExplorer.limit);
+  loadMetricDetail();
+}
+function searchEvidenceDialog(){
+  evidenceExplorer.query=document.getElementById('evidence-dialog-query')?.value.trim()||'';
+  evidenceExplorer.offset=0;
+  loadMetricDetail();
+}
+async function openEvidenceRecord(id){
+  const dialog=document.getElementById('evidence-dialog');
+  if(!dialog.open)dialog.showModal();
+  const r=await request('/evidence/'+encodeURIComponent(id));
+  document.getElementById('evidence-dialog-title').textContent=r.title;
+  document.getElementById('evidence-dialog-subtitle').textContent='单条价格证据的完整计价口径与来源核验信息';
+  document.getElementById('evidence-dialog-tools').innerHTML='';
+  document.getElementById('evidence-dialog-footer').innerHTML='';
+  document.getElementById('evidence-dialog-content').innerHTML=`
+    <div class="evidence-detail-grid">
+      <div><span>基准状态</span><strong>${r.benchmark_eligible?'可入基准':'排除'}</strong></div>
+      <div><span>价格口径</span><strong>${esc(r.claim_type)}</strong></div>
+      <div><span>核验状态 / 证据分</span><strong>${esc(r.verification_status)} / ${money(r.evidence_score)}</strong></div>
+      <div><span>归一单位价格</span><strong>${r.unit_price?money(r.unit_price)+' '+esc(r.currency)+'/'+esc(r.unit_label):'缺少可归一单位价格'}</strong></div>
+      <div><span>总价</span><strong>${money(r.price_amount)} ${esc(r.currency)}</strong></div>
+      <div><span>数量与单位</span><strong>${money(r.quantity)} ${esc(r.unit_label||r.unit||'未标注')}</strong></div>
+      <div><span>模态</span><strong>${esc(r.modality||'未标注')}</strong></div>
+      <div><span>疾病 / 专科</span><strong>${esc(r.specialty||'未标注')}</strong></div>
+      <div><span>发布日期</span><strong>${esc(r.published_at||'未公开')}</strong></div>
+      <div><span>来源名称</span><strong>${esc(r.source_name)}</strong></div>
+      <div><span>来源权威性</span><strong>${esc(r.source_authority)}</strong></div>
+      <div><span>证据快照</span><strong>${esc(r.snapshot_id||'未生成')}</strong></div>
+    </div>
+    <div class="evidence-note">${esc(r.exclusion_reason||r.derivation_note||'该记录没有额外说明。')}</div>
+    <div style="margin-top:14px">${sourceProof(r,'打开与本条数据对应的来源详情')}</div>`;
+}
+function markPosition(v,min,max){return Math.max(2,Math.min(98,(v-min)/(max-min||1)*100))}
+function renderResult(r){
+  const b=r.benchmark, ref=b.reference;
+  if(!ref){
+    document.getElementById('result').className='card';
+    document.getElementById('result').innerHTML=`<div class="result-top"><div><div class="verdict">证据不足</div><p>${esc(r.message)}</p></div><span class="badge insufficient">insufficient</span></div><h3 class="section-title">下一步补证</h3><ul class="list">${b.next_actions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+    return;
+  }
+  const vals=[ref.low_p25,ref.median_p50,ref.high_p75,r.quote_unit_price], min=Math.min(...vals)*.8, max=Math.max(...vals)*1.15;
+  const exposure=r.total_exposure===null?'暂不计算':`${r.total_exposure>=0?'+':''}${money(r.total_exposure)} 元`;
+  const evidence=b.evidence.map(e=>`<tr><td>${esc(e.title)}</td><td>${money(e.unit_price)} 元/${esc(e.unit_label)}</td><td>${esc(e.claim_type)}</td><td>${money(e.comparability_score*100)}%</td><td>${e.source_url?`<a href="${esc(e.source_url)}" target="_blank" rel="noreferrer">${esc(e.source_name)}</a>`:esc(e.source_name)}</td></tr>`).join('');
+  document.getElementById('result').className='card';
+  document.getElementById('result').innerHTML=`
+    <div class="result-top"><div><div class="verdict">${esc(r.verdict_label)}</div><p>${esc(r.message)}</p></div><span class="badge ${esc(r.verdict)}">${esc(r.role_label)} · ${esc(b.confidence)}置信度 ${money(b.confidence_score)}分</span></div>
+    <div class="price-grid"><div class="price"><span>P25 参考下沿</span><strong>${money(ref.low_p25)}</strong></div><div class="price"><span>P50 参考中位</span><strong>${money(ref.median_p50)}</strong></div><div class="price"><span>P75 参考上沿</span><strong>${money(ref.high_p75)}</strong></div><div class="price"><span>潜在总差额</span><strong class="${r.total_exposure>0?'danger':'good'}">${exposure}</strong></div></div>
+    <div class="band"><div class="band-line"></div><div class="mark" style="left:${markPosition(ref.low_p25,min,max)}%">P25<br>${money(ref.low_p25)}</div><div class="mark" style="left:${markPosition(ref.median_p50,min,max)}%">P50<br>${money(ref.median_p50)}</div><div class="mark" style="left:${markPosition(ref.high_p75,min,max)}%">P75<br>${money(ref.high_p75)}</div><div class="mark quote" style="left:${markPosition(r.quote_unit_price,min,max)}%">你的报价<br>${money(r.quote_unit_price)}</div></div>
+    ${r.formula?`<div class="formula">总差额 = ${esc(r.formula)} = ${exposure}</div>`:''}
+    <div class="two"><div><h3 class="section-title">建议谈判区间</h3><ul class="list"><li>开价：${money(r.suggested_prices.opening)} 元/${esc(ref.unit_label)}</li><li>目标：${money(r.suggested_prices.target)} 元/${esc(ref.unit_label)}</li><li>底线：${money(r.suggested_prices.walk_away)} 元/${esc(ref.unit_label)}</li></ul></div><div><h3 class="section-title">必须问对方</h3><ol class="list">${r.questions.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></div>
+    <h3 class="section-title">本次使用的可比证据（${b.eligible_count} 个观察 / ${b.distinct_sources} 个来源）</h3><div class="table-wrap"><table><thead><tr><th>证据</th><th>单位价格</th><th>口径</th><th>可比度</th><th>来源</th></tr></thead><tbody>${evidence}</tbody></table></div>
+    ${b.caveats.length?`<h3 class="section-title">限制</h3><ul class="list">${b.caveats.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`;
+}
+document.getElementById('role').addEventListener('change',e=>document.getElementById('acquisition-field').style.display=e.target.value==='intermediary'?'block':'none');
+document.getElementById('review-form').addEventListener('submit',async e=>{
+  e.preventDefault(); const card=document.getElementById('review-card'); card.classList.add('loading');
+  const payload={role:document.getElementById('role').value,quote_unit_price:+document.getElementById('quote').value,quantity:+document.getElementById('quantity').value,unit:document.getElementById('unit').value,modality:document.getElementById('modality').value,specialty:document.getElementById('specialty').value,license_scope:document.getElementById('license').value,region:'中国',currency:'CNY'};
+  if(payload.role==='intermediary') payload.acquisition_unit_price=+document.getElementById('acquisition').value;
+  try{renderResult(await request('/review-quote',{method:'POST',body:JSON.stringify(payload)}));loadOverview()}catch(err){const resultEl=document.getElementById('result');resultEl.className='card';resultEl.innerHTML=`<div class="error">${esc(err.message)}</div>`}finally{card.classList.remove('loading')}
+});
+document.getElementById('evidence-form').addEventListener('submit',async e=>{
+  e.preventDefault(); const msg=document.getElementById('ev-message');
+  const payload={title:document.getElementById('ev-title').value,claim_type:document.getElementById('ev-claim').value,source_authority:document.getElementById('ev-authority').value,price_amount:+document.getElementById('ev-price').value,quantity:+document.getElementById('ev-quantity').value,unit:document.getElementById('ev-unit').value,modality:document.getElementById('ev-modality').value,specialty:document.getElementById('ev-specialty').value,published_at:document.getElementById('ev-date').value||null,source_name:document.getElementById('ev-source').value,source_url:document.getElementById('ev-url').value,verification_status:'partially_verified',evidence_score:65,benchmark_eligible:true,is_public:document.getElementById('ev-public').checked};
+  try{const saved=await request('/evidence',{method:'POST',body:JSON.stringify(payload)});msg.innerHTML=`<div class="notice">已保存：${esc(saved.title)}，归一单价 ${money(saved.unit_price)} 元/${esc(saved.unit_label)}</div>`;e.target.reset();document.getElementById('ev-public').checked=true;await Promise.all([loadOverview(),loadEvidence()])}catch(err){msg.innerHTML=`<div class="error">${esc(err.message)}</div>`}
+});
+document.getElementById('sync').addEventListener('click',async e=>{e.target.disabled=true;try{await request('/sync',{method:'POST'});await Promise.all([loadOverview(),loadEvidence()])}finally{e.target.disabled=false}});
+document.getElementById('evidence-filter').addEventListener('change',loadEvidence);
+Promise.all([loadOverview(),loadEvidence()]).catch(err=>document.getElementById('notice').textContent='加载失败：'+err.message);
+</script>
+<script src="/static/agent-widget.js"></script>
+</body>
+</html>

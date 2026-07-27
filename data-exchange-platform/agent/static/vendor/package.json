@@ -1,0 +1,10 @@
+{
+  "name": "data-exchange-agent-vendor",
+  "private": true,
+  "description": "Pinned browser-side dependencies for the local Agent UI.",
+  "dependencies": {
+    "echarts": "6.1.0",
+    "lucide": "1.27.0",
+    "markdown-it": "14.1.0"
+  }
+}

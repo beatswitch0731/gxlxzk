@@ -1,0 +1,383 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - link [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "湖北省数据流通交易平台" [ref=e11]
+      - menubar [ref=e14]:
+        - menuitem [ref=e15] [cursor=pointer]:
+          - link "首页" [ref=e16]:
+            - /url: /
+        - menuitem [ref=e18] [cursor=pointer]:
+          - link "数据资源目录" [ref=e19]:
+            - /url: /dataResourceDirectory
+        - menuitem [ref=e21] [cursor=pointer]:
+          - link "数据产品" [ref=e22]:
+            - /url: /product
+        - menuitem [ref=e24] [cursor=pointer]:
+          - link "特色专区" [ref=e25]:
+            - /url: /specialArea
+        - menuitem [ref=e27] [cursor=pointer]:
+          - link "需求大厅" [ref=e28]:
+            - /url: /demand
+        - menuitem [ref=e30] [cursor=pointer]:
+          - link "可信空间" [ref=e31]:
+            - /url: /space
+        - menuitem [ref=e33] [cursor=pointer]:
+          - link "信息公示" [ref=e34]:
+            - /url: /message/list/data
+        - menuitem "更多 " [ref=e36]:
+          - generic [ref=e37] [cursor=pointer]:
+            - text: 更多
+            - generic [ref=e38]: 
+    - button "工作台" [ref=e41] [cursor=pointer]
+    - generic [ref=e42] [cursor=pointer]:
+      - generic [ref=e43]: 登录
+      - generic [ref=e44]: 注册
+    - button [ref=e47] [cursor=pointer]
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - textbox "请输入商品名称进行搜索" [active] [ref=e55]
+      - button " 搜索" [ref=e57] [cursor=pointer]:
+        - generic [ref=e58]: 
+        - text: 搜索
+    - generic [ref=e59]:
+      - generic [ref=e60] [cursor=pointer]: 商品
+      - generic [ref=e61] [cursor=pointer]: 商家
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - button "商品分类：" [disabled] [ref=e66]
+          - generic [ref=e68]:
+            - button "全部" [ref=e69] [cursor=pointer]
+            - button "数据产品" [ref=e70] [cursor=pointer]
+            - button "数据处理及工具" [ref=e71] [cursor=pointer]
+            - button "第三方专业服务" [ref=e72] [cursor=pointer]
+        - generic [ref=e73]:
+          - button "应用场景：" [disabled] [ref=e74]
+          - generic [ref=e76]:
+            - button "全部" [ref=e77] [cursor=pointer]
+            - button "智慧交通" [ref=e78] [cursor=pointer]
+            - button "气象气候" [ref=e79] [cursor=pointer]
+            - button "金融科技" [ref=e80] [cursor=pointer]
+            - button "智慧医疗" [ref=e81] [cursor=pointer]
+            - button "智慧城市" [ref=e82] [cursor=pointer]
+            - button "保险科技" [ref=e83] [cursor=pointer]
+            - button "资质验证" [ref=e84] [cursor=pointer]
+            - button "航空航天" [ref=e85] [cursor=pointer]
+            - button "科学实验" [ref=e86] [cursor=pointer]
+            - button "数字政务" [ref=e87] [cursor=pointer]
+            - button "身份验证" [ref=e88] [cursor=pointer]
+            - button "民生服务" [ref=e89] [cursor=pointer]
+            - button "人工智能" [ref=e90] [cursor=pointer]
+            - button "消费互联网" [ref=e91] [cursor=pointer]
+            - button "智能制造" [ref=e92] [cursor=pointer]
+            - button "智慧物流" [ref=e93] [cursor=pointer]
+            - button "智慧文旅" [ref=e94] [cursor=pointer]
+        - generic [ref=e95]:
+          - button "特色专区：" [disabled] [ref=e96]
+          - generic [ref=e98]:
+            - button "全部" [ref=e99] [cursor=pointer]
+            - button "互联互通" [ref=e100] [cursor=pointer]
+            - button "数据知识产权" [ref=e101] [cursor=pointer]
+            - button "宜昌专区" [ref=e102] [cursor=pointer]
+            - button "能源电力" [ref=e103] [cursor=pointer]
+            - button "医疗健康" [ref=e104] [cursor=pointer]
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108] [cursor=pointer]:
+              - generic [ref=e109]: 
+              - text: 综合排序
+            - generic [ref=e110] [cursor=pointer]: 发布时间
+            - generic [ref=e115] [cursor=pointer]: 销量
+            - generic [ref=e120] [cursor=pointer]: 评价
+            - generic [ref=e125] [cursor=pointer]: 价格
+          - generic [ref=e131]:
+            - text: 展开
+            - generic [ref=e132]: 
+      - generic [ref=e133]:
+        - generic [ref=e134]: 商品列表
+        - generic [ref=e138]:
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 企业发票数据综合分析报告 互联互通 交付方式：下载地址 应用场景：金融科技，智慧城市，数字政务，民生服务，消费互联网，智能制造，智慧物流，电子商务 登记场所：山东数据交易有限公司  数族科技（南京）股份有限公司 面议":
+                - /url: /product/detail/1863
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 企业发票数据综合分析报告
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：金融科技，智慧城市，数字政务，民生服务，消费互联网，智能制造，智慧物流，电子商务
+                    - generic: 登记场所：山东数据交易有限公司
+                - generic:
+                  - generic: 
+                  - generic: 数族科技（南京）股份有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 企业票税数据 互联互通 交付方式：API接口 应用场景：金融科技，数字政务，消费互联网，智能制造，电子商务 登记场所：西部数据交易中心  数族科技（南京）股份有限公司 面议":
+                - /url: /product/detail/1856
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 企业票税数据
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：API接口
+                    - generic: 应用场景：金融科技，数字政务，消费互联网，智能制造，电子商务
+                    - generic: 登记场所：西部数据交易中心
+                - generic:
+                  - generic: 
+                  - generic: 数族科技（南京）股份有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 铁路及周边构筑物高精度点云信息采集系统 互联互通 交付方式：线下交付 应用场景：智慧交通，公共安全，应急管理 登记场所：深圳数据交易所  武汉纵横天地空间信息技术有限公司 面议":
+                - /url: /product/detail/1779
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 铁路及周边构筑物高精度点云信息采集系统
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：线下交付
+                    - generic: 应用场景：智慧交通，公共安全，应急管理
+                    - generic: 登记场所：深圳数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 武汉纵横天地空间信息技术有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 低空城市空间数字孪生一张图 互联互通 交付方式：下载地址 应用场景：智慧交通，智慧城市，数字政务，智慧文旅 登记场所：上海数据交易所  中科星图数字地球合肥有限公司 面议":
+                - /url: /product/detail/939
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 低空城市空间数字孪生一张图
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧交通，智慧城市，数字政务，智慧文旅
+                    - generic: 登记场所：上海数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 中科星图数字地球合肥有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 全国低空孪生底座一张图 互联互通 交付方式：下载地址 应用场景：智慧交通，智慧城市，数字政务 登记场所：上海数据交易所  中科星图数字地球合肥有限公司 面议":
+                - /url: /product/detail/938
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 全国低空孪生底座一张图
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧交通，智慧城市，数字政务
+                    - generic: 登记场所：上海数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 中科星图数字地球合肥有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 全国低空障碍物模型服务 互联互通 交付方式：下载地址 应用场景：智慧交通，智慧城市，智慧物流，应急管理 登记场所：上海数据交易所  中科星图数字地球合肥有限公司 面议":
+                - /url: /product/detail/937
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 全国低空障碍物模型服务
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧交通，智慧城市，智慧物流，应急管理
+                    - generic: 登记场所：上海数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 中科星图数字地球合肥有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 全国低空地物覆盖矢量服务 互联互通 交付方式：下载地址 应用场景：智慧城市，数字政务，智慧能源，农业农村 登记场所：上海数据交易所  中科星图数字地球合肥有限公司 面议":
+                - /url: /product/detail/936
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 全国低空地物覆盖矢量服务
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧城市，数字政务，智慧能源，农业农村
+                    - generic: 登记场所：上海数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 中科星图数字地球合肥有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 全国低空道路模型服务 互联互通 交付方式：下载地址 应用场景：智慧交通，智慧城市，数字政务 登记场所：上海数据交易所  中科星图数字地球合肥有限公司 面议":
+                - /url: /product/detail/935
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 全国低空道路模型服务
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧交通，智慧城市，数字政务
+                    - generic: 登记场所：上海数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 中科星图数字地球合肥有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 全国低空树木模型服务 互联互通 交付方式：下载地址 应用场景：智慧城市，数字政务 登记场所：上海数据交易所  中科星图数字地球合肥有限公司 面议":
+                - /url: /product/detail/934
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 全国低空树木模型服务
+                  - generic: 互联互通
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧城市，数字政务
+                    - generic: 登记场所：上海数据交易所
+                - generic:
+                  - generic: 
+                  - generic: 中科星图数字地球合肥有限公司
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 汉派中医骨伤诊疗数据集 合规认证 交付方式：下载地址 应用场景：智慧医疗  武汉市中医医院 面议":
+                - /url: /product/detail/2335
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 汉派中医骨伤诊疗数据集
+                  - generic: 合规认证
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：智慧医疗
+                - generic:
+                  - generic: 
+                  - generic: 武汉市中医医院
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 长江干线全域全时态AIS数据集 合规认证 交付方式：API接口 应用场景：智慧交通，数字政务，民生服务，公共安全，智慧物流，电子商务，应急管理，绿色低碳，智能驾驶，其他，低空经济，气象气候，金融科技，保险科技，科学实验  交通运输部长江通信管理局 面议":
+                - /url: /product/detail/2330
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 长江干线全域全时态AIS数据集
+                  - generic: 合规认证
+                  - generic:
+                    - generic: 交付方式：API接口
+                    - generic: 应用场景：智慧交通，数字政务，民生服务，公共安全，智慧物流，电子商务，应急管理，绿色低碳，智能驾驶，其他，低空经济，气象气候，金融科技，保险科技，科学实验
+                - generic:
+                  - generic: 
+                  - generic: 交通运输部长江通信管理局
+                  - generic: 面议
+              - generic: 可交易
+          - generic:
+            - generic:
+              - link "安全可信 合规高效 2025至2026年广水农业供应链数据赋能服务产品 合规认证 交付方式：下载地址 应用场景：民生服务，消费互联网，农业农村，智慧物流  万象优品（广水）供应链有限公司 面议":
+                - /url: /product/detail/2329
+                - generic:
+                  - generic:
+                    - generic: 安全可信
+                    - generic: 合规高效
+                - generic:
+                  - generic: 2025至2026年广水农业供应链数据赋能服务产品
+                  - generic: 合规认证
+                  - generic:
+                    - generic: 交付方式：下载地址
+                    - generic: 应用场景：民生服务，消费互联网，农业农村，智慧物流
+                - generic:
+                  - generic: 
+                  - generic: 万象优品（广水）供应链有限公司
+                  - generic: 面议
+              - generic: 可交易
+        - generic [ref=e140]:
+          - button "" [disabled] [ref=e141]
+          - list [ref=e143]:
+            - listitem [ref=e144]: "1"
+            - listitem [ref=e145] [cursor=pointer]: "2"
+            - listitem [ref=e146] [cursor=pointer]: "3"
+            - listitem [ref=e147] [cursor=pointer]: "4"
+            - listitem [ref=e148] [cursor=pointer]: "5"
+            - listitem [ref=e149] [cursor=pointer]: "6"
+            - listitem [ref=e150] [cursor=pointer]: 
+            - listitem [ref=e151] [cursor=pointer]: "147"
+          - button "" [ref=e152] [cursor=pointer]
+          - generic [ref=e154]: 共 1761 条
+          - generic [ref=e155]:
+            - text: 前往
+            - spinbutton [ref=e157]: "1"
+            - text: 页
+  - generic [ref=e158]:
+    - generic [ref=e160]:
+      - generic [ref=e161]:
+        - img "湖北省数据流通交易平台" [ref=e162] [cursor=pointer]
+        - generic [ref=e163]: 湖北省数据流通交易平台
+      - generic [ref=e164]:
+        - generic [ref=e165]:
+          - generic [ref=e166]: 友情链接
+          - generic [ref=e167]:
+            - link "湖北省数据流通综合服务门户" [ref=e168] [cursor=pointer]:
+              - /url: https://hubei-data.com
+            - link "湖北省数据存证平台" [ref=e169] [cursor=pointer]:
+              - /url: https://dce.hubei-data.com
+            - link "楚天数链" [ref=e170] [cursor=pointer]:
+              - /url: https://dce.hubei-data.com/chain
+            - link "湖北省数据产权登记平台" [ref=e171] [cursor=pointer]:
+              - /url: https://dpr.hubei-data.com
+            - link "湖北省数据局" [ref=e172] [cursor=pointer]:
+              - /url: https://sjj.hubei.gov.cn/
+        - generic [ref=e173]:
+          - generic [ref=e174]: 平台协议
+          - generic [ref=e175]:
+            - generic [ref=e176] [cursor=pointer]: 用户协议
+            - generic [ref=e177] [cursor=pointer]: 隐私政策
+        - generic [ref=e178]: 联系我们
+    - generic [ref=e182]:
+      - generic [ref=e183]: 版权所有 © 中部数据服务（湖北）有限公司
+      - link "鄂ICP备2025160894号-1" [ref=e184] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/#/Integrated/index

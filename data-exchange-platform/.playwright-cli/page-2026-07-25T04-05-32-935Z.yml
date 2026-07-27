@@ -1,0 +1,727 @@
+- generic [ref=e5]:
+  - generic [ref=e7]:
+    - generic [ref=e8]:
+      - link [ref=e11] [cursor=pointer]:
+        - /url: /
+        - img "湖北省数据流通交易平台" [ref=e12]
+      - menubar [ref=e15]:
+        - menuitem [ref=e16] [cursor=pointer]:
+          - link "首页" [ref=e17]:
+            - /url: /
+        - menuitem [ref=e19] [cursor=pointer]:
+          - link "数据资源目录" [ref=e20]:
+            - /url: /dataResourceDirectory
+        - menuitem [ref=e22] [cursor=pointer]:
+          - link "数据产品" [ref=e23]:
+            - /url: /product
+        - menuitem [ref=e25] [cursor=pointer]:
+          - link "特色专区" [ref=e26]:
+            - /url: /specialArea
+        - menuitem [ref=e28] [cursor=pointer]:
+          - link "需求大厅" [ref=e29]:
+            - /url: /demand
+        - menuitem "更多 " [ref=e31]:
+          - generic [ref=e32] [cursor=pointer]:
+            - text: 更多
+            - generic [ref=e33]: 
+    - button "工作台" [ref=e36] [cursor=pointer]
+    - generic [ref=e37] [cursor=pointer]:
+      - generic [ref=e38]: 登录
+      - generic [ref=e39]: 注册
+    - button [ref=e42] [cursor=pointer]
+  - generic [ref=e46]:
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - img "banner图片" [ref=e51]
+        - img "banner图片" [ref=e53]
+        - img "banner图片" [ref=e55]
+        - img "banner图片" [ref=e57]
+        - img "banner图片" [ref=e59]
+        - img "banner图片" [ref=e61]
+        - img "banner图片" [ref=e63]
+      - generic [ref=e64]:
+        - button "Go to slide 1" [ref=e65] [cursor=pointer]
+        - button "Go to slide 2" [ref=e66] [cursor=pointer]
+        - button "Go to slide 3" [ref=e67] [cursor=pointer]
+        - button "Go to slide 4" [ref=e68] [cursor=pointer]
+        - button "Go to slide 5" [ref=e69] [cursor=pointer]
+    - generic [ref=e70]:
+      - generic [ref=e71] [cursor=pointer]:
+        - generic [ref=e72]: 全省统一枢纽
+        - generic [ref=e75]: 作为省级官方认定的核心基础设施，确保权威性与唯一性
+      - generic [ref=e76] [cursor=pointer]:
+        - generic [ref=e77]: 数据产品合规
+        - generic [ref=e80]: 聚焦于可交易的数据产品与服务，并将合规安全作为核心前提
+      - generic [ref=e81] [cursor=pointer]:
+        - generic [ref=e82]: 产业深度融合
+        - generic [ref=e85]: 通过高效、合规的数据要素流通，为经济社会各领域注入新动能
+      - generic [ref=e86] [cursor=pointer]:
+        - generic [ref=e87]: 技术驱动安全
+        - generic [ref=e90]: 依托隐私计算、区块链等先进技术，构建安全可信的交易环境
+    - generic [ref=e93]:
+      - textbox "请输入商品名称或商家名称进行搜索" [ref=e95]
+      - button " 搜索" [ref=e97] [cursor=pointer]:
+        - generic [ref=e98]: 
+        - text: 搜索
+      - button " 发布我的需求" [ref=e99] [cursor=pointer]:
+        - generic [ref=e100]: 
+        - text: 发布我的需求
+    - generic [ref=e101]:
+      - generic [ref=e102]: 交易流程
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: 数商入驻
+            - generic [ref=e115] [cursor=pointer]:
+              - generic [ref=e116]: 账号注册登录
+              - generic [ref=e117]: 账号实名认证
+              - generic [ref=e118]: 组织主体认证
+              - generic [ref=e119]: 商家入驻
+          - generic [ref=e120]:
+            - generic [ref=e121]: 需求撮合
+            - generic [ref=e122] [cursor=pointer]:
+              - generic [ref=e123]: 需求发布
+              - generic [ref=e124]: 平台审核
+              - generic [ref=e125]: 需求认领
+              - generic [ref=e126]: 洽谈存证
+              - generic [ref=e127]: 商品挂牌
+              - generic [ref=e129]:
+                - text: 更多
+                - generic [ref=e130]: 
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - generic [ref=e133]: 产品申购
+            - generic [ref=e134] [cursor=pointer]:
+              - generic [ref=e135]: 浏览商品
+              - generic [ref=e136]: 申请购买
+              - generic [ref=e137]: 合同签约
+              - generic [ref=e138]: 订单支付
+              - generic [ref=e139]: 履约交付
+          - generic [ref=e140]:
+            - generic [ref=e141]: 产品销售
+            - generic [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]: 商品挂牌
+              - generic [ref=e144]: 销售审核
+              - generic [ref=e145]: 合同签约
+              - generic [ref=e146]: 履约交付
+              - generic [ref=e147]: 交易结算
+        - generic [ref=e148]:
+          - generic [ref=e149] [cursor=pointer]: 我要入驻
+          - generic [ref=e152] [cursor=pointer]: 我要发布需求
+          - generic [ref=e155] [cursor=pointer]: 我要购买数据商品
+          - generic [ref=e158] [cursor=pointer]: 我要上架数据商品
+    - generic [ref=e163]:
+      - generic [ref=e164]:
+        - generic [ref=e165]: 关注热门商品,了解行业动态
+        - link "MORE>>" [ref=e169] [cursor=pointer]:
+          - /url: /product/list
+      - generic [ref=e170]:
+        - generic [ref=e174]:
+          - generic [ref=e175]: 热销产品
+          - generic [ref=e179]: 新品推荐
+        - generic [ref=e207]: 商品挂牌
+    - generic [ref=e211]:
+      - generic [ref=e212]:
+        - generic [ref=e213]: 发现市场需求,开拓全新商机
+        - link "MORE>>" [ref=e217] [cursor=pointer]:
+          - /url: /demand
+      - generic [ref=e218]:
+        - list [ref=e221]:
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 护照核验
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：-
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 居住证信息
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：-
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 房产信息
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：-
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 房产数据
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：身份验证,数字政务,民生服务,智慧城市
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 健康数据
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：智慧医疗,数字政务,民生服务,金融科技
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 运营商手机号实名数据
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：身份验证,数字政务,民生服务,金融科技
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 婚姻数据
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：数据API
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：身份验证,民生服务,数字政务,智慧城市,金融科技
+          - listitem:
+            - generic:
+              - generic: 已失效
+              - generic:
+                - img "需求标题图标"
+                - generic: 药品进销存数据
+              - generic:
+                - img "需求分类图标"
+                - generic: 需求产品分类：数据产品,其他
+              - generic:
+                - img "需求形态图标"
+                - generic: 需求产品类型：离线数据包,其他
+              - generic:
+                - img "应用场景图标"
+                - generic: 应用场景：智慧医疗
+        - generic [ref=e222]: 发布需求
+    - generic [ref=e226]:
+      - generic [ref=e227]:
+        - generic [ref=e228]: 特色专区
+        - link "MORE>>" [ref=e232] [cursor=pointer]:
+          - /url: /specialArea
+      - generic [ref=e235]:
+        - generic [ref=e236] [cursor=pointer]:
+          - img "特色专区" [ref=e237]
+          - generic [ref=e238]:
+            - generic [ref=e239]: 数据跨境
+            - generic [ref=e240]: 建设数据跨境服务体系，构建“境内合规+出境安全”双合规体系。提供“出境数据免费体检”“数据出境咨询服务”“数据跨境生态招募”“海外数据供需对接”等各类服务。
+          - generic [ref=e241]: 数据跨境
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - generic [ref=e245] [cursor=pointer]:
+              - img "特色专区" [ref=e246]
+              - generic [ref=e247]: 高质量数据集
+              - generic [ref=e249]: 高质量数据集
+            - generic [ref=e251] [cursor=pointer]:
+              - img "特色专区" [ref=e252]
+              - generic [ref=e253]: 能源电力
+              - generic [ref=e255]: 能源电力
+          - generic [ref=e257]:
+            - generic [ref=e258] [cursor=pointer]:
+              - img "特色专区" [ref=e259]
+              - generic [ref=e260]: 医疗健康
+              - generic [ref=e262]: 医疗健康
+            - generic [ref=e264] [cursor=pointer]:
+              - img "特色专区" [ref=e265]
+              - generic [ref=e266]: 五师双河
+              - generic [ref=e268]: 五师双河
+    - generic [ref=e272]:
+      - generic [ref=e273]:
+        - generic [ref=e274]: 强大生态体系,助力数据交易
+        - link "MORE>>" [ref=e278] [cursor=pointer]:
+          - /url: /ecology
+      - generic [ref=e282]:
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - img "数商伙伴" [ref=e286]
+            - img "数商伙伴" [ref=e287]
+            - img "数商伙伴" [ref=e288]
+            - img "数商伙伴" [ref=e289]
+            - img "数商伙伴" [ref=e290]
+            - img "数商伙伴" [ref=e291]
+            - img "数商伙伴" [ref=e292]
+            - img "数商伙伴" [ref=e293]
+            - img "数商伙伴" [ref=e294]
+            - img "数商伙伴" [ref=e295]
+            - img "数商伙伴" [ref=e296]
+            - img "数商伙伴" [ref=e297]
+            - img "数商伙伴" [ref=e298]
+            - img "数商伙伴" [ref=e299]
+            - img "数商伙伴" [ref=e300]
+            - img "数商伙伴" [ref=e301]
+            - img "数商伙伴" [ref=e302]
+            - img "数商伙伴" [ref=e303]
+            - img "数商伙伴" [ref=e304]
+            - img "数商伙伴" [ref=e305]
+            - img "数商伙伴" [ref=e306]
+            - img "数商伙伴" [ref=e307]
+            - img "数商伙伴" [ref=e308]
+            - img "数商伙伴" [ref=e309]
+            - img "数商伙伴" [ref=e310]
+            - img "数商伙伴" [ref=e311]
+            - img "数商伙伴" [ref=e312]
+            - img "数商伙伴" [ref=e313]
+            - img "数商伙伴" [ref=e314]
+            - img "数商伙伴" [ref=e315]
+            - img "数商伙伴" [ref=e316]
+            - img "数商伙伴" [ref=e317]
+            - img "数商伙伴" [ref=e318]
+            - img "数商伙伴" [ref=e319]
+            - img "数商伙伴" [ref=e320]
+            - img "数商伙伴" [ref=e321]
+            - img "数商伙伴" [ref=e322]
+            - img "数商伙伴" [ref=e323]
+            - img "数商伙伴" [ref=e324]
+            - img "数商伙伴" [ref=e325]
+            - img "数商伙伴" [ref=e326]
+            - img "数商伙伴" [ref=e327]
+            - img "数商伙伴" [ref=e328]
+            - img "数商伙伴" [ref=e329]
+            - img "数商伙伴" [ref=e330]
+            - img "数商伙伴" [ref=e331]
+            - img "数商伙伴" [ref=e332]
+            - img "数商伙伴" [ref=e333]
+            - img "数商伙伴" [ref=e334]
+            - img "数商伙伴" [ref=e335]
+            - img "数商伙伴" [ref=e336]
+            - img "数商伙伴" [ref=e337]
+            - img "数商伙伴" [ref=e338]
+            - img "数商伙伴" [ref=e339]
+            - img "数商伙伴" [ref=e340]
+            - img "数商伙伴" [ref=e341]
+            - img "数商伙伴" [ref=e342]
+            - img "数商伙伴" [ref=e343]
+            - img "数商伙伴" [ref=e344]
+            - img "数商伙伴" [ref=e345]
+            - img "数商伙伴" [ref=e346]
+            - img "数商伙伴" [ref=e347]
+            - img "数商伙伴" [ref=e348]
+            - img "数商伙伴" [ref=e349]
+            - img "数商伙伴" [ref=e350]
+            - img "数商伙伴" [ref=e351]
+            - img "数商伙伴" [ref=e352]
+          - generic [ref=e353]:
+            - img "数商伙伴" [ref=e354]
+            - img "数商伙伴" [ref=e355]
+            - img "数商伙伴" [ref=e356]
+            - img "数商伙伴" [ref=e357]
+            - img "数商伙伴" [ref=e358]
+            - img "数商伙伴" [ref=e359]
+            - img "数商伙伴" [ref=e360]
+            - img "数商伙伴" [ref=e361]
+            - img "数商伙伴" [ref=e362]
+            - img "数商伙伴" [ref=e363]
+            - img "数商伙伴" [ref=e364]
+            - img "数商伙伴" [ref=e365]
+            - img "数商伙伴" [ref=e366]
+            - img "数商伙伴" [ref=e367]
+            - img "数商伙伴" [ref=e368]
+            - img "数商伙伴" [ref=e369]
+            - img "数商伙伴" [ref=e370]
+            - img "数商伙伴" [ref=e371]
+            - img "数商伙伴" [ref=e372]
+            - img "数商伙伴" [ref=e373]
+            - img "数商伙伴" [ref=e374]
+            - img "数商伙伴" [ref=e375]
+            - img "数商伙伴" [ref=e376]
+            - img "数商伙伴" [ref=e377]
+            - img "数商伙伴" [ref=e378]
+            - img "数商伙伴" [ref=e379]
+            - img "数商伙伴" [ref=e380]
+            - img "数商伙伴" [ref=e381]
+            - img "数商伙伴" [ref=e382]
+            - img "数商伙伴" [ref=e383]
+            - img "数商伙伴" [ref=e384]
+            - img "数商伙伴" [ref=e385]
+            - img "数商伙伴" [ref=e386]
+            - img "数商伙伴" [ref=e387]
+            - img "数商伙伴" [ref=e388]
+            - img "数商伙伴" [ref=e389]
+            - img "数商伙伴" [ref=e390]
+            - img "数商伙伴" [ref=e391]
+            - img "数商伙伴" [ref=e392]
+            - img "数商伙伴" [ref=e393]
+            - img "数商伙伴" [ref=e394]
+            - img "数商伙伴" [ref=e395]
+            - img "数商伙伴" [ref=e396]
+            - img "数商伙伴" [ref=e397]
+            - img "数商伙伴" [ref=e398]
+            - img "数商伙伴" [ref=e399]
+            - img "数商伙伴" [ref=e400]
+            - img "数商伙伴" [ref=e401]
+            - img "数商伙伴" [ref=e402]
+            - img "数商伙伴" [ref=e403]
+            - img "数商伙伴" [ref=e404]
+            - img "数商伙伴" [ref=e405]
+            - img "数商伙伴" [ref=e406]
+            - img "数商伙伴" [ref=e407]
+            - img "数商伙伴" [ref=e408]
+            - img "数商伙伴" [ref=e409]
+            - img "数商伙伴" [ref=e410]
+            - img "数商伙伴" [ref=e411]
+            - img "数商伙伴" [ref=e412]
+            - img "数商伙伴" [ref=e413]
+            - img "数商伙伴" [ref=e414]
+            - img "数商伙伴" [ref=e415]
+            - img "数商伙伴" [ref=e416]
+            - img "数商伙伴" [ref=e417]
+            - img "数商伙伴" [ref=e418]
+            - img "数商伙伴" [ref=e419]
+            - img "数商伙伴" [ref=e420]
+        - generic [ref=e422]:
+          - generic [ref=e423]:
+            - img "数商伙伴" [ref=e424]
+            - img "数商伙伴" [ref=e425]
+            - img "数商伙伴" [ref=e426]
+            - img "数商伙伴" [ref=e427]
+            - img "数商伙伴" [ref=e428]
+            - img "数商伙伴" [ref=e429]
+            - img "数商伙伴" [ref=e430]
+            - img "数商伙伴" [ref=e431]
+            - img "数商伙伴" [ref=e432]
+            - img "数商伙伴" [ref=e433]
+            - img "数商伙伴" [ref=e434]
+            - img "数商伙伴" [ref=e435]
+            - img "数商伙伴" [ref=e436]
+            - img "数商伙伴" [ref=e437]
+            - img "数商伙伴" [ref=e438]
+            - img "数商伙伴" [ref=e439]
+            - img "数商伙伴" [ref=e440]
+            - img "数商伙伴" [ref=e441]
+            - img "数商伙伴" [ref=e442]
+            - img "数商伙伴" [ref=e443]
+            - img "数商伙伴" [ref=e444]
+            - img "数商伙伴" [ref=e445]
+            - img "数商伙伴" [ref=e446]
+            - img "数商伙伴" [ref=e447]
+            - img "数商伙伴" [ref=e448]
+            - img "数商伙伴" [ref=e449]
+            - img "数商伙伴" [ref=e450]
+            - img "数商伙伴" [ref=e451]
+            - img "数商伙伴" [ref=e452]
+            - img "数商伙伴" [ref=e453]
+            - img "数商伙伴" [ref=e454]
+            - img "数商伙伴" [ref=e455]
+            - img "数商伙伴" [ref=e456]
+            - img "数商伙伴" [ref=e457]
+            - img "数商伙伴" [ref=e458]
+            - img "数商伙伴" [ref=e459]
+            - img "数商伙伴" [ref=e460]
+            - img "数商伙伴" [ref=e461]
+            - img "数商伙伴" [ref=e462]
+            - img "数商伙伴" [ref=e463]
+            - img "数商伙伴" [ref=e464]
+            - img "数商伙伴" [ref=e465]
+            - img "数商伙伴" [ref=e466]
+            - img "数商伙伴" [ref=e467]
+            - img "数商伙伴" [ref=e468]
+            - img "数商伙伴" [ref=e469]
+            - img "数商伙伴" [ref=e470]
+            - img "数商伙伴" [ref=e471]
+            - img "数商伙伴" [ref=e472]
+            - img "数商伙伴" [ref=e473]
+            - img "数商伙伴" [ref=e474]
+            - img "数商伙伴" [ref=e475]
+            - img "数商伙伴" [ref=e476]
+            - img "数商伙伴" [ref=e477]
+            - img "数商伙伴" [ref=e478]
+            - img "数商伙伴" [ref=e479]
+            - img "数商伙伴" [ref=e480]
+            - img "数商伙伴" [ref=e481]
+            - img "数商伙伴" [ref=e482]
+            - img "数商伙伴" [ref=e483]
+            - img "数商伙伴" [ref=e484]
+            - img "数商伙伴" [ref=e485]
+            - img "数商伙伴" [ref=e486]
+            - img "数商伙伴" [ref=e487]
+            - img "数商伙伴" [ref=e488]
+            - img "数商伙伴" [ref=e489]
+            - img "数商伙伴" [ref=e490]
+          - generic [ref=e491]:
+            - img "数商伙伴" [ref=e492]
+            - img "数商伙伴" [ref=e493]
+            - img "数商伙伴" [ref=e494]
+            - img "数商伙伴" [ref=e495]
+            - img "数商伙伴" [ref=e496]
+            - img "数商伙伴" [ref=e497]
+            - img "数商伙伴" [ref=e498]
+            - img "数商伙伴" [ref=e499]
+            - img "数商伙伴" [ref=e500]
+            - img "数商伙伴" [ref=e501]
+            - img "数商伙伴" [ref=e502]
+            - img "数商伙伴" [ref=e503]
+            - img "数商伙伴" [ref=e504]
+            - img "数商伙伴" [ref=e505]
+            - img "数商伙伴" [ref=e506]
+            - img "数商伙伴" [ref=e507]
+            - img "数商伙伴" [ref=e508]
+            - img "数商伙伴" [ref=e509]
+            - img "数商伙伴" [ref=e510]
+            - img "数商伙伴" [ref=e511]
+            - img "数商伙伴" [ref=e512]
+            - img "数商伙伴" [ref=e513]
+            - img "数商伙伴" [ref=e514]
+            - img "数商伙伴" [ref=e515]
+            - img "数商伙伴" [ref=e516]
+            - img "数商伙伴" [ref=e517]
+            - img "数商伙伴" [ref=e518]
+            - img "数商伙伴" [ref=e519]
+            - img "数商伙伴" [ref=e520]
+            - img "数商伙伴" [ref=e521]
+            - img "数商伙伴" [ref=e522]
+            - img "数商伙伴" [ref=e523]
+            - img "数商伙伴" [ref=e524]
+            - img "数商伙伴" [ref=e525]
+            - img "数商伙伴" [ref=e526]
+            - img "数商伙伴" [ref=e527]
+            - img "数商伙伴" [ref=e528]
+            - img "数商伙伴" [ref=e529]
+            - img "数商伙伴" [ref=e530]
+            - img "数商伙伴" [ref=e531]
+            - img "数商伙伴" [ref=e532]
+            - img "数商伙伴" [ref=e533]
+            - img "数商伙伴" [ref=e534]
+            - img "数商伙伴" [ref=e535]
+            - img "数商伙伴" [ref=e536]
+            - img "数商伙伴" [ref=e537]
+            - img "数商伙伴" [ref=e538]
+            - img "数商伙伴" [ref=e539]
+            - img "数商伙伴" [ref=e540]
+            - img "数商伙伴" [ref=e541]
+            - img "数商伙伴" [ref=e542]
+            - img "数商伙伴" [ref=e543]
+            - img "数商伙伴" [ref=e544]
+            - img "数商伙伴" [ref=e545]
+            - img "数商伙伴" [ref=e546]
+            - img "数商伙伴" [ref=e547]
+            - img "数商伙伴" [ref=e548]
+            - img "数商伙伴" [ref=e549]
+            - img "数商伙伴" [ref=e550]
+            - img "数商伙伴" [ref=e551]
+            - img "数商伙伴" [ref=e552]
+            - img "数商伙伴" [ref=e553]
+            - img "数商伙伴" [ref=e554]
+            - img "数商伙伴" [ref=e555]
+            - img "数商伙伴" [ref=e556]
+            - img "数商伙伴" [ref=e557]
+            - img "数商伙伴" [ref=e558]
+        - generic [ref=e560]:
+          - generic [ref=e561]:
+            - img "数商伙伴" [ref=e562]
+            - img "数商伙伴" [ref=e563]
+            - img "数商伙伴" [ref=e564]
+            - img "数商伙伴" [ref=e565]
+            - img "数商伙伴" [ref=e566]
+            - img "数商伙伴" [ref=e567]
+            - img "数商伙伴" [ref=e568]
+            - img "数商伙伴" [ref=e569]
+            - img "数商伙伴" [ref=e570]
+            - img "数商伙伴" [ref=e571]
+            - img "数商伙伴" [ref=e572]
+            - img "数商伙伴" [ref=e573]
+            - img "数商伙伴" [ref=e574]
+            - img "数商伙伴" [ref=e575]
+            - img "数商伙伴" [ref=e576]
+            - img "数商伙伴" [ref=e577]
+            - img "数商伙伴" [ref=e578]
+            - img "数商伙伴" [ref=e579]
+            - img "数商伙伴" [ref=e580]
+            - img "数商伙伴" [ref=e581]
+            - img "数商伙伴" [ref=e582]
+            - img "数商伙伴" [ref=e583]
+            - img "数商伙伴" [ref=e584]
+            - img "数商伙伴" [ref=e585]
+            - img "数商伙伴" [ref=e586]
+            - img "数商伙伴" [ref=e587]
+            - img "数商伙伴" [ref=e588]
+            - img "数商伙伴" [ref=e589]
+            - img "数商伙伴" [ref=e590]
+            - img "数商伙伴" [ref=e591]
+            - img "数商伙伴" [ref=e592]
+            - img "数商伙伴" [ref=e593]
+            - img "数商伙伴" [ref=e594]
+            - img "数商伙伴" [ref=e595]
+            - img "数商伙伴" [ref=e596]
+            - img "数商伙伴" [ref=e597]
+            - img "数商伙伴" [ref=e598]
+            - img "数商伙伴" [ref=e599]
+            - img "数商伙伴" [ref=e600]
+            - img "数商伙伴" [ref=e601]
+            - img "数商伙伴" [ref=e602]
+            - img "数商伙伴" [ref=e603]
+            - img "数商伙伴" [ref=e604]
+            - img "数商伙伴" [ref=e605]
+            - img "数商伙伴" [ref=e606]
+            - img "数商伙伴" [ref=e607]
+            - img "数商伙伴" [ref=e608]
+            - img "数商伙伴" [ref=e609]
+            - img "数商伙伴" [ref=e610]
+            - img "数商伙伴" [ref=e611]
+            - img "数商伙伴" [ref=e612]
+            - img "数商伙伴" [ref=e613]
+            - img "数商伙伴" [ref=e614]
+            - img "数商伙伴" [ref=e615]
+            - img "数商伙伴" [ref=e616]
+            - img "数商伙伴" [ref=e617]
+            - img "数商伙伴" [ref=e618]
+            - img "数商伙伴" [ref=e619]
+            - img "数商伙伴" [ref=e620]
+            - img "数商伙伴" [ref=e621]
+            - img "数商伙伴" [ref=e622]
+            - img "数商伙伴" [ref=e623]
+            - img "数商伙伴" [ref=e624]
+            - img "数商伙伴" [ref=e625]
+            - img "数商伙伴" [ref=e626]
+            - img "数商伙伴" [ref=e627]
+            - img "数商伙伴" [ref=e628]
+          - generic [ref=e629]:
+            - img "数商伙伴" [ref=e630]
+            - img "数商伙伴" [ref=e631]
+            - img "数商伙伴" [ref=e632]
+            - img "数商伙伴" [ref=e633]
+            - img "数商伙伴" [ref=e634]
+            - img "数商伙伴" [ref=e635]
+            - img "数商伙伴" [ref=e636]
+            - img "数商伙伴" [ref=e637]
+            - img "数商伙伴" [ref=e638]
+            - img "数商伙伴" [ref=e639]
+            - img "数商伙伴" [ref=e640]
+            - img "数商伙伴" [ref=e641]
+            - img "数商伙伴" [ref=e642]
+            - img "数商伙伴" [ref=e643]
+            - img "数商伙伴" [ref=e644]
+            - img "数商伙伴" [ref=e645]
+            - img "数商伙伴" [ref=e646]
+            - img "数商伙伴" [ref=e647]
+            - img "数商伙伴" [ref=e648]
+            - img "数商伙伴" [ref=e649]
+            - img "数商伙伴" [ref=e650]
+            - img "数商伙伴" [ref=e651]
+            - img "数商伙伴" [ref=e652]
+            - img "数商伙伴" [ref=e653]
+            - img "数商伙伴" [ref=e654]
+            - img "数商伙伴" [ref=e655]
+            - img "数商伙伴" [ref=e656]
+            - img "数商伙伴" [ref=e657]
+            - img "数商伙伴" [ref=e658]
+            - img "数商伙伴" [ref=e659]
+            - img "数商伙伴" [ref=e660]
+            - img "数商伙伴" [ref=e661]
+            - img "数商伙伴" [ref=e662]
+            - img "数商伙伴" [ref=e663]
+            - img "数商伙伴" [ref=e664]
+            - img "数商伙伴" [ref=e665]
+            - img "数商伙伴" [ref=e666]
+            - img "数商伙伴" [ref=e667]
+            - img "数商伙伴" [ref=e668]
+            - img "数商伙伴" [ref=e669]
+            - img "数商伙伴" [ref=e670]
+            - img "数商伙伴" [ref=e671]
+            - img "数商伙伴" [ref=e672]
+            - img "数商伙伴" [ref=e673]
+            - img "数商伙伴" [ref=e674]
+            - img "数商伙伴" [ref=e675]
+            - img "数商伙伴" [ref=e676]
+            - img "数商伙伴" [ref=e677]
+            - img "数商伙伴" [ref=e678]
+            - img "数商伙伴" [ref=e679]
+            - img "数商伙伴" [ref=e680]
+            - img "数商伙伴" [ref=e681]
+            - img "数商伙伴" [ref=e682]
+            - img "数商伙伴" [ref=e683]
+            - img "数商伙伴" [ref=e684]
+            - img "数商伙伴" [ref=e685]
+            - img "数商伙伴" [ref=e686]
+            - img "数商伙伴" [ref=e687]
+            - img "数商伙伴" [ref=e688]
+            - img "数商伙伴" [ref=e689]
+            - img "数商伙伴" [ref=e690]
+            - img "数商伙伴" [ref=e691]
+            - img "数商伙伴" [ref=e692]
+            - img "数商伙伴" [ref=e693]
+            - img "数商伙伴" [ref=e694]
+            - img "数商伙伴" [ref=e695]
+            - img "数商伙伴" [ref=e696]
+  - generic [ref=e697]:
+    - generic [ref=e699]:
+      - generic [ref=e700]:
+        - img "湖北省数据流通交易平台"
+        - generic [ref=e701]: 湖北省数据流通交易平台
+      - generic [ref=e702]:
+        - generic [ref=e703]:
+          - generic [ref=e704]: 友情链接
+          - generic [ref=e705]:
+            - link "湖北省数据流通综合服务门户" [ref=e706] [cursor=pointer]:
+              - /url: https://hubei-data.com
+            - link "湖北省数据存证平台" [ref=e707] [cursor=pointer]:
+              - /url: https://dce.hubei-data.com
+            - link "楚天数链" [ref=e708] [cursor=pointer]:
+              - /url: https://dce.hubei-data.com/chain
+            - link "湖北省数据产权登记平台" [ref=e709] [cursor=pointer]:
+              - /url: https://dpr.hubei-data.com
+            - link "湖北省数据局" [ref=e710] [cursor=pointer]:
+              - /url: https://sjj.hubei.gov.cn/
+        - generic [ref=e711]:
+          - generic [ref=e712]: 平台协议
+          - generic [ref=e713]:
+            - generic [ref=e714] [cursor=pointer]: 用户协议
+            - generic [ref=e715] [cursor=pointer]: 隐私政策
+        - generic [ref=e716]: 联系我们
+    - generic [ref=e720]:
+      - generic [ref=e721]: 版权所有 © 中部数据服务（湖北）有限公司
+      - link "鄂ICP备2025160894号-1" [ref=e722] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/#/Integrated/index

@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据交易所聚合平台 | 多平台数据集定位与资讯</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">数据交易所聚合平台</span>
+            </div>
+            <nav class="nav">
+                <a href="#dashboard" class="nav-link active" data-tab="dashboard">概览</a>
+                <a href="#datasets" class="nav-link" data-tab="datasets">数据集</a>
+                <a href="#sources" class="nav-link" data-tab="sources">数据源定位</a>
+                <a href="#news" class="nav-link" data-tab="news">全球资讯</a>
+                <a href="#compare" class="nav-link" data-tab="compare">数据对比</a>
+                <a href="#demands" class="nav-link" data-tab="demands">数据需求</a>
+                <a href="#ratings" class="nav-link" data-tab="ratings">平台评分</a>
+                <a href="#api-keys" class="nav-link" data-tab="api-keys">API管理</a>
+                <a href="#schedule" class="nav-link" data-tab="schedule">抓取调度</a>
+                <a href="#guide" class="nav-link" data-tab="guide">使用指南</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-sm btn-outline" onclick="exportCSV()">导出CSV</button>
+                <button class="btn btn-sm btn-primary" onclick="showScrapeModal()">采集数据</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 功能引导横幅 -->
+    <section class="hero-banner" id="guide">
+        <div class="hero-content">
+            <h1>多平台数据集一站式定位与资讯聚合</h1>
+            <p class="hero-desc">
+                聚合杭数所、北数所、上数所等多个数据交易平台的数据集信息，精准定位数据源，
+                管理商务联系方式，实时获取全球数据交易资讯。所有信息均标注来源与验证状态，绝不编造。
+            </p>
+            <div class="hero-features">
+                <div class="feature-chip" onclick="switchTab('datasets')">
+                    <span class="feature-icon">🔍</span>
+                    <span>数据集检索</span>
+                </div>
+                <div class="feature-chip" onclick="switchTab('sources')">
+                    <span class="feature-icon">📍</span>
+                    <span>数据源定位</span>
+                </div>
+                <div class="feature-chip" onclick="switchTab('datasets')">
+                    <span class="feature-icon">📞</span>
+                    <span>联系方式管理</span>
+                </div>
+                <div class="feature-chip" onclick="switchTab('news')">
+                    <span class="feature-icon">🌐</span>
+                    <span>全球资讯</span>
+                </div>
+                <div class="feature-chip" onclick="exportCSV()">
+                    <span class="feature-icon">📥</span>
+                    <span>数据导出</span>
+                </div>
+                <div class="feature-chip" onclick="showScrapeModal()">
+                    <span class="feature-icon">⚙</span>
+                    <span>自动采集</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主内容区 -->
+    <main class="main">
+        <!-- 概览页 -->
+        <section class="tab-content active" id="tab-dashboard">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-total-datasets">--</div>
+                    <div class="stat-label">数据集总数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-total-platforms">--</div>
+                    <div class="stat-label">平台数量</div>
+                </div>
+                <div class="stat-card stat-warning">
+                    <div class="stat-value" id="stat-unverified">--</div>
+                    <div class="stat-label">待验证数据集</div>
+                </div>
+                <div class="stat-card stat-warning">
+                    <div class="stat-value" id="stat-unknown-contacts">--</div>
+                    <div class="stat-label">未知联系方式</div>
+                </div>
+                <div class="stat-card stat-success">
+                    <div class="stat-value" id="stat-verified-contacts">--</div>
+                    <div class="stat-label">已验证联系方式</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="stat-news">--</div>
+                    <div class="stat-label">资讯条数</div>
+                </div>
+            </div>
+
+            <div class="dashboard-row">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>平台分布</h3>
+                    </div>
+                    <div class="card-body" id="platform-chart"></div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3>分类分布</h3>
+                    </div>
+                    <div class="card-body" id="category-chart"></div>
+                </div>
+            </div>
+
+            <div class="dashboard-row">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>提供方分布</h3>
+                    </div>
+                    <div class="card-body" id="provider-chart"></div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3>验证状态总览</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="verification-overview" id="verification-overview"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 数据集页 -->
+        <section class="tab-content" id="tab-datasets">
+            <div class="toolbar toolbar-datasets">
+                <div class="toolbar-left">
+                    <input type="text" class="input" id="search-keyword" placeholder="搜索数据集名称或描述..." oninput="debouncedSearch()">
+                    <select class="select" id="filter-platform" onchange="loadDatasets()">
+                        <option value="">全部平台</option>
+                    </select>
+                    <select class="select" id="filter-category" onchange="loadDatasets()">
+                        <option value="">全部分类</option>
+                    </select>
+                    <select class="select" id="filter-verification" onchange="loadDatasets()">
+                        <option value="">全部状态</option>
+                        <option value="verified">已验证</option>
+                        <option value="unverified">待验证</option>
+                    </select>
+                    <div style="position:relative;display:inline-block">
+                        <button class="btn btn-sm btn-primary" id="realtime-scrape-btn" onclick="toggleRealtimeDropdown(event)">实时抓取数据 ▾</button>
+                        <div id="realtime-dropdown-menu" style="display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--gray-300);border-radius:var(--radius);box-shadow:0 4px 12px rgba(0,0,0,0.12);min-width:150px;z-index:100;margin-top:4px;overflow:hidden">
+                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('shde')">上海数交所</div>
+                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('bjde')">北京数交所</div>
+                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('gzde')">广州数交所</div>
+                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('szde')">深圳数交所</div>
+                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrape('hzde')">杭州数交所</div>
+                            <div style="border-top:1px solid var(--gray-200)"></div>
+                            <div style="padding:8px 14px;cursor:pointer;font-size:13px;white-space:nowrap;font-weight:600" onmouseover="this.style.background='var(--gray-50)'" onmouseout="this.style.background='#fff'" onclick="realtimeScrapeAll()">全平台抓取</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="toolbar-right">
+                    <span class="result-count" id="result-count">共 0 条</span>
+                </div>
+                <div class="toolbar-advanced">
+                    <div class="filter-group">
+                        <label class="filter-label">提供方</label>
+                        <input type="text" class="input" id="filter-provider" placeholder="输入提供方名称" oninput="debouncedSearch()">
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">地区</label>
+                        <select class="select" id="filter-region" onchange="loadDatasets()">
+                            <option value="">全部地区</option>
+                            <option value="全国">全国</option>
+                            <option value="华东">华东</option>
+                            <option value="华南">华南</option>
+                            <option value="华北">华北</option>
+                            <option value="华中">华中</option>
+                            <option value="西南">西南</option>
+                            <option value="西北">西北</option>
+                            <option value="东北">东北</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">数据类型</label>
+                        <select class="select" id="filter-data-type" onchange="loadDatasets()">
+                            <option value="">全部类型</option>
+                            <option value="医疗">医疗</option>
+                            <option value="金融">金融</option>
+                            <option value="交通">交通</option>
+                            <option value="商贸">商贸</option>
+                            <option value="知识产权">知识产权</option>
+                            <option value="智能制造">智能制造</option>
+                            <option value="医药器械">医药器械</option>
+                            <option value="体育数据">体育数据</option>
+                            <option value="其他">其他</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">价格区间</label>
+                        <div class="price-range">
+                            <input type="number" class="input input-price" id="filter-price-min" placeholder="最小" min="0" oninput="debouncedSearch()">
+                            <span class="price-sep">-</span>
+                            <input type="number" class="input input-price" id="filter-price-max" placeholder="最大" min="0" oninput="debouncedSearch()">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dataset-table-wrapper">
+                <table class="dataset-table">
+                    <thead>
+                        <tr>
+                            <th>数据集名称</th>
+                            <th>提供方</th>
+                            <th>交易所</th>
+                            <th>细分</th>
+                            <th>价格</th>
+                            <th>质量</th>
+                            <th>联系电话</th>
+                            <th>来源</th>
+                            <th>发布日期</th>
+                            <th>验证</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dataset-tbody">
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination" id="pagination"></div>
+        </section>
+
+        <!-- 数据源定位页 -->
+        <section class="tab-content" id="tab-sources">
+            <div class="sources-intro">
+                <h2>数据源精准定位</h2>
+                <p>每个数据集均标注其数据源位置、访问方式和验证状态。点击数据集查看完整的数据源信息。</p>
+            </div>
+            <div class="sources-grid" id="sources-grid"></div>
+        </section>
+
+        <!-- 全球资讯页 -->
+        <section class="tab-content" id="tab-news">
+            <div class="news-header">
+                <h2>全球数据交易资讯</h2>
+                <div style="display:flex;gap:8px">
+                    <button class="btn btn-sm btn-outline" onclick="refreshNews()">刷新资讯</button>
+                    <button class="btn btn-sm btn-primary" id="realtime-news-btn" onclick="realtimeFetchNews()">实时刷新资讯</button>
+                </div>
+            </div>
+            <div class="news-info-bar">
+                <span class="info-icon">ℹ</span>
+                <span>所有资讯均来自公开来源，标注来源名称和时间。不编造任何信息。</span>
+            </div>
+            <div class="news-list" id="news-list">
+                <div class="loading">加载中...</div>
+            </div>
+        </section>
+
+        <!-- 使用指南页 -->
+        <section class="tab-content" id="tab-guide">
+            <div class="guide-content">
+                <h2>使用指南</h2>
+                <div class="guide-section">
+                    <h3>🔍 数据集检索</h3>
+                    <p>在「数据集」页面，您可以通过关键词搜索、平台筛选、分类筛选和验证状态筛选来查找数据集。每条数据集记录都包含名称、描述、提供方、所属交易所、分类、价格、质量评分、联系电话、来源和发布日期。</p>
+                </div>
+                <div class="guide-section">
+                    <h3>📍 数据源定位</h3>
+                    <p>在「数据源定位」页面，每个数据集都标注了数据源名称、数据源URL、数据源类型、访问方式和验证状态。点击「查看详情」可以编辑数据源信息。</p>
+                </div>
+                <div class="guide-section">
+                    <h3>📞 联系方式管理</h3>
+                    <p>在数据集列表中，联系电话列显示当前已知的联系方式。状态说明：</p>
+                    <ul>
+                        <li><span class="badge badge-success">已验证</span> - 已通过平台或官方渠道核实的商务电话</li>
+                        <li><span class="badge badge-warning">待验证</span> - 有电话号码但尚未核实</li>
+                        <li><span class="badge badge-danger">未知</span> - 暂无电话号码，可点击「编辑」添加</li>
+                    </ul>
+                    <p>点击数据集行的「编辑联系方式」按钮，可以添加或修改电话号码，并标注信息来源和验证状态。</p>
+                </div>
+                <div class="guide-section">
+                    <h3>🌐 全球资讯</h3>
+                    <p>「全球资讯」页面聚合来自国家发改委、国家数据局、各数据交易所等公开来源的行业资讯。每条资讯均标注来源名称、来源链接和发布时间。点击「刷新资讯」可获取最新内容。</p>
+                </div>
+                <div class="guide-section">
+                    <h3>📥 数据导出</h3>
+                    <p>点击顶部「导出CSV」按钮，可将当前筛选后的数据集导出为CSV文件，便于离线分析。</p>
+                </div>
+                <div class="guide-section">
+                    <h3>⚙ 自动采集</h3>
+                    <p>点击顶部「采集数据」按钮，可从已配置的数据交易所平台自动抓取数据集信息。注意：采集功能需要平台URL已正确配置。</p>
+                </div>
+                <div class="guide-section">
+                    <h3>✅ 验证状态说明</h3>
+                    <p>所有数据均有验证状态标注，确保信息透明：</p>
+                    <ul>
+                        <li><span class="badge badge-success">verified</span> - 信息已通过原始来源核实</li>
+                        <li><span class="badge badge-warning">unverified</span> - 信息来自采集或用户提供，尚未核实</li>
+                        <li><span class="badge badge-danger">unknown</span> - 信息未知，需补充</li>
+                    </ul>
+                </div>
+                <div class="guide-section">
+                    <h3>📡 API 接口</h3>
+                    <p>本平台提供完整的 RESTful API，访问 <code>/docs</code> 查看Swagger文档。主要接口：</p>
+                    <ul>
+                        <li><code>GET /api/datasets</code> - 数据集列表</li>
+                        <li><code>GET /api/datasets/{id}</code> - 数据集详情</li>
+                        <li><code>PUT /api/contacts/{id}</code> - 更新联系方式</li>
+                        <li><code>GET /api/news</code> - 资讯列表</li>
+                        <li><code>GET /api/stats</code> - 统计数据</li>
+                        <li><code>GET /api/export/csv</code> - 导出CSV</li>
+                        <li><code>POST /api/scrape/{platform}</code> - 触发采集</li>
+                        <li><code>GET /api/compare</code> - 数据对比</li>
+                        <li><code>GET /api/demands</code> - 数据需求列表</li>
+                        <li><code>GET /api/ratings/summary</code> - 平台评分</li>
+                        <li><code>GET /api/api-keys</code> - API密钥管理</li>
+                        <li><code>GET /api/schedule</code> - 抓取调度</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 数据对比页 -->
+        <section class="tab-content" id="tab-compare">
+            <div class="page-header">
+                <div>
+                    <h2>数据对比</h2>
+                    <p class="page-subtitle">对比同一类数据在不同平台的价格、数据量与质量评分</p>
+                </div>
+            </div>
+            <div class="toolbar">
+                <div class="toolbar-left">
+                    <select class="select" id="compare-category" onchange="loadCompare()">
+                        <option value="">选择数据分类</option>
+                        <option value="医疗">医疗</option>
+                        <option value="金融">金融</option>
+                        <option value="交通">交通</option>
+                        <option value="商贸">商贸</option>
+                        <option value="知识产权">知识产权</option>
+                        <option value="智能制造">智能制造</option>
+                        <option value="医药器械">医药器械</option>
+                        <option value="体育数据">体育数据</option>
+                        <option value="其他">其他</option>
+                    </select>
+                    <input type="text" class="input" id="compare-provider" placeholder="提供方（可选，留空对比全部）">
+                    <button class="btn btn-sm btn-primary" onclick="loadCompare()">查询对比</button>
+                </div>
+            </div>
+            <div class="dataset-table-wrapper">
+                <table class="dataset-table" id="compare-table">
+                    <thead>
+                        <tr>
+                            <th>数据集名称</th>
+                            <th>提供方</th>
+                            <th>平台</th>
+                            <th>分类</th>
+                            <th>价格</th>
+                            <th>数据量</th>
+                            <th>质量评分</th>
+                            <th>地区</th>
+                        </tr>
+                    </thead>
+                    <tbody id="compare-tbody">
+                        <tr><td colspan="8" class="loading">请选择分类后点击「查询对比」</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 数据需求页 -->
+        <section class="tab-content" id="tab-demands">
+            <div class="page-header">
+                <div>
+                    <h2>数据需求</h2>
+                    <p class="page-subtitle">发布数据需求，平台自动匹配数据提供方</p>
+                </div>
+                <button class="btn btn-primary" onclick="showDemandModal()">+ 发布需求</button>
+            </div>
+            <div class="demands-grid" id="demands-grid">
+                <div class="loading">加载中...</div>
+            </div>
+        </section>
+
+        <!-- 平台评分页 -->
+        <section class="tab-content" id="tab-ratings">
+            <div class="page-header">
+                <div>
+                    <h2>平台评分</h2>
+                    <p class="page-subtitle">查看各平台综合评分，分享您的使用体验</p>
+                </div>
+                <button class="btn btn-primary" onclick="showRatingModal()">我要评分</button>
+            </div>
+            <div class="ratings-grid" id="ratings-grid">
+                <div class="loading">加载中...</div>
+            </div>
+        </section>
+
+        <!-- API密钥管理页 -->
+        <section class="tab-content" id="tab-api-keys">
+            <div class="page-header">
+                <div>
+                    <h2>API密钥管理</h2>
+                    <p class="page-subtitle">管理各平台API密钥，安全访问数据接口</p>
+                </div>
+                <button class="btn btn-primary" onclick="showApiKeyModal()">+ 添加密钥</button>
+            </div>
+            <div class="dataset-table-wrapper">
+                <table class="dataset-table">
+                    <thead>
+                        <tr>
+                            <th>平台</th>
+                            <th>API Key</th>
+                            <th>状态</th>
+                            <th>描述</th>
+                            <th>创建时间</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="api-keys-tbody">
+                        <tr><td colspan="6" class="loading">加载中...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 抓取调度页 -->
+        <section class="tab-content" id="tab-schedule">
+            <div class="page-header">
+                <div>
+                    <h2>抓取调度</h2>
+                    <p class="page-subtitle">配置各平台数据抓取的调度策略</p>
+                </div>
+                <button class="btn btn-primary" onclick="runAllScrapeNow()">立即全量抓取</button>
+            </div>
+            <div class="schedule-list" id="schedule-list">
+                <div class="loading">加载中...</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 数据集详情弹窗 -->
+    <div class="modal" id="dataset-modal">
+        <div class="modal-overlay" onclick="closeModal('dataset-modal')"></div>
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h3 id="modal-title">数据集详情</h3>
+                <button class="modal-close" onclick="closeModal('dataset-modal')">✕</button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- 联系方式编辑弹窗 -->
+    <div class="modal" id="contact-modal">
+        <div class="modal-overlay" onclick="closeModal('contact-modal')"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>编辑联系方式</h3>
+                <button class="modal-close" onclick="closeModal('contact-modal')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>数据集</label>
+                    <input type="text" class="input" id="contact-dataset-name" readonly>
+                </div>
+                <div class="form-group">
+                    <label>提供方</label>
+                    <input type="text" class="input" id="contact-provider" readonly>
+                </div>
+                <div class="form-group">
+                    <label>商务电话</label>
+                    <input type="text" class="input" id="contact-phone" placeholder="请输入商务电话号码">
+                </div>
+                <div class="form-group">
+                    <label>电话类型</label>
+                    <select class="select" id="contact-phone-type">
+                        <option value="business">商务电话</option>
+                        <option value="customer_service">客服电话</option>
+                        <option value="mobile">手机</option>
+                        <option value="other">其他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>验证状态</label>
+                    <select class="select" id="contact-verification">
+                        <option value="verified">已验证</option>
+                        <option value="unverified">待验证</option>
+                        <option value="unknown">未知</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>信息来源</label>
+                    <input type="text" class="input" id="contact-source" placeholder="如：平台详情页、企业官网、天眼查等">
+                </div>
+                <div class="form-group">
+                    <label>验证备注</label>
+                    <textarea class="textarea" id="contact-note" placeholder="备注信息，如核实时间、核实方式等"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>查找线索</label>
+                    <textarea class="textarea" id="contact-clues" placeholder="查找电话的途径和建议"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-outline" onclick="closeModal('contact-modal')">取消</button>
+                    <button class="btn btn-primary" onclick="saveContact()">保存</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 采集弹窗 -->
+    <div class="modal" id="scrape-modal">
+        <div class="modal-overlay" onclick="closeModal('scrape-modal')"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>数据采集</h3>
+                <button class="modal-close" onclick="closeModal('scrape-modal')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>选择平台</label>
+                    <select class="select" id="scrape-platform">
+                        <option value="all">全部平台</option>
+                        <option value="hzde">杭州数据交易所</option>
+                        <option value="bjde">北京国际大数据交易所</option>
+                        <option value="dyde">德阳数据交易所</option>
+                        <option value="shde">上海数据交易所</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>搜索关键词（可选）</label>
+                    <input type="text" class="input" id="scrape-keyword" placeholder="输入关键词，留空则抓取全部">
+                </div>
+                <div class="scrape-note">
+                    <span class="info-icon">⚠</span>
+                    <span>注意：部分平台URL尚未配置或可能需要登录认证，采集结果可能为空。采集到的数据均标记为「待验证」。</span>
+                </div>
+                <div id="scrape-result" class="scrape-result"></div>
+                <div class="form-actions">
+                    <button class="btn btn-outline" onclick="closeModal('scrape-modal')">关闭</button>
+                    <button class="btn btn-primary" id="scrape-btn" onclick="executeScrape()">开始采集</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 发布需求弹窗 -->
+    <div class="modal" id="demand-modal">
+        <div class="modal-overlay" onclick="closeModal('demand-modal')"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="demand-modal-title">发布数据需求</h3>
+                <button class="modal-close" onclick="closeModal('demand-modal')">✕</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="demand-id">
+                <div class="form-group">
+                    <label>需求标题 <span class="required">*</span></label>
+                    <input type="text" class="input" id="demand-title" placeholder="请输入需求标题">
+                </div>
+                <div class="form-group">
+                    <label>需求描述</label>
+                    <textarea class="textarea" id="demand-description" placeholder="详细描述您需要的数据内容、格式、用途等"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>数据类型 <span class="required">*</span></label>
+                        <select class="select" id="demand-data-type">
+                            <option value="医疗">医疗</option>
+                            <option value="金融">金融</option>
+                            <option value="交通">交通</option>
+                            <option value="商贸">商贸</option>
+                            <option value="知识产权">知识产权</option>
+                            <option value="智能制造">智能制造</option>
+                            <option value="医药器械">医药器械</option>
+                            <option value="体育数据">体育数据</option>
+                            <option value="其他">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>地区 <span class="required">*</span></label>
+                        <select class="select" id="demand-region">
+                            <option value="全国">全国</option>
+                            <option value="华东">华东</option>
+                            <option value="华南">华南</option>
+                            <option value="华北">华北</option>
+                            <option value="华中">华中</option>
+                            <option value="西南">西南</option>
+                            <option value="西北">西北</option>
+                            <option value="东北">东北</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>预算（元）</label>
+                    <input type="number" class="input" id="demand-budget" placeholder="请输入预算金额" min="0">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>联系人 <span class="required">*</span></label>
+                        <input type="text" class="input" id="demand-contact-person" placeholder="请输入联系人姓名">
+                    </div>
+                    <div class="form-group">
+                        <label>联系电话 <span class="required">*</span></label>
+                        <input type="text" class="input" id="demand-contact-phone" placeholder="请输入联系电话">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>邮箱</label>
+                    <input type="email" class="input" id="demand-contact-email" placeholder="请输入邮箱地址">
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-outline" onclick="closeModal('demand-modal')">取消</button>
+                    <button class="btn btn-primary" onclick="saveDemand()">提交需求</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 需求匹配结果弹窗 -->
+    <div class="modal" id="demand-match-modal">
+        <div class="modal-overlay" onclick="closeModal('demand-match-modal')"></div>
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h3>平台匹配结果</h3>
+                <button class="modal-close" onclick="closeModal('demand-match-modal')">✕</button>
+            </div>
+            <div class="modal-body" id="demand-match-body"></div>
+        </div>
+    </div>
+
+    <!-- 平台评分弹窗 -->
+    <div class="modal" id="rating-modal">
+        <div class="modal-overlay" onclick="closeModal('rating-modal')"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>我要评分</h3>
+                <button class="modal-close" onclick="closeModal('rating-modal')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>选择平台 <span class="required">*</span></label>
+                    <select class="select" id="rating-platform">
+                        <option value="">请选择平台</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>数据质量 <span class="required">*</span></label>
+                    <div class="star-rating" data-target="rating-data-quality">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <input type="hidden" id="rating-data-quality" value="0">
+                </div>
+                <div class="form-group">
+                    <label>服务质量 <span class="required">*</span></label>
+                    <div class="star-rating" data-target="rating-service-quality">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <input type="hidden" id="rating-service-quality" value="0">
+                </div>
+                <div class="form-group">
+                    <label>价格合理性 <span class="required">*</span></label>
+                    <div class="star-rating" data-target="rating-price">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <input type="hidden" id="rating-price" value="0">
+                </div>
+                <div class="form-group">
+                    <label>评论</label>
+                    <textarea class="textarea" id="rating-comment" placeholder="分享您的使用体验..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-outline" onclick="closeModal('rating-modal')">取消</button>
+                    <button class="btn btn-primary" onclick="saveRating()">提交评分</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- API密钥弹窗 -->
+    <div class="modal" id="apikey-modal">
+        <div class="modal-overlay" onclick="closeModal('apikey-modal')"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="apikey-modal-title">添加API密钥</h3>
+                <button class="modal-close" onclick="closeModal('apikey-modal')">✕</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="apikey-id">
+                <div class="form-group">
+                    <label>选择平台 <span class="required">*</span></label>
+                    <select class="select" id="apikey-platform">
+                        <option value="">请选择平台</option>
+                        <option value="hzde">杭州数据交易所</option>
+                        <option value="bjde">北京国际大数据交易所</option>
+                        <option value="dyde">德阳数据交易所</option>
+                        <option value="shde">上海数据交易所</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>API Key <span class="required">*</span></label>
+                    <input type="text" class="input" id="apikey-key" placeholder="请输入API Key">
+                </div>
+                <div class="form-group">
+                    <label>Secret</label>
+                    <input type="password" class="input" id="apikey-secret" placeholder="请输入Secret（可选）">
+                </div>
+                <div class="form-group">
+                    <label>描述</label>
+                    <input type="text" class="input" id="apikey-description" placeholder="用途说明，如：生产环境数据查询">
+                </div>
+                <div class="form-group">
+                    <label>状态</label>
+                    <select class="select" id="apikey-status">
+                        <option value="active">启用</option>
+                        <option value="inactive">禁用</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-outline" onclick="closeModal('apikey-modal')">取消</button>
+                    <button class="btn btn-primary" onclick="saveApiKey()">保存</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast通知 -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <footer class="footer">
+        <p>数据交易所聚合平台 | 所有信息均标注来源，未经验证的数据标记为「待验证」 | API文档: <a href="/docs" target="_blank">/docs</a></p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

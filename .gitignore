@@ -1,0 +1,37 @@
+# OS & Temp
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/
+
+# Big zip and executable binary files
+*.zip
+*.exe
+*.pdf
+*.pptx
+*.docx
+*.jpg
+*.png
+
+# Standalone apps & driver packages
+GXDataPlatform/
+Obsidian/
+660系列驱动/
+Search-Translate-Guard-for-GitHub-extension-v2.8.2/
+WeMeet/
+
+# Environment and node/python dependencies
+node_modules/
+.venv/
+.build-venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# IDE & Editor
+.vscode/
+.idea/
+.codebuddy/
+.workbuddy/

@@ -1,0 +1,142 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e5]:
+          - generic [ref=f2e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=f2e7]
+          - paragraph [ref=f2e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=f2e9]:
+          - button "刷新当前数据" [ref=f2e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=f2e11] [cursor=pointer]
+      - navigation "主要功能" [ref=f2e12]:
+        - button "总览" [ref=f2e13] [cursor=pointer]
+        - button "全国找数据" [ref=f2e14] [cursor=pointer]
+        - button "商务机会" [ref=f2e15] [cursor=pointer]
+        - button "价格决策" [ref=f2e16] [cursor=pointer]
+        - button "产业情报" [ref=f2e17] [cursor=pointer]
+        - button "数据运营" [ref=f2e18] [cursor=pointer]
+      - generic [ref=f2e19]:
+        - generic [ref=f2e20]: 实时联网与自动调度正常
+        - generic [ref=f2e23]: 23/23 家交易所有结构化索引 · 23 家索引新鲜 · 严格结果仅含可打开详情
+    - main [ref=f2e24]:
+      - text: 公开市场证据
+      - generic [ref=f2e90]:
+        - generic [ref=f2e91]:
+          - generic [ref=f2e92]:
+            - heading "全国找数据" [level=2] [ref=f2e93]
+            - paragraph [ref=f2e94]: 先按疾病、模态或机构检索全国交易所，再查看平台已收录的数据目录。
+          - generic [ref=f2e95]: 结果均可追溯至来源链接、抓取时间和原始快照
+        - generic [ref=f2e96]:
+          - generic [ref=f2e97]:
+            - button "全国交易所检索" [ref=f2e98] [cursor=pointer]
+            - button "已收录数据目录" [ref=f2e99] [cursor=pointer]
+          - generic [ref=f2e100]:
+            - generic [ref=f2e101]:
+              - generic [ref=f2e102]:
+                - generic [ref=f2e103]:
+                  - generic [ref=f2e104]: 跨交易所发现
+                  - strong [ref=f2e105]: 全国数据交易所实时检索
+                - generic [ref=f2e106]: 可联网刷新
+              - paragraph [ref=f2e108]: 按疾病、模态、机构或数据主题查询。系统并发刷新支持定向检索的公开交易所，并保留本次来源快照。
+              - generic [ref=f2e109]:
+                - textbox "疾病、模态、机构或数据主题" [ref=f2e110]: 汉派中医骨伤
+                - generic [ref=f2e111]:
+                  - checkbox "高质量数据集" [ref=f2e112]
+                  - text: 高质量数据集
+                - generic [ref=f2e113]:
+                  - checkbox "本次强制联网" [ref=f2e114]
+                  - text: 本次强制联网
+                - button "正在检索…" [disabled] [ref=f2e125]
+              - generic "常用检索示例" [ref=f2e116]:
+                - generic [ref=f2e117]: 常用：
+                - button "前列腺" [ref=f2e118] [cursor=pointer]
+                - button "肺癌影像" [ref=f2e119] [cursor=pointer]
+                - button "病理切片" [ref=f2e120] [cursor=pointer]
+                - button "真实世界数据" [ref=f2e121] [cursor=pointer]
+              - paragraph [ref=f2e122]: 强制联网通常需要 5-15 秒。平台不绕过登录或付费访问；未检出不等于全国不存在。
+            - generic [ref=f2e123]:
+              - generic [ref=f2e126]:
+                - generic [ref=f2e127]:
+                  - strong [ref=f2e128]: 发现主题匹配
+                  - generic [ref=f2e129]: 主题 汉派中医骨伤 · 扩展词 汉派中医骨伤 · 完成 2026/7/25 14:23:27
+                - generic [ref=f2e130]: 使用6小时缓存
+              - generic [ref=f2e131]:
+                - generic [ref=f2e132]:
+                  - text: 登记交易所
+                  - strong [ref=f2e133]: "23"
+                - generic [ref=f2e134]:
+                  - text: 索引可检索
+                  - strong [ref=f2e135]: "23"
+                - generic [ref=f2e136]:
+                  - text: 本次成功
+                  - strong [ref=f2e137]: "0"
+                - generic [ref=f2e138]:
+                  - text: 本次失败
+                  - strong [ref=f2e139]: "0"
+                - generic [ref=f2e140]:
+                  - text: 主题匹配
+                  - strong [ref=f2e141]: "3"
+              - generic [ref=f2e142]:
+                - strong [ref=f2e143]: 详情页级严格口径
+                - text: ：只展示可直达且带稳定产品 ID 的交易所单产品详情页；首页、市场列表、搜索页、新闻页以及失效/下架记录全部排除。本次排除 0 条。
+              - article [ref=f2e144]:
+                - generic [ref=f2e145]:
+                  - generic [ref=f2e146]: 交易所单产品详情页
+                  - generic [ref=f2e147]: 官方详情接口已复核
+                  - generic [ref=f2e148]: 精确
+                  - generic [ref=f2e149]: 质量信息不足
+                - link "汉派中医骨伤诊疗数据集" [ref=f2e150] [cursor=pointer]:
+                  - /url: https://dex.hubei-data.com/product/detail/2335
+                - generic [ref=f2e151]: 湖北省数据流通交易平台 · 武汉市中医医院 · 抓取 2026/7/25 13:56:49
+                - generic [ref=f2e152]: 主要用于临床、科研、教学，医院临床科室及相关业务系统调取数据集并进行数据分析
+                - generic [ref=f2e153]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e154]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e155]:
+                  - strong [ref=f2e156]: 联系入口
+                  - generic [ref=f2e157]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e158] [cursor=pointer]:
+                    - /url: https://dex.hubei-data.com/product/detail/2335
+                - generic [ref=f2e159]: 匹配词：汉派中医骨伤 · 来源证据分 75
+              - article [ref=f2e160]:
+                - generic [ref=f2e161]:
+                  - generic [ref=f2e162]: 交易所单产品详情页
+                  - generic [ref=f2e163]: 官方详情接口已复核
+                  - generic [ref=f2e164]: 精确
+                  - generic [ref=f2e165]: 质量信息不足
+                - link "汉派中医骨伤诊疗数据集" [ref=f2e166] [cursor=pointer]:
+                  - /url: https://dex.hubei-data.com/product/detail/2297
+                - generic [ref=f2e167]: 湖北省数据流通交易平台 · 供应方待核验 · 抓取 2026/7/25 13:56:49
+                - generic [ref=f2e168]: 属于医疗健康领域，面向医疗健康智能化升级需求，汇聚临床诊疗、医学研究等多源数据资源，为疾病诊断、治疗方案优化与医疗服务提质增效提供数据支撑。应用模型为辅助诊断与临床决策模型
+                - generic [ref=f2e169]:
+                  - text: 公开价格：未公开
+                  - generic [ref=f2e170]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e171]:
+                  - strong [ref=f2e172]: 联系入口
+                  - generic [ref=f2e173]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e174] [cursor=pointer]:
+                    - /url: https://dex.hubei-data.com/product/detail/2297
+                - generic [ref=f2e175]: 匹配词：汉派中医骨伤 · 来源证据分 60
+              - article [ref=f2e176]:
+                - generic [ref=f2e177]:
+                  - generic [ref=f2e178]: 交易所单产品详情页
+                  - generic [ref=f2e179]: 官方详情接口已复核
+                  - generic [ref=f2e180]: 强匹配
+                  - generic [ref=f2e181]: 存在质量信号
+                - link "汉派骨伤临床思维链推理数据集构建与应用" [ref=f2e182] [cursor=pointer]:
+                  - /url: https://dex.hubei-data.com/product/detail/1914
+                - generic [ref=f2e183]: 湖北省数据流通交易平台 · 供应方待核验 · 抓取 2026/7/25 13:56:50
+                - generic [ref=f2e184]: 汉派中医骨伤诊疗数据集由武汉市中医医院构建，以 168339 条结构化病历为基础，形成 35 万条含完整临床思维链的 SFT 数据集，采用三重质控机制治理，支撑汉派骨伤专科大模型微调与应用。武汉市中医医院以 16 万份汉派骨伤真实病历为基础，构建三重质控数据治理体系，依托核心方知识工程与流派思维链生成方法，打造 35 万条带完整推理链的 SFT 数据集；采用PEFT (LoRA) 低资源微调、DPO/RRHF 偏好优化及RAG + 知识图谱技术，完成专科大模型训练部署，实现临床辅助决策、师承教学与学术标准一体化应用，推动汉派骨伤数智化传承。
+                - generic [ref=f2e185]:
+                  - text: 公开价格：未公开
+                  - generic [ref=f2e186]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e187]:
+                  - strong [ref=f2e188]: 联系入口
+                  - generic [ref=f2e189]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e190] [cursor=pointer]:
+                    - /url: https://dex.hubei-data.com/product/detail/1914
+                - generic [ref=f2e191]: 匹配词：汉派中医骨伤 · 来源证据分 60
+              - generic [ref=f2e192]: 公开索引覆盖率 100%；本次可定向刷新 17 个，另有 6 个旧版来源使用最近索引、0 个仅监测入口暂不能结构化检索。检索覆盖仅限公开页面、官方接口和已维护采集器，不绕过登录或付费访问。 结果只展示可直达且带稳定产品 ID 的交易所单产品详情页；首页、市场列表、搜索页、新闻页、登记目录和失效/下架记录不进入结果。 未检出只能表述为“当前索引和本次可检索来源未发现”，不能证明全国不存在。 只有来源明确写出“高质量数据集”时才标记为官方/来源质量声明。 联系方式仅来自官方公开字段；未公开的产品需通过来源链接联系交易所或供应方。
+    - generic [ref=f2e86]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=f2e87] [cursor=pointer]

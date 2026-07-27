@@ -1,0 +1,30 @@
+{
+  "benchmark_eligible": true,
+  "canonical_deal_key": "chest_tuberculosis_ct_2024",
+  "captured_at": "2026-07-24T07:26:26.148561+00:00",
+  "claim_type": "transaction",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "evidence_id": "anchor:bjidex_chest_tuberculosis",
+  "evidence_score": 82,
+  "exclusion_reason": "缺少可归一的直接交易证据。",
+  "metadata": {
+    "note": "200万元/2万例CT = 100元/例。",
+    "origin": "pricing.anchors"
+  },
+  "modality": "影像DICOM",
+  "price_amount": 2000000,
+  "price_raw": "2000000",
+  "published_at": "2024-12",
+  "quantity": 20000,
+  "quantity_raw": "2万例CT",
+  "source_authority": "official_transaction",
+  "source_id": "anchor:62885e2e101b",
+  "source_name": "北数所",
+  "source_url": "https://www.bjidex.com/platform",
+  "specialty": "结核病",
+  "title": "北京胸科医院结核病CT数据集",
+  "unit": "case",
+  "unit_price": 100.0,
+  "verification_status": "partially_verified"
+}

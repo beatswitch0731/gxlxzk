@@ -1,0 +1,30 @@
+{
+  "benchmark_eligible": true,
+  "canonical_deal_key": "xuanwu_carotid_stent_2024",
+  "captured_at": "2026-07-24T07:26:26.146892+00:00",
+  "claim_type": "transaction",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "evidence_id": "anchor:bjidex_xuanwu",
+  "evidence_score": 82,
+  "exclusion_reason": "缺少可归一的直接交易证据。",
+  "metadata": {
+    "note": "150万元/2550条 = 588元/条。北京市首笔公立医院健康数据交易。",
+    "origin": "pricing.anchors"
+  },
+  "modality": "手术数据",
+  "price_amount": 1500000,
+  "price_raw": "1500000",
+  "published_at": "2024-11",
+  "quantity": 2550,
+  "quantity_raw": "2550条",
+  "source_authority": "official_transaction",
+  "source_id": "anchor:62885e2e101b",
+  "source_name": "北数所",
+  "source_url": "https://www.bjidex.com/platform",
+  "specialty": "心血管",
+  "title": "北京宣武医院颈动脉支架手术数据集",
+  "unit": "record",
+  "unit_price": 588.2352941176471,
+  "verification_status": "partially_verified"
+}

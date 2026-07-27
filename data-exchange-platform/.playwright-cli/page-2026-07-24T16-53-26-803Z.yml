@@ -1,0 +1,172 @@
+- generic [ref=f3e3]:
+  - generic [ref=f3e5]:
+    - generic [ref=f3e6]:
+      - img "logo" [ref=f3e9] [cursor=pointer]
+      - list [ref=f3e11]:
+        - generic [ref=f3e12]:
+          - listitem [ref=f3e14]: 首页
+          - text:  
+        - generic [ref=f3e15]:
+          - listitem [ref=f3e17]: 供给大厅
+          - text:  
+        - generic [ref=f3e18]:
+          - listitem [ref=f3e20]: 需求大厅
+          - text:  
+        - generic [ref=f3e21]:
+          - listitem [ref=f3e23]:
+            - text: 交易专区
+            - generic [ref=f3e24]: 
+          - text:  
+        - generic [ref=f3e25]:
+          - listitem [ref=f3e27]:
+            - text: 交易服务
+            - generic [ref=f3e28]: 
+          - text:  
+        - generic [ref=f3e29]:
+          - listitem [ref=f3e31]:
+            - text: 了解我们
+            - generic [ref=f3e32]: 
+          - text:  
+    - generic [ref=f3e33]:
+      - generic [ref=f3e34] [cursor=pointer]: 登录
+      - generic [ref=f3e36] [cursor=pointer]: 立即注册
+  - generic [ref=f3e40]:
+    - generic [ref=f3e41]:
+      - generic [ref=f3e42]:
+        - generic [ref=f3e43]:
+          - generic [ref=f3e46]:
+            - generic [ref=f3e47]: "166"
+            - generic [ref=f3e49]:
+              - img "fav-not" [ref=f3e51]
+              - generic [ref=f3e52]: "0"
+          - generic [ref=f3e53]:
+            - generic [ref=f3e54]:
+              - generic [ref=f3e55]: 环天水务智慧水务数据集
+              - generic [ref=f3e57]: 数据产品-数据集
+            - generic [ref=f3e59]: 本智慧水务数据是一套覆盖供水服务全业务流程的高质量结构化数据集合，包含水表、抄表、水价、应收、实收及余额等主题，体系严谨、业务闭环。
+            - generic [ref=f3e61]:
+              - generic [ref=f3e62]: 参考价面议
+              - generic [ref=f3e65]:
+                - generic [ref=f3e66]: 已成交笔数
+                - generic [ref=f3e67]: 0笔
+                - generic [ref=f3e68]: 用户评分
+                - slider [ref=f3e70]:
+                  - generic [ref=f3e71]: 
+                  - generic [ref=f3e73]: 
+                  - generic [ref=f3e75]: 
+                  - generic [ref=f3e77]: 
+                  - generic [ref=f3e79]: 
+        - generic [ref=f3e82]:
+          - generic [ref=f3e83]:
+            - generic [ref=f3e84]: 计费方式
+            - generic [ref=f3e85]: 面议
+          - generic [ref=f3e89]:
+            - generic [ref=f3e90]: 产品类型
+            - generic [ref=f3e91]: 数据产品-数据集
+        - generic [ref=f3e95]: 立即购买
+        - generic [ref=f3e99]:
+          - generic [ref=f3e100]:
+            - img "image" [ref=f3e102]
+            - generic [ref=f3e103]: 担保交易
+          - generic [ref=f3e104]:
+            - img "image" [ref=f3e106]
+            - generic [ref=f3e107]: 服务全程监管
+          - generic [ref=f3e108]:
+            - img "image" [ref=f3e110]
+            - generic [ref=f3e111]: 退款售后无忧
+          - generic [ref=f3e112]:
+            - img "image" [ref=f3e114]
+            - generic [ref=f3e115]: 优质服务商
+      - generic [ref=f3e117]:
+        - generic [ref=f3e118]:
+          - generic [ref=f3e119] [cursor=pointer]: 商品概况
+          - generic [ref=f3e121] [cursor=pointer]: 功能介绍
+          - generic [ref=f3e123] [cursor=pointer]: 商品价格
+        - generic [ref=f3e127]:
+          - generic [ref=f3e128]:
+            - generic [ref=f3e129]: 商品信息
+            - generic [ref=f3e131]:
+              - generic [ref=f3e132]:
+                - generic [ref=f3e133]: 产品类型
+                - generic [ref=f3e134]: 数据产品-数据集
+              - generic [ref=f3e135]:
+                - generic [ref=f3e136]: 交付方式
+                - generic [ref=f3e137]: 人工交付
+          - generic [ref=f3e138]:
+            - generic [ref=f3e139]: 数据源信息
+            - generic [ref=f3e141]:
+              - generic [ref=f3e142]:
+                - generic [ref=f3e143]: 场景分类
+                - generic [ref=f3e144]: 全部,其他
+              - generic [ref=f3e145]:
+                - generic [ref=f3e146]: 数据分级信息
+                - generic [ref=f3e147]: 重要数据
+              - generic [ref=f3e148]:
+                - generic [ref=f3e149]: 数据主体来源
+                - generic [ref=f3e150]: 公共数据
+              - generic [ref=f3e151]:
+                - generic [ref=f3e152]: 更新频率
+                - generic [ref=f3e153]: 待完善
+              - generic [ref=f3e154]:
+                - generic [ref=f3e155]: 数据采集周期
+                - generic [ref=f3e156]: 待完善
+              - generic [ref=f3e157]:
+                - generic [ref=f3e158]: 数据量
+                - generic [ref=f3e159]: 待完善
+              - generic [ref=f3e160]:
+                - generic [ref=f3e161]: 数据形态
+                - generic [ref=f3e162]: 待完善
+    - generic [ref=f3e164]:
+      - generic [ref=f3e165]: 建议搭配以下商品
+      - generic [ref=f3e167] [cursor=pointer]:
+        - img "image-logo" [ref=f3e169]
+        - generic [ref=f3e170]:
+          - generic [ref=f3e171]: 数据知识产权登记服...
+          - generic [ref=f3e173]: 我们专注为企业提供一站式数据知识产权登记...
+      - generic [ref=f3e175] [cursor=pointer]:
+        - img "image-logo" [ref=f3e177]
+        - generic [ref=f3e178]:
+          - generic [ref=f3e179]: 农业农作物生长全周...
+          - generic [ref=f3e181]: 农业农作物生长全周期数据集通过整合农作物...
+      - generic [ref=f3e183] [cursor=pointer]:
+        - img "image-logo" [ref=f3e185]
+        - generic [ref=f3e186]:
+          - generic [ref=f3e187]: K12精品题库
+          - generic [ref=f3e189]: 涵盖了小/初/高阶段语数英政史地物化生各...
+      - generic [ref=f3e191] [cursor=pointer]:
+        - img "image-logo" [ref=f3e193]
+        - generic [ref=f3e194]:
+          - generic [ref=f3e195]: 浙江大数据交易中心...
+          - generic [ref=f3e197]: 浙江大数据交易中心数据产品登记数据
+      - generic [ref=f3e199] [cursor=pointer]:
+        - img "image-logo" [ref=f3e201]
+        - generic [ref=f3e202]:
+          - generic [ref=f3e203]: 数据应用开发
+          - generic [ref=f3e205]: 提供技术支持，根据数据持有者需求，开发驾...
+    - text: 
+  - generic [ref=f3e208]:
+    - generic [ref=f3e209]:
+      - generic [ref=f3e210]:
+        - list [ref=f3e211]:
+          - listitem [ref=f3e212] [cursor=pointer]: 首页
+          - listitem [ref=f3e213] [cursor=pointer]: 供给大厅
+          - listitem [ref=f3e214] [cursor=pointer]: 交易服务
+          - listitem [ref=f3e215] [cursor=pointer]: 新闻资讯
+        - list [ref=f3e216]:
+          - listitem [ref=f3e217]: 友情链接
+          - listitem [ref=f3e218] [cursor=pointer]: 浙报数字文化集团股份有限公司
+          - listitem [ref=f3e219] [cursor=pointer]: 浙江省金融控股有限公司
+          - listitem [ref=f3e220] [cursor=pointer]: 杭州安恒信息技术股份有限公司
+        - list [ref=f3e221]:
+          - listitem [ref=f3e222]: 关于我们
+          - listitem [ref=f3e223] [cursor=pointer]: 公司简介
+          - listitem [ref=f3e224] [cursor=pointer]: 加入我们
+        - list [ref=f3e225]:
+          - listitem [ref=f3e226]: 联系方式
+          - listitem [ref=f3e227]: 浙江大数据交易中心有限公司
+          - listitem [ref=f3e228]: 杭州市滨江区缤纷街615号自贸大厦6层
+          - listitem [ref=f3e229]: 0571-56132050工作日（9:00～17:30）
+      - paragraph [ref=f3e231]: 关注公众号
+    - generic [ref=f3e233]:
+      - generic [ref=f3e234]: 浙江大数据交易中心有限公司 版权所有©2016-2025
+      - generic [ref=f3e235] [cursor=pointer]: 浙ICP备20000757号-1

@@ -1,0 +1,224 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - button "打开会话菜单" [ref=f1e3]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - generic [ref=f1e8]: DX
+        - generic [ref=f1e9]:
+          - heading "Deal Intelligence" [level=1] [ref=f1e10]
+          - generic [ref=f1e11]: 医疗数据交易决策台
+      - button "新建分析 ⌘ K" [ref=f1e12] [cursor=pointer]:
+        - generic [ref=f1e16]: 新建分析
+        - generic [ref=f1e17]: ⌘ K
+      - generic [ref=f1e18]: 最近任务
+      - generic [ref=f1e19]: 暂无会话
+      - generic [ref=f1e21]:
+        - generic [ref=f1e22]: 数据源持续监测
+        - generic [ref=f1e29]: 交易参考 · 商务机会 · 客户跟进
+    - main [ref=f1e30]:
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32]:
+          - generic [ref=f1e33]: AI WORKSPACE / 交易情报
+          - generic [ref=f1e34]: 医疗商务助手
+        - generic [ref=f1e35]:
+          - combobox [ref=f1e40] [cursor=pointer]:
+            - option "V4 Flash · 省额度" [selected]
+            - option "V4 Pro · 高质量"
+          - combobox [ref=f1e54] [cursor=pointer]:
+            - option "快速回答" [selected]
+            - option "思考模式"
+          - generic [ref=f1e55]: AI 服务在线
+          - button "7日看板" [active] [ref=f1e58] [cursor=pointer]
+          - button "设置" [ref=f1e61] [cursor=pointer]
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]: DEAL INTELLIGENCE COPILOT
+        - generic [ref=f1e69]:
+          - heading "把分散的市场信号， 变成可核验的交易判断。" [level=2] [ref=f1e70]: 把分散的市场信号，变成可核验的交易判断。
+          - paragraph [ref=f1e71]: 检索全国挂牌数据产品、真实采购需求与产业新闻，输出价格参照、 来源证据和下一步商务行动。
+        - generic [ref=f1e72]:
+          - button "今日重点商务机会 按时效、预算与证据完整度排序" [ref=f1e73] [cursor=pointer]:
+            - generic [ref=f1e77]:
+              - strong [ref=f1e78]: 今日重点商务机会
+              - generic [ref=f1e79]: 按时效、预算与证据完整度排序
+          - button "客户跟进建议 聚焦高价值客户与下一步待办" [ref=f1e83] [cursor=pointer]:
+            - generic [ref=f1e89]:
+              - strong [ref=f1e90]: 客户跟进建议
+              - generic [ref=f1e91]: 聚焦高价值客户与下一步待办
+          - button "近7日产业简报 国内外动态、图表与简练结论" [ref=f1e95] [cursor=pointer]:
+            - generic [ref=f1e104]:
+              - strong [ref=f1e105]: 近7日产业简报
+              - generic [ref=f1e106]: 国内外动态、图表与简练结论
+          - button "检查数据可信度 来源、快照、更新时间与采集告警" [ref=f1e110] [cursor=pointer]:
+            - generic [ref=f1e115]:
+              - strong [ref=f1e116]: 检查数据可信度
+              - generic [ref=f1e117]: 来源、快照、更新时间与采集告警
+        - generic [ref=f1e121]:
+          - generic [ref=f1e122]: 来源可追溯
+          - generic [ref=f1e126]: 时间可核验
+          - generic [ref=f1e130]: 图表按需生成
+      - generic [ref=f1e134]:
+        - generic [ref=f1e135]:
+          - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=f1e140]
+          - button "发送消息" [ref=f1e141] [cursor=pointer]
+        - generic [ref=f1e144]:
+          - generic [ref=f1e145]: V4 Flash · 快速回答 · 最多 800 tokens
+          - generic [ref=f1e147]: AI 结论需核验来源
+  - dialog [ref=f1e205]:
+    - generic [ref=f1e206]:
+      - generic [ref=f1e207]:
+        - heading "近7日产业情报看板" [level=3] [ref=f1e208]
+        - paragraph [ref=f1e209]: 产业信号、来源可信度和商务机会均直接取自平台数据
+      - button "关闭看板" [ref=f1e210] [cursor=pointer]
+    - generic [ref=f1e214]:
+      - generic [ref=f1e215]:
+        - generic [ref=f1e216]: 7日资讯
+        - strong [ref=f1e217]: 1,121
+      - generic [ref=f1e218]:
+        - generic [ref=f1e219]: 商务机会
+        - strong [ref=f1e220]: 19,403
+      - generic [ref=f1e221]:
+        - generic [ref=f1e222]: 数据产品
+        - strong [ref=f1e223]: 19,866
+      - generic [ref=f1e224]:
+        - generic [ref=f1e225]: 开放告警
+        - strong [ref=f1e226]: "33"
+    - generic [ref=f1e227]:
+      - article [ref=f1e228]:
+        - generic [ref=f1e229]: 产业信号强度（最新100条样本）
+        - generic [ref=f1e230]:
+          - generic [ref=f1e231]:
+            - generic [ref=f1e232]: 政策监管
+            - strong [ref=f1e235]: "6"
+          - generic [ref=f1e236]:
+            - generic [ref=f1e237]: 医疗数据
+            - strong [ref=f1e240]: "5"
+          - generic [ref=f1e241]:
+            - generic [ref=f1e242]: 可信计算
+            - strong [ref=f1e245]: "1"
+          - generic [ref=f1e246]:
+            - generic [ref=f1e247]: 市场交易
+            - strong [ref=f1e250]: "1"
+          - generic [ref=f1e251]:
+            - generic [ref=f1e252]: AI数据集
+            - strong [ref=f1e255]: "17"
+      - article [ref=f1e256]:
+        - generic [ref=f1e257]: 国内 / 全球资讯
+        - generic [ref=f1e258]:
+          - generic [ref=f1e260]:
+            - strong [ref=f1e261]: 60%
+            - generic [ref=f1e262]: 全球
+          - generic [ref=f1e263]:
+            - generic [ref=f1e264]:
+              - text: 国内
+              - strong [ref=f1e266]: "444"
+            - generic [ref=f1e267]:
+              - text: 全球
+              - strong [ref=f1e269]: "677"
+            - generic [ref=f1e270]:
+              - text: 权威来源
+              - strong [ref=f1e272]: "322"
+      - article [ref=f1e273]:
+        - generic [ref=f1e274]: 商务机会结构
+        - generic [ref=f1e275]:
+          - generic [ref=f1e276]:
+            - generic [ref=f1e277]: 对标产品
+            - strong [ref=f1e280]: 18,267
+          - generic [ref=f1e281]:
+            - generic [ref=f1e282]: 买方需求
+            - strong [ref=f1e285]: "469"
+          - generic [ref=f1e286]:
+            - generic [ref=f1e287]: 产业信号
+            - strong [ref=f1e290]: "363"
+          - generic [ref=f1e291]:
+            - generic [ref=f1e292]: 政策窗口
+            - strong [ref=f1e295]: "8"
+      - article [ref=f1e296]:
+        - generic [ref=f1e297]: 来源运行健康度
+        - generic [ref=f1e298]:
+          - generic [ref=f1e302]:
+            - generic [ref=f1e303]: 新鲜 16
+            - generic [ref=f1e304]: 过期 23
+            - generic [ref=f1e305]: 未运行 0
+          - generic [ref=f1e306]: 成功运行 2,091 · 失败 409
+      - article [ref=f1e307]:
+        - generic [ref=f1e308]: 最新可信时间线
+        - generic [ref=f1e309]:
+          - generic [ref=f1e312]:
+            - generic [ref=f1e313]: 07/26 18:05 · 国内 · 证据 60
+            - link "新闻发布会 | 国家数据局举办2026年“数据要素×”新闻发布会（第二场）" [ref=f1e314] [cursor=pointer]:
+              - /url: https://www.nda.gov.cn/sjj/swdt/wszb/2026sjyxfbh2/list/index_pc.html
+            - generic [ref=f1e315]: 国家数据局·官方动态
+          - generic [ref=f1e318]:
+            - generic [ref=f1e319]: 07/26 17:51 · 全球 · 证据 60
+            - link "WHO @ AIDS 2026 26 – 31 July 2026" [ref=f1e320] [cursor=pointer]:
+              - /url: https://www.who.int/news-room/events/detail/2026/07/26/default-calendar/who-at-aids-2026
+            - generic [ref=f1e321]: WHO·全球卫生动态
+          - generic [ref=f1e324]:
+            - generic [ref=f1e325]: 07/26 17:51 · 全球 · 证据 60
+            - link "Global health days and weeks" [ref=f1e326] [cursor=pointer]:
+              - /url: https://www.who.int/campaigns/world-ntd-day/2025
+            - generic [ref=f1e327]: WHO·全球卫生动态
+          - generic [ref=f1e330]:
+            - generic [ref=f1e331]: 07/26 17:51 · 全球 · 证据 60
+            - link "22 July 2026 WHO Director-General's opening remarks at the Extraordinary Session of the African Union Assembly on Ending AIDS by 2030 – 22 July 2026" [ref=f1e332] [cursor=pointer]:
+              - /url: https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-extraordinary-session-of-the-african-union-assembly-on-ending-aids-by-2030---22-july-2026
+            - generic [ref=f1e333]: WHO·全球卫生动态
+          - generic [ref=f1e336]:
+            - generic [ref=f1e337]: 07/26 17:51 · 全球 · 证据 60
+            - 'link "23 July 2026 Departmental update Implementing research priorities: webinar explores how global research agendas can lead to meaningful action" [ref=f1e338] [cursor=pointer]':
+              - /url: https://www.who.int/news/item/23-07-2026-implementing-research-priorities--webinar-explores-how-global-research-agendas-can-lead-to-meaningful-action
+            - generic [ref=f1e339]: WHO·全球卫生动态
+          - generic [ref=f1e342]:
+            - generic [ref=f1e343]: 07/26 17:51 · 全球 · 证据 60
+            - link "World Health Assembly" [ref=f1e344] [cursor=pointer]:
+              - /url: https://www.who.int/mega-menu/about-us/governance/wha
+            - generic [ref=f1e345]: WHO·全球卫生动态
+          - generic [ref=f1e348]:
+            - generic [ref=f1e349]: 07/26 17:51 · 全球 · 证据 60
+            - link "UHC global monitoring report" [ref=f1e350] [cursor=pointer]:
+              - /url: https://www.who.int/mega-menu/data/reports/uhc-global-monitoring-report
+            - generic [ref=f1e351]: WHO·全球卫生动态
+          - generic [ref=f1e354]:
+            - generic [ref=f1e355]: 07/26 17:51 · 全球 · 证据 60
+            - link "World Health Statistics" [ref=f1e356] [cursor=pointer]:
+              - /url: https://www.who.int/mega-menu/data/reports/world-health-statistics
+            - generic [ref=f1e357]: WHO·全球卫生动态
+      - article [ref=f1e358]:
+        - generic [ref=f1e359]: 当前高分商务机会
+        - generic [ref=f1e360]:
+          - generic [ref=f1e361]:
+            - generic [ref=f1e362]: "1"
+            - generic [ref=f1e363]:
+              - generic [ref=f1e364]: 95分 · 对标产品
+              - link "基于医疗大模型增强的临床辅助决策" [ref=f1e365] [cursor=pointer]:
+                - /url: https://nidts.chinadep.com/ep-hall/spec?id=4717
+              - generic [ref=f1e366]: 卫宁健康科技集团股份有限公司
+          - generic [ref=f1e367]:
+            - generic [ref=f1e368]: "2"
+            - generic [ref=f1e369]:
+              - generic [ref=f1e370]: 93分 · 买方需求
+              - link "宜良县第一人民医院影像类大型医疗设备维保及配套服务采购项目公开招标公告" [ref=f1e371] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260724_27002558.htm
+              - generic [ref=f1e372]: 宜良县第一人民医院
+          - generic [ref=f1e373]:
+            - generic [ref=f1e374]: "3"
+            - generic [ref=f1e375]:
+              - generic [ref=f1e376]: 93分 · 买方需求
+              - link "2026年昆明市延安医院检验设备采购项目的公开招标公告" [ref=f1e377] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260723_26996705.htm
+              - generic [ref=f1e378]: 昆明市延安医院
+          - generic [ref=f1e379]:
+            - generic [ref=f1e380]: "4"
+            - generic [ref=f1e381]:
+              - generic [ref=f1e382]: 93分 · 买方需求
+              - link "2026年中国中医科学院望京医院高水平中医医院临床科研项目（一）——3.0T核磁共振系统采购项..." [ref=f1e383] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/zygg/gkzb/202607/t20260722_26981012.htm
+              - generic [ref=f1e384]: 中国中医科学院望京医院
+          - generic [ref=f1e385]:
+            - generic [ref=f1e386]: "5"
+            - generic [ref=f1e387]:
+              - generic [ref=f1e388]: 93分 · 买方需求
+              - link "昆明市儿童医院血液科一批医疗设备采购项目公开招标公告" [ref=f1e389] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260720_26968796.htm
+              - generic [ref=f1e390]: 昆明市儿童医院
+    - generic [ref=f1e391]: 数据生成时间：07/26 18:06。图表为确定性统计，不消耗模型额度。

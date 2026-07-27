@@ -1,0 +1,42 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - heading "🤖 智能助手" [level=1] [ref=e5]
+      - generic [ref=e6]: 数据交易所聚合平台
+    - button "+ 新建对话" [ref=e7] [cursor=pointer]:
+      - generic [ref=e8]: +
+      - text: 新建对话
+    - generic [ref=e9]: 暂无会话
+    - generic [ref=e11]: 商务机会 · 采购需求 · 客户跟进 · 产业简报
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]: 医疗商务助手
+      - generic [ref=e15]:
+        - combobox "模型调用模式" [ref=e16]:
+          - option "省额度模式" [selected]
+          - option "深度分析"
+        - generic [ref=e17]: AI 服务在线
+        - button "7日看板" [ref=e20] [cursor=pointer]
+        - button "设置" [ref=e21] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e24]: 🏥
+      - heading "医疗数据商务智能助手" [level=2] [ref=e25]
+      - paragraph [ref=e26]: 从全国数据产品、真实采购需求和全球产业新闻中筛选机会， 并协助你准备咨询、客户沟通与下一步商务行动。
+      - generic [ref=e27]:
+        - button "🎯 今日重点商务机会" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: 🎯
+          - generic [ref=e30]: 今日重点商务机会
+        - button "🤝 客户跟进建议" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: 🤝
+          - generic [ref=e33]: 客户跟进建议
+        - button "🌍 近7日产业简报" [ref=e34] [cursor=pointer]:
+          - generic [ref=e35]: 🌍
+          - generic [ref=e36]: 近7日产业简报
+        - button "🛡️ 检查数据可信度" [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: 🛡️
+          - generic [ref=e39]: 检查数据可信度
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=e42]
+        - button "发送" [ref=e43] [cursor=pointer]
+      - generic [ref=e47]: 默认省额度模式 · 深度分析仅在你主动选择时启用 · AI 结论需核验来源

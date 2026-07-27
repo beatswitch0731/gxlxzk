@@ -1,0 +1,461 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "logo" [ref=e7]
+      - generic [ref=e8]:
+        - navigation [ref=e9]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - link "首页" [ref=e12] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e13]:
+              - generic [ref=e14] [cursor=pointer]: 交易市场
+            - listitem [ref=e15]:
+              - generic [ref=e16] [cursor=pointer]: 数纽中心NDP
+            - listitem [ref=e17]:
+              - link "交易制度" [ref=e18] [cursor=pointer]:
+                - /url: /trading-system
+        - generic [ref=e21]:
+          - link "登录" [ref=e22] [cursor=pointer]:
+            - /url: javascript:;
+          - text: "|"
+          - link "注册" [ref=e23] [cursor=pointer]:
+            - /url: javascript:;
+  - generic [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]: 交易市场
+      - generic [ref=e28]:
+        - textbox "请输入数据产品关键词" [ref=e29]: 医疗
+        - generic [ref=e30] [cursor=pointer]: 
+      - generic [ref=e32]:
+        - generic [ref=e33]: 客户分级
+        - generic [ref=e35]: 市场营销
+        - generic [ref=e37]: 供应链管理
+    - generic [ref=e40]:
+      - generic [ref=e42]:
+        - tree [ref=e43]:
+          - treeitem " 产品来源" [expanded] [ref=e44]:
+            - generic [ref=e45] [cursor=pointer]:
+              - generic [ref=e46]: 
+              - generic [ref=e48]:
+                - checkbox
+              - generic "产品来源" [ref=e50]
+            - group [ref=e54]:
+              - treeitem "上海数据交易所 5009" [expanded] [ref=e55]:
+                - generic [ref=e56] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e58]:
+                    - checkbox
+                  - generic "上海数据交易所" [ref=e60]: "5009"
+                - group
+              - treeitem "浙江省数据知识产权登记中心 3244" [expanded] [ref=e63]:
+                - generic [ref=e64] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e66]:
+                    - checkbox
+                  - generic "浙江省数据知识产权登记中心" [ref=e68]: "3244"
+                - group
+        - tree [ref=e71]:
+          - treeitem " 产品类型" [expanded] [ref=e72]:
+            - generic [ref=e73] [cursor=pointer]:
+              - generic [ref=e74]: 
+              - generic [ref=e76]:
+                - checkbox
+              - generic "产品类型" [ref=e78]
+            - group [ref=e82]:
+              - treeitem "数据集 5256" [expanded] [ref=e83]:
+                - generic [ref=e84] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e86]:
+                    - checkbox
+                  - generic "数据集" [ref=e88]: "5256"
+                - group
+              - treeitem "数据服务 2756" [expanded] [ref=e91]:
+                - generic [ref=e92] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e94]:
+                    - checkbox
+                  - generic "数据服务" [ref=e96]: "2756"
+                - group
+              - treeitem "数据应用 298" [expanded] [ref=e99]:
+                - generic [ref=e100] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e102]:
+                    - checkbox
+                  - generic "数据应用" [ref=e104]: "298"
+                - group
+        - tree [ref=e107]:
+          - treeitem " 产品状态" [expanded] [ref=e108]:
+            - generic [ref=e109] [cursor=pointer]:
+              - generic [ref=e110]: 
+              - generic [ref=e112]:
+                - checkbox
+              - generic "产品状态" [ref=e114]
+            - group [ref=e118]:
+              - treeitem "已登记 6492" [expanded] [ref=e119]:
+                - generic [ref=e120] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e122]:
+                    - checkbox
+                  - generic "已登记" [ref=e124]: "6492"
+                - group
+              - treeitem "可交易 1818" [expanded] [ref=e127]:
+                - generic [ref=e128] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e130]:
+                    - checkbox
+                  - generic "可交易" [ref=e132]: "1818"
+                - group
+        - tree [ref=e135]:
+          - treeitem " 数据专区" [expanded] [ref=e136]:
+            - generic [ref=e137] [cursor=pointer]:
+              - generic [ref=e138]: 
+              - checkbox [checked=mixed] [ref=e140]
+              - generic "数据专区" [ref=e142]
+            - group [ref=e146]:
+              - treeitem "国际专区 397" [expanded] [ref=e147]:
+                - generic [ref=e148] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e150]:
+                    - checkbox
+                  - generic "国际专区" [ref=e152]: "397"
+                - group
+              - treeitem "语料专区 1345" [expanded] [ref=e155]:
+                - generic [ref=e156] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e158]:
+                    - checkbox
+                  - generic "语料专区" [ref=e160]: "1345"
+                - group
+              - treeitem "公共数据专区 1644" [expanded] [ref=e163]:
+                - generic [ref=e164] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e166]:
+                    - checkbox
+                  - generic "公共数据专区" [ref=e168]: "1644"
+                - group
+              - treeitem "生物医药专区 679" [checked] [expanded] [ref=e171]:
+                - generic [ref=e172] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e174]:
+                    - checkbox [checked]
+                  - generic "生物医药专区" [ref=e176]: "679"
+                - group
+              - treeitem "链上专区" [expanded] [ref=e179]:
+                - generic [ref=e180] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e182]:
+                    - checkbox
+                  - generic "链上专区" [ref=e184]
+                - group
+              - treeitem "乐器专区" [expanded] [ref=e186]:
+                - generic [ref=e187] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e189]:
+                    - checkbox
+                  - generic "乐器专区" [ref=e191]
+                - group
+        - tree [ref=e193]:
+          - treeitem " 应用场景" [expanded] [ref=e194]:
+            - generic [ref=e195] [cursor=pointer]:
+              - generic [ref=e196]: 
+              - generic [ref=e198]:
+                - checkbox
+              - generic "应用场景" [ref=e200]
+            - group [ref=e204]:
+              - treeitem "应急管理 278" [expanded] [ref=e205]:
+                - generic [ref=e206] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e208]:
+                    - checkbox
+                  - generic "应急管理" [ref=e210]: "278"
+                - group
+              - treeitem "工业制造 711" [expanded] [ref=e213]:
+                - generic [ref=e214] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e216]:
+                    - checkbox
+                  - generic "工业制造" [ref=e218]: "711"
+                - group
+              - treeitem "金融服务 4368" [expanded] [ref=e221]:
+                - generic [ref=e222] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e224]:
+                    - checkbox
+                  - generic "金融服务" [ref=e226]: "4368"
+                - group
+              - treeitem "品牌营销 3" [expanded] [ref=e229]:
+                - generic [ref=e230] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e232]:
+                    - checkbox
+                  - generic "品牌营销" [ref=e234]: "3"
+                - group
+              - treeitem "城市治理 773" [expanded] [ref=e237]:
+                - generic [ref=e238] [cursor=pointer]:
+                  - text: 
+                  - generic [ref=e240]:
+                    - checkbox
+                  - generic "城市治理" [ref=e242]: "773"
+                - group
+        - button " 更多" [ref=e246] [cursor=pointer]:
+          - generic [ref=e247]: 
+          - text: 更多
+        - tablist [ref=e248]:
+          - generic [ref=e249]:
+            - tab [expanded] [ref=e250]:
+              - button "AI标签 " [ref=e251] [cursor=pointer]:
+                - text: AI标签
+                - generic [ref=e252]: 
+            - tabpanel "AI标签 " [ref=e253]:
+              - generic [ref=e255]:
+                - generic [ref=e256] [cursor=pointer]:
+                  - generic [ref=e257]: "#"
+                  - generic [ref=e258]: 金融风控
+                - generic [ref=e259] [cursor=pointer]:
+                  - generic [ref=e260]: "#"
+                  - generic [ref=e261]: 市场分析
+                - generic [ref=e262] [cursor=pointer]:
+                  - generic [ref=e263]: "#"
+                  - generic [ref=e264]: 需求价格弹性
+                - generic [ref=e265] [cursor=pointer]:
+                  - generic [ref=e266]: "#"
+                  - generic [ref=e267]: 企业风控
+                - generic [ref=e268] [cursor=pointer]:
+                  - generic [ref=e269]: "#"
+                  - generic [ref=e270]: 市场营销
+                - generic [ref=e271] [cursor=pointer]:
+                  - generic [ref=e272]: "#"
+                  - generic [ref=e273]: 企业征信
+                - generic [ref=e274] [cursor=pointer]:
+                  - generic [ref=e275]: "#"
+                  - generic [ref=e276]: 精准营销
+                - generic [ref=e277] [cursor=pointer]:
+                  - generic [ref=e278]: "#"
+                  - generic [ref=e279]: 客户分级
+                - generic [ref=e280] [cursor=pointer]:
+                  - generic [ref=e281]: "#"
+                  - generic [ref=e282]: 供应链管理
+                - generic [ref=e283] [cursor=pointer]:
+                  - generic [ref=e284]: "#"
+                  - generic [ref=e285]: 需求预测
+                - generic [ref=e286] [cursor=pointer]:
+                  - generic [ref=e287]: "#"
+                  - generic [ref=e288]: 企业数据
+                - generic [ref=e289] [cursor=pointer]:
+                  - generic [ref=e290]: "#"
+                  - generic [ref=e291]: 健康管理
+                - generic [ref=e292] [cursor=pointer]:
+                  - generic [ref=e293]: "#"
+                  - generic [ref=e294]: 知识产权
+                - generic [ref=e295] [cursor=pointer]:
+                  - generic [ref=e296]: "#"
+                  - generic [ref=e297]: 用户画像
+                - generic [ref=e298] [cursor=pointer]:
+                  - generic [ref=e299]: "#"
+                  - generic [ref=e300]: 市场需求分析
+                - generic [ref=e301] [cursor=pointer]:
+                  - generic [ref=e302]: "#"
+                  - generic [ref=e303]: 环境监测
+                - generic [ref=e304] [cursor=pointer]:
+                  - generic [ref=e305]: "#"
+                  - generic [ref=e306]: 消费行为分析
+                - generic [ref=e307] [cursor=pointer]:
+                  - generic [ref=e308]: "#"
+                  - generic [ref=e309]: 需求弹性分析
+                - generic [ref=e310] [cursor=pointer]:
+                  - generic [ref=e311]: "#"
+                  - generic [ref=e312]: 大宗商品
+                - generic [ref=e313] [cursor=pointer]:
+                  - generic [ref=e314]: "#"
+                  - generic [ref=e315]: 教育科技
+      - generic [ref=e316]:
+        - generic [ref=e317]:
+          - generic [ref=e318]:
+            - text: 生物医药专区
+            - generic [ref=e319] [cursor=pointer]: 
+          - button "清空筛选" [ref=e320] [cursor=pointer]
+        - generic [ref=e321]:
+          - generic [ref=e322]: 共195条数据产品
+          - generic [ref=e323]:
+            - generic [ref=e325]:
+              - generic "医疗机构库" [ref=e326]
+              - generic [ref=e327]:
+                - generic "数据集" [ref=e328]
+                - generic "医疗健康, 商贸流通" [ref=e329]: 应用场景：医疗健康, 商贸流通
+              - generic "医疗机构含卫健委、医保局和医院官网等发布的医院和定点基层医疗机构信息；记录医疗机构名称、医院等级、医院类型等内容" [ref=e332]
+              - generic [ref=e333]:
+                - generic [ref=e334]: "#医疗机构"
+                - generic [ref=e335]: "#卫生健康"
+              - generic [ref=e336]:
+                - generic "广州众成大数据科技有限公司" [ref=e337]: 供方：广州众成大数据科技有限公司
+                - generic "上海数据交易所" [ref=e338]: 来源：上海数据交易所
+              - generic [ref=e339]: 可交易
+            - generic [ref=e341]:
+              - generic "医疗机构数据洞察" [ref=e342]
+              - generic [ref=e343]:
+                - generic "数据服务" [ref=e344]
+                - generic "医疗健康, 商贸流通, 金融服务" [ref=e345]: 应用场景：医疗健康, 商贸流通, 金融服务
+              - generic "用户可以获取医疗机构的基本信息，如名称、地址、联系方式、经营范围、医疗设备、服务项目等。此外，该服务还可能提供医疗机构的历史数据、业绩指标、患者评价等信息，以帮助用户更好地了解医疗机构的运营状况和服务质量。这些数据对于医疗行业从业者、投资者、政府监管部门等各方都具有重要意义，可以为他们的决策和业务发展提供有力支持。" [ref=e348]
+              - generic [ref=e349]:
+                - generic [ref=e350]: "#医疗机构信息"
+                - generic [ref=e351]: "#医疗数据分析"
+              - generic [ref=e352]:
+                - generic "四川神鸟世纪科技有限公司" [ref=e353]: 供方：四川神鸟世纪科技有限公司
+                - generic "上海数据交易所" [ref=e354]: 来源：上海数据交易所
+              - generic [ref=e355]: 可交易
+            - generic [ref=e357]:
+              - generic "InfoCN医疗智库" [ref=e358]
+              - generic [ref=e359]:
+                - generic "数据集" [ref=e360]
+                - generic "医疗健康, 商贸流通, 金融服务" [ref=e361]: 应用场景：医疗健康, 商贸流通, 金融服务
+              - generic "通过医疗机构的信息化数据，明确资源投放的方向。" [ref=e364]
+              - generic [ref=e365]:
+                - generic [ref=e366]: "#医疗资源分析"
+                - generic [ref=e367]: "#精准营销"
+              - generic [ref=e368]:
+                - generic "上海鉴智商务信息有限公司" [ref=e369]: 供方：上海鉴智商务信息有限公司
+                - generic "上海数据交易所" [ref=e370]: 来源：上海数据交易所
+              - generic [ref=e371]: 已登记
+            - generic [ref=e373]:
+              - generic "全球医疗器械分类" [ref=e374]
+              - generic [ref=e375]:
+                - generic "数据服务" [ref=e376]
+                - generic "医疗健康, 商贸流通, 金融服务" [ref=e377]: 应用场景：医疗健康, 商贸流通, 金融服务
+              - generic "用于将全球范围内的医疗器械按照其功能、用途和技术特性进行分类。该分类体系帮助用户更清晰地理解不同类型医疗器械的特点和应用领域，为医疗器械的管理、监管和市场分析提供重要支持。" [ref=e380]
+              - generic [ref=e381]:
+                - generic [ref=e382]: "#医疗器械分类"
+                - generic [ref=e383]: "#医疗设备管理"
+              - generic [ref=e384]:
+                - generic "四川神鸟世纪科技有限公司" [ref=e385]: 供方：四川神鸟世纪科技有限公司
+                - generic "上海数据交易所" [ref=e386]: 来源：上海数据交易所
+              - generic [ref=e387]: 可交易
+            - generic [ref=e389]:
+              - generic "医疗器械信息查询服务" [ref=e390]
+              - generic [ref=e391]:
+                - generic "数据服务" [ref=e392]
+                - generic "医疗健康, 商贸流通" [ref=e393]: 应用场景：医疗健康, 商贸流通
+              - generic "通过产品名称或批准文号，获取医疗器械基本信息和说明书信息。" [ref=e396]
+              - generic [ref=e397]:
+                - generic [ref=e398]: "#医疗器械信息"
+                - generic [ref=e399]: "#医疗管理"
+              - generic [ref=e400]:
+                - generic "四川合纵药易购医药股份有限公司" [ref=e401]: 供方：四川合纵药易购医药股份有限公司
+                - generic "上海数据交易所" [ref=e402]: 来源：上海数据交易所
+              - generic [ref=e403]: 已登记
+            - generic [ref=e405]:
+              - generic "医疗器械产品库" [ref=e406]
+              - generic [ref=e407]:
+                - generic "数据集" [ref=e408]
+                - generic "医疗健康" [ref=e409]: 应用场景：医疗健康
+              - generic "医疗器械产品数据，可以根据产品分类、设备品牌、目标科室检索" [ref=e412]
+              - generic [ref=e413]:
+                - generic [ref=e414]: "#医疗器械信息管理"
+                - generic [ref=e415]: "#医疗设备管理"
+              - generic [ref=e416]:
+                - generic "广州众成大数据科技有限公司" [ref=e417]: 供方：广州众成大数据科技有限公司
+                - generic "上海数据交易所" [ref=e418]: 来源：上海数据交易所
+              - generic [ref=e419]: 已登记
+            - generic [ref=e421]:
+              - generic "医疗器械厂家库" [ref=e422]
+              - generic [ref=e423]:
+                - generic "数据集" [ref=e424]
+                - generic "医疗健康, 商贸流通" [ref=e425]: 应用场景：医疗健康, 商贸流通
+              - generic "医疗器械厂家数据，可以根据产品分类、省份区域检索" [ref=e428]
+              - generic [ref=e429]:
+                - generic [ref=e430]: "#医疗器械"
+                - generic [ref=e431]: "#生产厂家"
+              - generic [ref=e432]:
+                - generic "广州众成大数据科技有限公司" [ref=e433]: 供方：广州众成大数据科技有限公司
+                - generic "上海数据交易所" [ref=e434]: 来源：上海数据交易所
+              - generic [ref=e435]: 可交易
+            - generic [ref=e437]:
+              - generic "医疗器械生产企业数据" [ref=e438]
+              - generic [ref=e439]:
+                - generic "数据服务" [ref=e440]
+                - generic "医疗健康, 商贸流通" [ref=e441]: 应用场景：医疗健康, 商贸流通
+              - generic "包括企业名称、注册地址、生产范围、产品类型、质量管理体系认证情况（如ISO认证）、生产许可证号码等。此外，还可能包括企业的历史数据、生产能力、市场份额以及质量控制标准等。这些数据对于医疗行业从业者、采购商、监管机构等都具有重要意义，可以帮助他们评估企业的信誉和能力，确保采购和使用的医疗器械符合质量和安全标准。" [ref=e444]
+              - generic [ref=e445]:
+                - generic [ref=e446]: "#医疗器械生产"
+                - generic [ref=e447]: "#质量认证"
+              - generic [ref=e448]:
+                - generic "四川神鸟世纪科技有限公司" [ref=e449]: 供方：四川神鸟世纪科技有限公司
+                - generic "上海数据交易所" [ref=e450]: 来源：上海数据交易所
+              - generic [ref=e451]: 可交易
+            - generic [ref=e453]:
+              - generic "医疗器械经销商库" [ref=e454]
+              - generic [ref=e455]:
+                - generic "数据集" [ref=e456]
+                - generic "医疗健康" [ref=e457]: 应用场景：医疗健康
+              - generic "医疗器械经销商数据，可以根据所在省份区域、业务区域进行检索" [ref=e460]
+              - generic [ref=e461]:
+                - generic [ref=e462]: "#医疗器械"
+                - generic [ref=e463]: "#经销商管理"
+              - generic [ref=e464]:
+                - generic "广州众成大数据科技有限公司" [ref=e465]: 供方：广州众成大数据科技有限公司
+                - generic "上海数据交易所" [ref=e466]: 来源：上海数据交易所
+              - generic [ref=e467]: 可交易
+            - generic [ref=e469]:
+              - generic "基于医疗大模型增强的临床辅助决策" [ref=e470]
+              - generic [ref=e471]:
+                - generic "数据应用" [ref=e472]
+                - generic "医疗健康, 科技创新" [ref=e473]: 应用场景：医疗健康, 科技创新
+              - generic "基于医疗大模型增强的临床辅助决策产品将临床决策支持系统（CDSS）与卫宁医疗语言大模型WiNGPT相融合，从而在知识、算法、交互等方面增强了CDSS的智能性，并且实现了针对临床诊疗中的多个复杂应用场景的智能化产品落地，包括知识问答助手、静态知识查询、智能诊断决策、智能检查检验决策和患者风险预警，从而辅助医生更快地做出有效决策，提高医疗服务的质量和效率。" [ref=e476]
+              - generic [ref=e477]:
+                - generic [ref=e478]: "#临床辅助决策"
+                - generic [ref=e479]: "#医疗大模型"
+              - generic [ref=e480]:
+                - generic "卫宁健康科技集团股份有限公司" [ref=e481]: 供方：卫宁健康科技集团股份有限公司
+                - generic "上海数据交易所" [ref=e482]: 来源：上海数据交易所
+              - generic [ref=e483]: 可交易
+          - generic [ref=e485]:
+            - button "" [disabled] [ref=e486]
+            - list [ref=e488]:
+              - listitem [ref=e489]: "1"
+              - listitem [ref=e490] [cursor=pointer]: "2"
+              - listitem [ref=e491] [cursor=pointer]: "3"
+              - listitem [ref=e492] [cursor=pointer]: "4"
+              - listitem [ref=e493] [cursor=pointer]: "5"
+              - listitem [ref=e494] [cursor=pointer]: "6"
+              - listitem [ref=e495] [cursor=pointer]: 
+              - listitem [ref=e496] [cursor=pointer]: "20"
+            - button "" [ref=e497] [cursor=pointer]
+    - text: 
+  - generic [ref=e500]:
+    - generic [ref=e501]:
+      - generic [ref=e502]:
+        - paragraph [ref=e503]: 邮箱：zixun@chinadep.com
+        - paragraph [ref=e504]: 地址：浦东新区丹桂路999号张江国创中心一期A3
+      - generic [ref=e505]:
+        - generic [ref=e506]:
+          - img "上海数据交易所微信服务号" [ref=e507]
+          - generic [ref=e508]: 微信服务号
+        - generic [ref=e509]:
+          - img "上海数据交易所微信订阅号" [ref=e510]
+          - generic [ref=e511]: 浦江数据交易之声
+    - generic [ref=e512]:
+      - text: 友情链接：
+      - link "上海数据交易所官网" [ref=e513] [cursor=pointer]:
+        - /url: https://www.chinadep.com/
+      - link "niDts 新一代智能数据交易系统" [ref=e514] [cursor=pointer]:
+        - /url: https://nidts.chinadep.com/
+      - link "中国数据市场服务商系统" [ref=e515] [cursor=pointer]:
+        - /url: https://echosystem.chinadep.com/
+      - link "中国数字资产网" [ref=e516] [cursor=pointer]:
+        - /url: https://math.chinadep.com/
+    - generic [ref=e517]:
+      - generic [ref=e518]: © 上海数据交易所
+      - generic [ref=e519]: 地址：浦东新区丹桂路999号张江国创中心一期A3号楼
+      - link "沪ICP备2022032917号-2" [ref=e521] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - link "隐私政策" [ref=e523] [cursor=pointer]:
+        - /url: /privacy
+      - generic [ref=e524]:
+        - img "上海工商" [ref=e525]
+        - link "上海工商" [ref=e526] [cursor=pointer]:
+          - /url: http://scjgj.sh.gov.cn/
+        - img "沪公安网备" [ref=e527]
+        - link "沪公安网备31011502019600" [ref=e528] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011502019600

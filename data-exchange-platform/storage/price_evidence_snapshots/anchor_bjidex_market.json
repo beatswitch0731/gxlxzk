@@ -1,0 +1,26 @@
+{
+  "benchmark_eligible": false,
+  "canonical_deal_key": "bjidex_market_scale",
+  "captured_at": "2026-07-24T07:26:26.149859+00:00",
+  "claim_type": "market_scale",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "evidence_id": "anchor:bjidex_market",
+  "evidence_score": 85,
+  "exclusion_reason": "市场备案总规模，不是数据集或单位价格。",
+  "metadata": {
+    "note": "全品类累计备案额，非医疗专项单价。仅作交易所整体市场规模背景，不可当医疗数据集价格锚点。",
+    "origin": "pricing.anchors"
+  },
+  "price_amount": 17000000000,
+  "price_raw": "17000000000",
+  "published_at": "2026（已升至~170亿）",
+  "quantity_raw": "上架产品3000+，高质量数据集~300个",
+  "source_authority": "official_listing",
+  "source_id": "anchor:e8bdd7d8cda7",
+  "source_name": "北京市政府/朝阳区",
+  "source_url": "https://open.beijing.gov.cn/html//kfdt/sddt/2025/1/1737423963099.html",
+  "title": "北数所整体市场规模",
+  "unit_price": null,
+  "verification_status": "verified"
+}

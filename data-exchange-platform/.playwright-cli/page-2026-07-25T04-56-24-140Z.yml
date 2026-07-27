@@ -1,0 +1,87 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=e7]
+          - paragraph [ref=e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=e9]:
+          - button "刷新当前数据" [ref=e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=e11] [cursor=pointer]
+      - navigation "主要功能" [ref=e12]:
+        - button "总览" [ref=e13] [cursor=pointer]
+        - button "全国找数据" [ref=e14] [cursor=pointer]
+        - button "商务机会" [ref=e15] [cursor=pointer]
+        - button "价格决策" [ref=e16] [cursor=pointer]
+        - button "产业情报" [ref=e17] [cursor=pointer]
+        - button "数据运营" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]: 实时联网与自动调度正常
+        - generic [ref=e23]: 22/22 家交易所可检索 · 22 家索引新鲜
+    - main [ref=e24]:
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - text: 公开市场证据
+          - generic [ref=e27]:
+            - generic [ref=e28]: 全国公开来源持续更新
+            - heading "实时检索公开数据市场，保留每次查询证据" [level=2] [ref=e30]
+            - paragraph [ref=e31]: 全国交易所挂牌、采购需求、价格证据和产业新闻统一进入可追溯工作流，查询结果明确标注覆盖范围与更新时间。
+            - generic [ref=e32]:
+              - generic [ref=e33]: 来源快照
+              - generic [ref=e34]: 更新时间
+              - generic [ref=e35]: 覆盖率
+              - generic [ref=e36]: 价格口径
+          - generic [ref=e37]:
+            - button "实时搜索数据集" [ref=e38] [cursor=pointer]
+            - button "价格防亏审查" [ref=e39] [cursor=pointer]
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - heading "按业务目标开始" [level=2] [ref=e44]
+              - generic [ref=e45]: 结果共享同一套来源证据
+            - generic [ref=e46]:
+              - button "全国找数据 查疾病或模态在哪些交易所挂牌，显示来源、更新时间和覆盖缺口。" [ref=e47] [cursor=pointer]:
+                - strong [ref=e48]: 全国找数据
+                - generic [ref=e49]: 查疾病或模态在哪些交易所挂牌，显示来源、更新时间和覆盖缺口。
+              - button "判断价格与防亏 分开挂牌价、成交证据和计价单位，识别报价差额与风险。" [ref=e50] [cursor=pointer]:
+                - strong [ref=e51]: 判断价格与防亏
+                - generic [ref=e52]: 分开挂牌价、成交证据和计价单位，识别报价差额与风险。
+              - button "找项目并推进客户 从真实采购需求生成机会榜单，再进入客户跟进工作台。" [ref=e53] [cursor=pointer]:
+                - strong [ref=e54]: 找项目并推进客户
+                - generic [ref=e55]: 从真实采购需求生成机会榜单，再进入客户跟进工作台。
+              - button "跟踪产业趋势 查看国内外医疗数据、数据交易和可信计算新闻及咨询摘要。" [ref=e56] [cursor=pointer]:
+                - strong [ref=e57]: 跟踪产业趋势
+                - generic [ref=e58]: 查看国内外医疗数据、数据交易和可信计算新闻及咨询摘要。
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - heading "当前数据可信度" [level=2] [ref=e61]
+              - button "查看详情" [ref=e62] [cursor=pointer]
+            - paragraph [ref=e64]: 正在读取来源状态…
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - heading "当前值得关注的商务机会" [level=2] [ref=e67]
+            - button "进入完整榜单" [ref=e68] [cursor=pointer]
+          - generic [ref=e69]:
+            - article [ref=e70]:
+              - link "基于医疗大模型增强的临床辅助决策" [ref=e71] [cursor=pointer]:
+                - /url: https://nidts.chinadep.com/ep-hall/spec?id=4717
+              - generic [ref=e72]: 上海数据交易所 · 机会分 95 · 2026/7/24 02:03:22
+              - generic [ref=e73]: 提取字段、样本规模、更新频率、授权方式和价格，制作对标产品卡并联系潜在合作方。
+            - article [ref=e74]:
+              - link "宜良县第一人民医院影像类大型医疗设备维保及配套服务采购项目公开招标公告" [ref=e75] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260724_27002558.htm
+              - generic [ref=e76]: 中国政府采购网·地方公开招标（医疗数字化） · 机会分 93 · 2026/7/24 16:12:00
+              - generic [ref=e77]: 核验预算、截止日期与采购文件，分配负责人并在客户跟进工作台建立下一步行动。
+            - article [ref=e78]:
+              - link "2026年昆明市延安医院检验设备采购项目的公开招标公告" [ref=e79] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260723_26996705.htm
+              - generic [ref=e80]: 中国政府采购网·地方公开招标（医疗数字化） · 机会分 93 · 2026/7/23 19:57:00
+              - generic [ref=e81]: 核验预算、截止日期与采购文件，分配负责人并在客户跟进工作台建立下一步行动。
+            - article [ref=e82]:
+              - link "2026年中国中医科学院望京医院高水平中医医院临床科研项目（一）——3.0T核磁共振系统采购项..." [ref=e83] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/zygg/gkzb/202607/t20260722_26981012.htm
+              - generic [ref=e84]: 中国政府采购网·中央公开招标（医疗数字化） · 机会分 93 · 2026/7/22 10:50:00
+              - generic [ref=e85]: 核验预算、截止日期与采购文件，分配负责人并在客户跟进工作台建立下一步行动。
+    - generic [ref=e86]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=e87] [cursor=pointer]

@@ -1,0 +1,1590 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=e7]
+          - paragraph [ref=e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=e9]:
+          - button "刷新当前数据" [ref=e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=e11] [cursor=pointer]
+      - navigation "主要功能" [ref=e12]:
+        - button "总览" [ref=e13] [cursor=pointer]
+        - button "全国找数据" [ref=e14] [cursor=pointer]
+        - button "商务机会" [ref=e15] [cursor=pointer]
+        - button "价格决策" [ref=e16] [cursor=pointer]
+        - button "产业情报" [ref=e17] [cursor=pointer]
+        - button "数据运营" [active] [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]: 实时联网与自动调度正常
+        - generic [ref=e23]: 22/22 家交易所可检索 · 22 家索引新鲜
+    - main [ref=e24]:
+      - text: 公开市场证据
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - heading "数据运营" [level=2] [ref=e124]
+            - paragraph [ref=e125]: 这里处理抓取、来源健康、告警、运行记录和原始快照；不与商务结果混排。
+          - generic [ref=e126]:
+            - button "更新交易所数据" [ref=e127] [cursor=pointer]
+            - button "更新采购需求" [ref=e128] [cursor=pointer]
+            - button "更新产业新闻" [ref=e129] [cursor=pointer]
+            - button "检查数据过期" [ref=e130] [cursor=pointer]
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - generic [ref=e133]:
+              - heading "来源健康与自动调度" [level=2] [ref=e134]
+              - generic [ref=e135]: 更新 12:57:23
+            - table [ref=e137]:
+              - rowgroup [ref=e138]:
+                - row [ref=e139]:
+                  - columnheader "来源" [ref=e140]
+                  - columnheader "业务范围" [ref=e141]
+                  - columnheader "数据类型" [ref=e142]
+                  - columnheader "运行状态" [ref=e143]
+                  - columnheader "最近结果" [ref=e144]
+                  - columnheader "最后成功" [ref=e145]
+                  - columnheader "操作" [ref=e146]
+              - rowgroup [ref=e147]:
+                - row [ref=e148]:
+                  - cell "上海数据交易所 结构化采集" [ref=e149]:
+                    - strong [ref=e150]: 上海数据交易所
+                    - generic [ref=e151]: 结构化采集
+                    - group [ref=e153]:
+                      - generic "技术标识" [ref=e154] [cursor=pointer]
+                      - text: exchange_shdexc · chinadep_products
+                  - cell "中国 / CN" [ref=e155]
+                  - cell "交易所数据" [ref=e156]
+                  - cell "正常 新鲜" [ref=e158]:
+                    - generic [ref=e159]: 正常
+                    - generic [ref=e160]: 新鲜
+                  - cell "32 条" [ref=e161]
+                  - cell "2026/7/25 11:33:59 计划每 360 分钟" [ref=e162]:
+                    - text: 2026/7/25 11:33:59
+                    - generic [ref=e163]: 计划每 360 分钟
+                  - cell [ref=e164]:
+                    - button "立即抓取" [ref=e165] [cursor=pointer]
+                - row [ref=e166]:
+                  - cell "北京国际大数据交易所 公开接口" [ref=e167]:
+                    - strong [ref=e168]: 北京国际大数据交易所
+                    - generic [ref=e169]: 公开接口
+                    - group [ref=e171]:
+                      - generic "技术标识" [ref=e172] [cursor=pointer]
+                      - text: exchange_bjidex · beijing_products
+                  - cell "中国 / CN" [ref=e173]
+                  - cell "交易所数据" [ref=e174]
+                  - cell "正常 新鲜" [ref=e176]:
+                    - generic [ref=e177]: 正常
+                    - generic [ref=e178]: 新鲜
+                  - cell "14 条" [ref=e179]
+                  - cell "2026/7/25 11:33:58 计划每 360 分钟" [ref=e180]:
+                    - text: 2026/7/25 11:33:58
+                    - generic [ref=e181]: 计划每 360 分钟
+                  - cell [ref=e182]:
+                    - button "立即抓取" [ref=e183] [cursor=pointer]
+                - row [ref=e184]:
+                  - cell "北方大数据交易中心 结构化采集" [ref=e185]:
+                    - strong [ref=e186]: 北方大数据交易中心
+                    - generic [ref=e187]: 结构化采集
+                    - group [ref=e189]:
+                      - generic "技术标识" [ref=e190] [cursor=pointer]
+                      - text: exchange_tjbde · legacy_exchange
+                  - cell "中国 / CN" [ref=e191]
+                  - cell "交易所数据" [ref=e192]
+                  - cell "本次无结果 新鲜" [ref=e194]:
+                    - generic [ref=e195]: 本次无结果
+                    - generic [ref=e196]: 新鲜
+                  - cell "0 条" [ref=e197]
+                  - cell "2026/7/24 16:21:42 计划每 720 分钟" [ref=e198]:
+                    - text: 2026/7/24 16:21:42
+                    - generic [ref=e199]: 计划每 720 分钟
+                  - cell [ref=e200]:
+                    - button "立即抓取" [ref=e201] [cursor=pointer]
+                - row [ref=e202]:
+                  - cell "北部湾大数据交易中心 公开接口" [ref=e203]:
+                    - strong [ref=e204]: 北部湾大数据交易中心
+                    - generic [ref=e205]: 公开接口
+                    - group [ref=e207]:
+                      - generic "技术标识" [ref=e208] [cursor=pointer]
+                      - text: exchange_bbgdex · beibu_products
+                  - cell "中国 / CN" [ref=e209]
+                  - cell "交易所数据" [ref=e210]
+                  - cell "正常 新鲜" [ref=e212]:
+                    - generic [ref=e213]: 正常
+                    - generic [ref=e214]: 新鲜
+                  - cell "463 条" [ref=e215]
+                  - cell "2026/7/25 12:30:17 计划每 360 分钟" [ref=e216]:
+                    - text: 2026/7/25 12:30:17
+                    - generic [ref=e217]: 计划每 360 分钟
+                  - cell [ref=e218]:
+                    - button "立即抓取" [ref=e219] [cursor=pointer]
+                - row [ref=e220]:
+                  - cell "华东江苏大数据交易中心 官方业务信号" [ref=e221]:
+                    - strong [ref=e222]: 华东江苏大数据交易中心
+                    - generic [ref=e223]: 官方业务信号
+                    - group [ref=e225]:
+                      - generic "技术标识" [ref=e226] [cursor=pointer]
+                      - text: exchange_hdjs · official_exchange_links
+                  - cell "中国 / CN" [ref=e227]
+                  - cell "交易所数据" [ref=e228]
+                  - cell "失败 新鲜" [ref=e230]:
+                    - generic [ref=e231]: 失败
+                    - generic [ref=e232]: 新鲜
+                  - cell "0 条" [ref=e233]:
+                    - text: 0 条
+                    - group [ref=e234]:
+                      - generic "查看失败详情" [ref=e235] [cursor=pointer]
+                      - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                  - cell "2026/7/25 11:33:58 计划每 360 分钟" [ref=e236]:
+                    - text: 2026/7/25 11:33:58
+                    - generic [ref=e237]: 计划每 360 分钟
+                  - cell [ref=e238]:
+                    - button "立即抓取" [ref=e239] [cursor=pointer]
+                - row [ref=e240]:
+                  - cell "安徽省数据交易所 公开接口" [ref=e241]:
+                    - strong [ref=e242]: 安徽省数据交易所
+                    - generic [ref=e243]: 公开接口
+                    - group [ref=e245]:
+                      - generic "技术标识" [ref=e246] [cursor=pointer]
+                      - text: exchange_anhuide · anhui_products
+                  - cell "中国 / CN" [ref=e247]
+                  - cell "交易所数据" [ref=e248]
+                  - cell "正常 新鲜" [ref=e250]:
+                    - generic [ref=e251]: 正常
+                    - generic [ref=e252]: 新鲜
+                  - cell "0 条" [ref=e253]
+                  - cell "2026/7/25 11:33:59 计划每 360 分钟" [ref=e254]:
+                    - text: 2026/7/25 11:33:59
+                    - generic [ref=e255]: 计划每 360 分钟
+                  - cell [ref=e256]:
+                    - button "立即抓取" [ref=e257] [cursor=pointer]
+                - row [ref=e258]:
+                  - cell "山东数据交易中心 结构化采集" [ref=e259]:
+                    - strong [ref=e260]: 山东数据交易中心
+                    - generic [ref=e261]: 结构化采集
+                    - group [ref=e263]:
+                      - generic "技术标识" [ref=e264] [cursor=pointer]
+                      - text: exchange_sddep · shandong_registry
+                  - cell "中国 / CN" [ref=e265]
+                  - cell "交易所数据" [ref=e266]
+                  - cell "正常 新鲜" [ref=e268]:
+                    - generic [ref=e269]: 正常
+                    - generic [ref=e270]: 新鲜
+                  - cell "9 条" [ref=e271]
+                  - cell "2026/7/25 11:34:01 计划每 360 分钟" [ref=e272]:
+                    - text: 2026/7/25 11:34:01
+                    - generic [ref=e273]: 计划每 360 分钟
+                  - cell [ref=e274]:
+                    - button "立即抓取" [ref=e275] [cursor=pointer]
+                - row [ref=e276]:
+                  - cell "广州数据交易所 结构化采集" [ref=e277]:
+                    - strong [ref=e278]: 广州数据交易所
+                    - generic [ref=e279]: 结构化采集
+                    - group [ref=e281]:
+                      - generic "技术标识" [ref=e282] [cursor=pointer]
+                      - text: exchange_gde_guangzhou · guangzhou_products
+                  - cell "中国 / CN" [ref=e283]
+                  - cell "交易所数据" [ref=e284]
+                  - cell "正常 新鲜" [ref=e286]:
+                    - generic [ref=e287]: 正常
+                    - generic [ref=e288]: 新鲜
+                  - cell "4,283 条" [ref=e289]
+                  - cell "2026/7/25 11:34:00 计划每 360 分钟" [ref=e290]:
+                    - text: 2026/7/25 11:34:00
+                    - generic [ref=e291]: 计划每 360 分钟
+                  - cell [ref=e292]:
+                    - button "立即抓取" [ref=e293] [cursor=pointer]
+                - row [ref=e294]:
+                  - cell "德阳数据交易中心 公开接口" [ref=e295]:
+                    - strong [ref=e296]: 德阳数据交易中心
+                    - generic [ref=e297]: 公开接口
+                    - group [ref=e299]:
+                      - generic "技术标识" [ref=e300] [cursor=pointer]
+                      - text: exchange_dyde · deyang_services
+                  - cell "中国 / CN" [ref=e301]
+                  - cell "交易所数据" [ref=e302]
+                  - cell "失败 新鲜" [ref=e304]:
+                    - generic [ref=e305]: 失败
+                    - generic [ref=e306]: 新鲜
+                  - cell "0 条" [ref=e307]:
+                    - text: 0 条
+                    - group [ref=e308]:
+                      - generic "查看失败详情" [ref=e309] [cursor=pointer]
+                      - text: "fetch failed after 3 attempts: <urlopen error [WinError 10053] 你的主机中的软件中止了一个已建立的连接。>"
+                  - cell "2026/7/25 11:34:01 计划每 360 分钟" [ref=e310]:
+                    - text: 2026/7/25 11:34:01
+                    - generic [ref=e311]: 计划每 360 分钟
+                  - cell [ref=e312]:
+                    - button "立即抓取" [ref=e313] [cursor=pointer]
+                - row [ref=e314]:
+                  - cell "数据交易来源 qddata 结构化来源" [ref=e315]:
+                    - strong [ref=e316]: 数据交易来源 qddata
+                    - generic [ref=e317]: 结构化来源
+                    - group [ref=e319]:
+                      - generic "技术标识" [ref=e320] [cursor=pointer]
+                      - text: exchange_qddata · legacy_exchange
+                  - cell "中国 / CN" [ref=e321]
+                  - cell "交易所数据" [ref=e322]
+                  - cell "正常 新鲜" [ref=e324]:
+                    - generic [ref=e325]: 正常
+                    - generic [ref=e326]: 新鲜
+                  - cell "6 条" [ref=e327]
+                  - cell "2026/7/24 16:23:02 计划每 720 分钟" [ref=e328]:
+                    - text: 2026/7/24 16:23:02
+                    - generic [ref=e329]: 计划每 720 分钟
+                  - cell [ref=e330]:
+                    - button "立即抓取" [ref=e331] [cursor=pointer]
+                - row [ref=e332]:
+                  - cell "杭州数据交易所 结构化采集" [ref=e333]:
+                    - strong [ref=e334]: 杭州数据交易所
+                    - generic [ref=e335]: 结构化采集
+                    - group [ref=e337]:
+                      - generic "技术标识" [ref=e338] [cursor=pointer]
+                      - text: exchange_hzdex · hangzhou_mall
+                  - cell "中国 / CN" [ref=e339]
+                  - cell "交易所数据" [ref=e340]
+                  - cell "正常 新鲜" [ref=e342]:
+                    - generic [ref=e343]: 正常
+                    - generic [ref=e344]: 新鲜
+                  - cell "53 条" [ref=e345]
+                  - cell "2026/7/25 11:34:00 计划每 360 分钟" [ref=e346]:
+                    - text: 2026/7/25 11:34:00
+                    - generic [ref=e347]: 计划每 360 分钟
+                  - cell [ref=e348]:
+                    - button "立即抓取" [ref=e349] [cursor=pointer]
+                - row [ref=e350]:
+                  - cell "江苏省数据交易所 结构化来源" [ref=e351]:
+                    - strong [ref=e352]: 江苏省数据交易所
+                    - generic [ref=e353]: 结构化来源
+                    - group [ref=e355]:
+                      - generic "技术标识" [ref=e356] [cursor=pointer]
+                      - text: exchange_jsdataex · jiangsu_products
+                  - cell "中国 / CN" [ref=e357]
+                  - cell "交易所数据" [ref=e358]
+                  - cell "partial 新鲜" [ref=e360]:
+                    - generic [ref=e361]: partial
+                    - generic [ref=e362]: 新鲜
+                  - cell "3,428 条" [ref=e363]
+                  - cell "2026/7/25 12:52:47 计划每 360 分钟" [ref=e364]:
+                    - text: 2026/7/25 12:52:47
+                    - generic [ref=e365]: 计划每 360 分钟
+                  - cell [ref=e366]:
+                    - button "立即抓取" [ref=e367] [cursor=pointer]
+                - row [ref=e368]:
+                  - cell "浙江大数据交易中心 公开接口" [ref=e369]:
+                    - strong [ref=e370]: 浙江大数据交易中心
+                    - generic [ref=e371]: 公开接口
+                    - group [ref=e373]:
+                      - generic "技术标识" [ref=e374] [cursor=pointer]
+                      - text: exchange_zjdex · zhejiang_products
+                  - cell "中国 / CN" [ref=e375]
+                  - cell "交易所数据" [ref=e376]
+                  - cell "正常 新鲜" [ref=e378]:
+                    - generic [ref=e379]: 正常
+                    - generic [ref=e380]: 新鲜
+                  - cell "2,590 条" [ref=e381]
+                  - cell "2026/7/25 11:34:03 计划每 360 分钟" [ref=e382]:
+                    - text: 2026/7/25 11:34:03
+                    - generic [ref=e383]: 计划每 360 分钟
+                  - cell [ref=e384]:
+                    - button "立即抓取" [ref=e385] [cursor=pointer]
+                - row [ref=e386]:
+                  - cell "海南省数据产品超市 结构化采集" [ref=e387]:
+                    - strong [ref=e388]: 海南省数据产品超市
+                    - generic [ref=e389]: 结构化采集
+                    - group [ref=e391]:
+                      - generic "技术标识" [ref=e392] [cursor=pointer]
+                      - text: exchange_hainan · legacy_exchange
+                  - cell "中国 / CN" [ref=e393]
+                  - cell "交易所数据" [ref=e394]
+                  - cell "正常 新鲜" [ref=e396]:
+                    - generic [ref=e397]: 正常
+                    - generic [ref=e398]: 新鲜
+                  - cell "2 条" [ref=e399]
+                  - cell "2026/7/24 16:23:38 计划每 720 分钟" [ref=e400]:
+                    - text: 2026/7/24 16:23:38
+                    - generic [ref=e401]: 计划每 720 分钟
+                  - cell [ref=e402]:
+                    - button "立即抓取" [ref=e403] [cursor=pointer]
+                - row [ref=e404]:
+                  - cell "深圳数据交易所 结构化采集" [ref=e405]:
+                    - strong [ref=e406]: 深圳数据交易所
+                    - generic [ref=e407]: 结构化采集
+                    - group [ref=e409]:
+                      - generic "技术标识" [ref=e410] [cursor=pointer]
+                      - text: exchange_szdex · shenzhen_registry
+                  - cell "中国 / CN" [ref=e411]
+                  - cell "交易所数据" [ref=e412]
+                  - cell "正常 新鲜" [ref=e414]:
+                    - generic [ref=e415]: 正常
+                    - generic [ref=e416]: 新鲜
+                  - cell "1 条" [ref=e417]
+                  - cell "2026/7/25 11:34:01 计划每 360 分钟" [ref=e418]:
+                    - text: 2026/7/25 11:34:01
+                    - generic [ref=e419]: 计划每 360 分钟
+                  - cell [ref=e420]:
+                    - button "立即抓取" [ref=e421] [cursor=pointer]
+                - row [ref=e422]:
+                  - cell "湖南大数据交易所 结构化采集" [ref=e423]:
+                    - strong [ref=e424]: 湖南大数据交易所
+                    - generic [ref=e425]: 结构化采集
+                    - group [ref=e427]:
+                      - generic "技术标识" [ref=e428] [cursor=pointer]
+                      - text: exchange_hunandex · legacy_exchange
+                  - cell "中国 / CN" [ref=e429]
+                  - cell "交易所数据" [ref=e430]
+                  - cell "本次无结果 新鲜" [ref=e432]:
+                    - generic [ref=e433]: 本次无结果
+                    - generic [ref=e434]: 新鲜
+                  - cell "0 条" [ref=e435]
+                  - cell "2026/7/24 16:23:43 计划每 720 分钟" [ref=e436]:
+                    - text: 2026/7/24 16:23:43
+                    - generic [ref=e437]: 计划每 720 分钟
+                  - cell [ref=e438]:
+                    - button "立即抓取" [ref=e439] [cursor=pointer]
+                - row [ref=e440]:
+                  - cell "福建大数据交易所 官方目录" [ref=e441]:
+                    - strong [ref=e442]: 福建大数据交易所
+                    - generic [ref=e443]: 官方目录
+                    - group [ref=e445]:
+                      - generic "技术标识" [ref=e446] [cursor=pointer]
+                      - text: exchange_fjbde · fujian_applications
+                  - cell "中国 / CN" [ref=e447]
+                  - cell "交易所数据" [ref=e448]
+                  - cell "正常 新鲜" [ref=e450]:
+                    - generic [ref=e451]: 正常
+                    - generic [ref=e452]: 新鲜
+                  - cell "0 条" [ref=e453]
+                  - cell "2026/7/25 11:34:02 计划每 360 分钟" [ref=e454]:
+                    - text: 2026/7/25 11:34:02
+                    - generic [ref=e455]: 计划每 360 分钟
+                  - cell [ref=e456]:
+                    - button "立即抓取" [ref=e457] [cursor=pointer]
+                - row [ref=e458]:
+                  - cell "西部数据交易中心 官方目录" [ref=e459]:
+                    - strong [ref=e460]: 西部数据交易中心
+                    - generic [ref=e461]: 官方目录
+                    - group [ref=e463]:
+                      - generic "技术标识" [ref=e464] [cursor=pointer]
+                      - text: exchange_cqde · official_exchange_links
+                  - cell "中国 / CN" [ref=e465]
+                  - cell "交易所数据" [ref=e466]
+                  - cell "正常 新鲜" [ref=e468]:
+                    - generic [ref=e469]: 正常
+                    - generic [ref=e470]: 新鲜
+                  - cell "0 条" [ref=e471]
+                  - cell "2026/7/25 11:34:02 计划每 360 分钟" [ref=e472]:
+                    - text: 2026/7/25 11:34:02
+                    - generic [ref=e473]: 计划每 360 分钟
+                  - cell [ref=e474]:
+                    - button "立即抓取" [ref=e475] [cursor=pointer]
+                - row [ref=e476]:
+                  - cell "贵阳大数据交易所 结构化采集" [ref=e477]:
+                    - strong [ref=e478]: 贵阳大数据交易所
+                    - generic [ref=e479]: 结构化采集
+                    - group [ref=e481]:
+                      - generic "技术标识" [ref=e482] [cursor=pointer]
+                      - text: exchange_gzdex · legacy_exchange
+                  - cell "中国 / CN" [ref=e483]
+                  - cell "交易所数据" [ref=e484]
+                  - cell "本次无结果 新鲜" [ref=e486]:
+                    - generic [ref=e487]: 本次无结果
+                    - generic [ref=e488]: 新鲜
+                  - cell "0 条" [ref=e489]
+                  - cell "2026/7/24 16:24:17 计划每 720 分钟" [ref=e490]:
+                    - text: 2026/7/24 16:24:17
+                    - generic [ref=e491]: 计划每 720 分钟
+                  - cell [ref=e492]:
+                    - button "立即抓取" [ref=e493] [cursor=pointer]
+                - row [ref=e494]:
+                  - cell "郑州数据交易中心 结构化采集" [ref=e495]:
+                    - strong [ref=e496]: 郑州数据交易中心
+                    - generic [ref=e497]: 结构化采集
+                    - group [ref=e499]:
+                      - generic "技术标识" [ref=e500] [cursor=pointer]
+                      - text: exchange_zzbdex · legacy_exchange
+                  - cell "中国 / CN" [ref=e501]
+                  - cell "交易所数据" [ref=e502]
+                  - cell "本次无结果 新鲜" [ref=e504]:
+                    - generic [ref=e505]: 本次无结果
+                    - generic [ref=e506]: 新鲜
+                  - cell "0 条" [ref=e507]
+                  - cell "2026/7/24 16:24:49 计划每 720 分钟" [ref=e508]:
+                    - text: 2026/7/24 16:24:49
+                    - generic [ref=e509]: 计划每 720 分钟
+                  - cell [ref=e510]:
+                    - button "立即抓取" [ref=e511] [cursor=pointer]
+                - row [ref=e512]:
+                  - cell "长春数据交易中心 公开接口" [ref=e513]:
+                    - strong [ref=e514]: 长春数据交易中心
+                    - generic [ref=e515]: 公开接口
+                    - group [ref=e517]:
+                      - generic "技术标识" [ref=e518] [cursor=pointer]
+                      - text: exchange_ccde · changchun_products
+                  - cell "中国 / CN" [ref=e519]
+                  - cell "交易所数据" [ref=e520]
+                  - cell "正常 新鲜" [ref=e522]:
+                    - generic [ref=e523]: 正常
+                    - generic [ref=e524]: 新鲜
+                  - cell "12 条" [ref=e525]
+                  - cell "2026/7/25 11:34:02 计划每 360 分钟" [ref=e526]:
+                    - text: 2026/7/25 11:34:02
+                    - generic [ref=e527]: 计划每 360 分钟
+                  - cell [ref=e528]:
+                    - button "立即抓取" [ref=e529] [cursor=pointer]
+                - row [ref=e530]:
+                  - cell "陕西丝路数据交易平台 公开页面结构化" [ref=e531]:
+                    - strong [ref=e532]: 陕西丝路数据交易平台
+                    - generic [ref=e533]: 公开页面结构化
+                    - group [ref=e535]:
+                      - generic "技术标识" [ref=e536] [cursor=pointer]
+                      - text: exchange_snsldata · browser_catalog
+                  - cell "中国 / CN" [ref=e537]
+                  - cell "交易所数据" [ref=e538]
+                  - cell "正常 新鲜" [ref=e540]:
+                    - generic [ref=e541]: 正常
+                    - generic [ref=e542]: 新鲜
+                  - cell "365 条" [ref=e543]
+                  - cell "2026/7/25 11:34:33 计划每 360 分钟" [ref=e544]:
+                    - text: 2026/7/25 11:34:33
+                    - generic [ref=e545]: 计划每 360 分钟
+                  - cell [ref=e546]:
+                    - button "立即抓取" [ref=e547] [cursor=pointer]
+                - row [ref=e548]:
+                  - cell "魔搭社区·健康与医学数据集 结构化来源" [ref=e549]:
+                    - strong [ref=e550]: 魔搭社区·健康与医学数据集
+                    - generic [ref=e551]: 结构化来源
+                    - group [ref=e553]:
+                      - generic "技术标识" [ref=e554] [cursor=pointer]
+                      - text: cn_modelscope_health · modelscope
+                  - cell "中国 / CN" [ref=e555]
+                  - cell "交易所数据" [ref=e556]
+                  - cell "正常 新鲜" [ref=e558]:
+                    - generic [ref=e559]: 正常
+                    - generic [ref=e560]: 新鲜
+                  - cell "100 条" [ref=e561]
+                  - cell "2026/7/25 12:56:50 计划每 180 分钟" [ref=e562]:
+                    - text: 2026/7/25 12:56:50
+                    - generic [ref=e563]: 计划每 180 分钟
+                  - cell [ref=e564]:
+                    - button "立即抓取" [ref=e565] [cursor=pointer]
+                - row [ref=e566]:
+                  - cell "魔搭社区·医疗数据集 结构化来源" [ref=e567]:
+                    - strong [ref=e568]: 魔搭社区·医疗数据集
+                    - generic [ref=e569]: 结构化来源
+                    - group [ref=e571]:
+                      - generic "技术标识" [ref=e572] [cursor=pointer]
+                      - text: cn_modelscope_medical · modelscope
+                  - cell "中国 / CN" [ref=e573]
+                  - cell "交易所数据" [ref=e574]
+                  - cell "正常 新鲜" [ref=e576]:
+                    - generic [ref=e577]: 正常
+                    - generic [ref=e578]: 新鲜
+                  - cell "52 条" [ref=e579]
+                  - cell "2026/7/25 12:56:58 计划每 120 分钟" [ref=e580]:
+                    - text: 2026/7/25 12:56:58
+                    - generic [ref=e581]: 计划每 120 分钟
+                  - cell [ref=e582]:
+                    - button "立即抓取" [ref=e583] [cursor=pointer]
+                - row [ref=e584]:
+                  - cell "Hugging Face·Chinese Medical Datasets 结构化来源" [ref=e585]:
+                    - strong [ref=e586]: Hugging Face·Chinese Medical Datasets
+                    - generic [ref=e587]: 结构化来源
+                    - group [ref=e589]:
+                      - generic "技术标识" [ref=e590] [cursor=pointer]
+                      - text: global_huggingface_chinese_medical · huggingface
+                  - cell "全球 / GLOBAL" [ref=e591]
+                  - cell "交易所数据" [ref=e592]
+                  - cell "正常 新鲜" [ref=e594]:
+                    - generic [ref=e595]: 正常
+                    - generic [ref=e596]: 新鲜
+                  - cell "31 条" [ref=e597]
+                  - cell "2026/7/25 12:57:10 计划每 240 分钟" [ref=e598]:
+                    - text: 2026/7/25 12:57:10
+                    - generic [ref=e599]: 计划每 240 分钟
+                  - cell [ref=e600]:
+                    - button "立即抓取" [ref=e601] [cursor=pointer]
+                - row [ref=e602]:
+                  - cell "Hugging Face·Medical Datasets 结构化来源" [ref=e603]:
+                    - strong [ref=e604]: Hugging Face·Medical Datasets
+                    - generic [ref=e605]: 结构化来源
+                    - group [ref=e607]:
+                      - generic "技术标识" [ref=e608] [cursor=pointer]
+                      - text: global_huggingface_medical · huggingface
+                  - cell "全球 / GLOBAL" [ref=e609]
+                  - cell "交易所数据" [ref=e610]
+                  - cell "正常 新鲜" [ref=e612]:
+                    - generic [ref=e613]: 正常
+                    - generic [ref=e614]: 新鲜
+                  - cell "50 条" [ref=e615]
+                  - cell "2026/7/25 12:57:19 计划每 180 分钟" [ref=e616]:
+                    - text: 2026/7/25 12:57:19
+                    - generic [ref=e617]: 计划每 180 分钟
+                  - cell [ref=e618]:
+                    - button "立即抓取" [ref=e619] [cursor=pointer]
+                - row [ref=e620]:
+                  - cell "Humanitarian Data Exchange·Health 结构化来源" [ref=e621]:
+                    - strong [ref=e622]: Humanitarian Data Exchange·Health
+                    - generic [ref=e623]: 结构化来源
+                    - group [ref=e625]:
+                      - generic "技术标识" [ref=e626] [cursor=pointer]
+                      - text: global_hdx_health · ckan
+                  - cell "全球 / GLOBAL" [ref=e627]
+                  - cell "交易所数据" [ref=e628]
+                  - cell "运行中 新鲜" [ref=e630]:
+                    - generic [ref=e631]: 运行中
+                    - generic [ref=e632]: 新鲜
+                  - cell "30 条" [ref=e633]
+                  - cell "2026/7/25 01:53:22 计划每 360 分钟" [ref=e634]:
+                    - text: 2026/7/25 01:53:22
+                    - generic [ref=e635]: 计划每 360 分钟
+                  - cell [ref=e636]:
+                    - button "立即抓取" [ref=e637] [cursor=pointer]
+                - row [ref=e638]:
+                  - cell "UK National Data Library·Health 结构化来源" [ref=e639]:
+                    - strong [ref=e640]: UK National Data Library·Health
+                    - generic [ref=e641]: 结构化来源
+                    - group [ref=e643]:
+                      - generic "技术标识" [ref=e644] [cursor=pointer]
+                      - text: global_data_gov_uk_health · ckan
+                  - cell "全球 / GB" [ref=e645]
+                  - cell "交易所数据" [ref=e646]
+                  - cell "失败 新鲜" [ref=e648]:
+                    - generic [ref=e649]: 失败
+                    - generic [ref=e650]: 新鲜
+                  - cell "60 条" [ref=e651]:
+                    - text: 60 条
+                    - group [ref=e652]:
+                      - generic "查看失败详情" [ref=e653] [cursor=pointer]
+                      - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                  - cell "2026/7/25 01:53:35 计划每 360 分钟" [ref=e654]:
+                    - text: 2026/7/25 01:53:35
+                    - generic [ref=e655]: 计划每 360 分钟
+                  - cell [ref=e656]:
+                    - button "立即抓取" [ref=e657] [cursor=pointer]
+                - row [ref=e658]:
+                  - cell "国家公共数据资源登记平台 结构化来源" [ref=e659]:
+                    - strong [ref=e660]: 国家公共数据资源登记平台
+                    - generic [ref=e661]: 结构化来源
+                    - group [ref=e663]:
+                      - generic "技术标识" [ref=e664] [cursor=pointer]
+                      - text: cn_public_data_registry · portal_monitor
+                  - cell "中国 / CN" [ref=e665]
+                  - cell "监测入口" [ref=e666]
+                  - cell "正常 新鲜" [ref=e668]:
+                    - generic [ref=e669]: 正常
+                    - generic [ref=e670]: 新鲜
+                  - cell "0 条" [ref=e671]
+                  - cell "2026/7/25 11:14:34 计划每 360 分钟" [ref=e672]:
+                    - text: 2026/7/25 11:14:34
+                    - generic [ref=e673]: 计划每 360 分钟
+                  - cell [ref=e674]:
+                    - button "立即抓取" [ref=e675] [cursor=pointer]
+                - row [ref=e676]:
+                  - cell "国家数据集管理服务平台 结构化来源" [ref=e677]:
+                    - strong [ref=e678]: 国家数据集管理服务平台
+                    - generic [ref=e679]: 结构化来源
+                    - group [ref=e681]:
+                      - generic "技术标识" [ref=e682] [cursor=pointer]
+                      - text: cn_national_dataset_portal · portal_monitor
+                  - cell "中国 / CN" [ref=e683]
+                  - cell "监测入口" [ref=e684]
+                  - cell "正常 新鲜" [ref=e686]:
+                    - generic [ref=e687]: 正常
+                    - generic [ref=e688]: 新鲜
+                  - cell "0 条" [ref=e689]
+                  - cell "2026/7/25 11:14:42 计划每 360 分钟" [ref=e690]:
+                    - text: 2026/7/25 11:14:42
+                    - generic [ref=e691]: 计划每 360 分钟
+                  - cell [ref=e692]:
+                    - button "立即抓取" [ref=e693] [cursor=pointer]
+                - row [ref=e694]:
+                  - cell "中国数据要素产业新闻 结构化来源" [ref=e695]:
+                    - strong [ref=e696]: 中国数据要素产业新闻
+                    - generic [ref=e697]: 结构化来源
+                    - group [ref=e699]:
+                      - generic "技术标识" [ref=e700] [cursor=pointer]
+                      - text: cn_data_industry_news · rss
+                  - cell "中国 / CN" [ref=e701]
+                  - cell "产业新闻" [ref=e702]
+                  - cell "失败 已过期" [ref=e704]:
+                    - generic [ref=e705]: 失败
+                    - generic [ref=e706]: 已过期
+                  - cell "100 条" [ref=e707]:
+                    - text: 100 条
+                    - group [ref=e708]:
+                      - generic "查看失败详情" [ref=e709] [cursor=pointer]
+                      - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                  - cell "2026/7/25 03:53:51 计划每 60 分钟" [ref=e710]:
+                    - text: 2026/7/25 03:53:51
+                    - generic [ref=e711]: 计划每 60 分钟
+                  - cell [ref=e712]:
+                    - button "立即抓取" [ref=e713] [cursor=pointer]
+                - row [ref=e714]:
+                  - cell "国家数据局·官方动态 结构化来源" [ref=e715]:
+                    - strong [ref=e716]: 国家数据局·官方动态
+                    - generic [ref=e717]: 结构化来源
+                    - group [ref=e719]:
+                      - generic "技术标识" [ref=e720] [cursor=pointer]
+                      - text: cn_nda_official_news · html_links
+                  - cell "中国 / CN" [ref=e721]
+                  - cell "产业新闻" [ref=e722]
+                  - cell "正常 新鲜" [ref=e724]:
+                    - generic [ref=e725]: 正常
+                    - generic [ref=e726]: 新鲜
+                  - cell "19 条" [ref=e727]
+                  - cell "2026/7/25 11:14:58 计划每 120 分钟" [ref=e728]:
+                    - text: 2026/7/25 11:14:58
+                    - generic [ref=e729]: 计划每 120 分钟
+                  - cell [ref=e730]:
+                    - button "立即抓取" [ref=e731] [cursor=pointer]
+                - row [ref=e732]:
+                  - cell "GDELT·全球医疗数据产业 结构化来源" [ref=e733]:
+                    - strong [ref=e734]: GDELT·全球医疗数据产业
+                    - generic [ref=e735]: 结构化来源
+                    - group [ref=e737]:
+                      - generic "技术标识" [ref=e738] [cursor=pointer]
+                      - text: global_gdelt_health_data · gdelt
+                  - cell "全球 / GLOBAL" [ref=e739]
+                  - cell "产业新闻" [ref=e740]
+                  - cell "失败 新鲜" [ref=e742]:
+                    - generic [ref=e743]: 失败
+                    - generic [ref=e744]: 新鲜
+                  - cell "75 条" [ref=e745]:
+                    - text: 75 条
+                    - group [ref=e746]:
+                      - generic "查看失败详情" [ref=e747] [cursor=pointer]
+                      - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                  - cell "2026/7/25 11:15:54 计划每 60 分钟" [ref=e748]:
+                    - text: 2026/7/25 11:15:54
+                    - generic [ref=e749]: 计划每 60 分钟
+                  - cell [ref=e750]:
+                    - button "立即抓取" [ref=e751] [cursor=pointer]
+                - row [ref=e752]:
+                  - cell "WHO·全球卫生动态 结构化来源" [ref=e753]:
+                    - strong [ref=e754]: WHO·全球卫生动态
+                    - generic [ref=e755]: 结构化来源
+                    - group [ref=e757]:
+                      - generic "技术标识" [ref=e758] [cursor=pointer]
+                      - text: global_who_news · html_links
+                  - cell "全球 / GLOBAL" [ref=e759]
+                  - cell "产业新闻" [ref=e760]
+                  - cell "正常 新鲜" [ref=e762]:
+                    - generic [ref=e763]: 正常
+                    - generic [ref=e764]: 新鲜
+                  - cell "15 条" [ref=e765]
+                  - cell "2026/7/25 11:15:17 计划每 120 分钟" [ref=e766]:
+                    - text: 2026/7/25 11:15:17
+                    - generic [ref=e767]: 计划每 120 分钟
+                  - cell [ref=e768]:
+                    - button "立即抓取" [ref=e769] [cursor=pointer]
+                - row [ref=e770]:
+                  - cell "全球数据产业新闻 结构化来源" [ref=e771]:
+                    - strong [ref=e772]: 全球数据产业新闻
+                    - generic [ref=e773]: 结构化来源
+                    - group [ref=e775]:
+                      - generic "技术标识" [ref=e776] [cursor=pointer]
+                      - text: global_data_industry_news · rss
+                  - cell "全球 / GLOBAL" [ref=e777]
+                  - cell "产业新闻" [ref=e778]
+                  - cell "失败 新鲜" [ref=e780]:
+                    - generic [ref=e781]: 失败
+                    - generic [ref=e782]: 新鲜
+                  - cell "100 条" [ref=e783]:
+                    - text: 100 条
+                    - group [ref=e784]:
+                      - generic "查看失败详情" [ref=e785] [cursor=pointer]
+                      - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                  - cell "2026/7/25 11:15:23 计划每 60 分钟" [ref=e786]:
+                    - text: 2026/7/25 11:15:23
+                    - generic [ref=e787]: 计划每 60 分钟
+                  - cell [ref=e788]:
+                    - button "立即抓取" [ref=e789] [cursor=pointer]
+                - row [ref=e790]:
+                  - cell "中国政府采购网·中央公开招标（医疗数字化） 结构化来源" [ref=e791]:
+                    - strong [ref=e792]: 中国政府采购网·中央公开招标（医疗数字化）
+                    - generic [ref=e793]: 结构化来源
+                    - group [ref=e795]:
+                      - generic "技术标识" [ref=e796] [cursor=pointer]
+                      - text: cn_ccgp_central_open_tenders · ccgp_procurement
+                  - cell "中国 / CN" [ref=e797]
+                  - cell "采购需求" [ref=e798]
+                  - cell "正常 新鲜" [ref=e800]:
+                    - generic [ref=e801]: 正常
+                    - generic [ref=e802]: 新鲜
+                  - cell "2 条" [ref=e803]
+                  - cell "2026/7/25 12:15:31 计划每 60 分钟" [ref=e804]:
+                    - text: 2026/7/25 12:15:31
+                    - generic [ref=e805]: 计划每 60 分钟
+                  - cell [ref=e806]:
+                    - button "立即抓取" [ref=e807] [cursor=pointer]
+                - row [ref=e808]:
+                  - cell "中国政府采购网·地方公开招标（医疗数字化） 结构化来源" [ref=e809]:
+                    - strong [ref=e810]: 中国政府采购网·地方公开招标（医疗数字化）
+                    - generic [ref=e811]: 结构化来源
+                    - group [ref=e813]:
+                      - generic "技术标识" [ref=e814] [cursor=pointer]
+                      - text: cn_ccgp_local_open_tenders · ccgp_procurement
+                  - cell "中国 / CN" [ref=e815]
+                  - cell "采购需求" [ref=e816]
+                  - cell "正常 新鲜" [ref=e818]:
+                    - generic [ref=e819]: 正常
+                    - generic [ref=e820]: 新鲜
+                  - cell "2 条" [ref=e821]
+                  - cell "2026/7/25 12:15:39 计划每 60 分钟" [ref=e822]:
+                    - text: 2026/7/25 12:15:39
+                    - generic [ref=e823]: 计划每 60 分钟
+                  - cell [ref=e824]:
+                    - button "立即抓取" [ref=e825] [cursor=pointer]
+                - row [ref=e826]:
+                  - cell "中国政府采购网·竞争性磋商（医疗数字化） 结构化来源" [ref=e827]:
+                    - strong [ref=e828]: 中国政府采购网·竞争性磋商（医疗数字化）
+                    - generic [ref=e829]: 结构化来源
+                    - group [ref=e831]:
+                      - generic "技术标识" [ref=e832] [cursor=pointer]
+                      - text: cn_ccgp_local_consultations · ccgp_procurement
+                  - cell "中国 / CN" [ref=e833]
+                  - cell "采购需求" [ref=e834]
+                  - cell "正常 新鲜" [ref=e836]:
+                    - generic [ref=e837]: 正常
+                    - generic [ref=e838]: 新鲜
+                  - cell "1 条" [ref=e839]
+                  - cell "2026/7/25 12:15:46 计划每 60 分钟" [ref=e840]:
+                    - text: 2026/7/25 12:15:46
+                    - generic [ref=e841]: 计划每 60 分钟
+                  - cell [ref=e842]:
+                    - button "立即抓取" [ref=e843] [cursor=pointer]
+          - generic [ref=e844]:
+            - generic [ref=e845]:
+              - generic [ref=e846]:
+                - heading "需要处理的告警" [level=2] [ref=e847]
+                - paragraph [ref=e848]: 同类技术错误已归组，先看业务影响，需要时再展开原始详情。
+              - generic [ref=e849]: 13 条 / 13 组
+            - generic [ref=e850]:
+              - generic [ref=e851]:
+                - generic [ref=e852]: 全球数据产业新闻 抓取失败
+                - generic [ref=e854]: 来源网站证书校验失败，本轮数据未更新。
+                - group [ref=e855]:
+                  - generic "原始技术信息" [ref=e856] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                - generic [ref=e857]: 最近出现 2026/7/25 12:15:40
+                - button "确认这一条" [ref=e858] [cursor=pointer]
+              - generic [ref=e859]:
+                - generic [ref=e860]: GDELT·全球医疗数据产业 抓取失败
+                - generic [ref=e862]: 来源网站证书校验失败，本轮数据未更新。
+                - group [ref=e863]:
+                  - generic "原始技术信息" [ref=e864] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                - generic [ref=e865]: 最近出现 2026/7/25 12:15:24
+                - button "确认这一条" [ref=e866] [cursor=pointer]
+              - generic [ref=e867]:
+                - generic [ref=e868]: 中国数据要素产业新闻 抓取失败
+                - generic [ref=e870]: 来源网站证书校验失败，本轮数据未更新。
+                - group [ref=e871]:
+                  - generic "原始技术信息" [ref=e872] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                - generic [ref=e873]: 最近出现 2026/7/25 12:15:08
+                - button "确认这一条" [ref=e874] [cursor=pointer]
+              - generic [ref=e875]:
+                - generic [ref=e876]: UK National Data Library·Health 抓取失败
+                - generic [ref=e878]: 来源网站证书校验失败，本轮数据未更新。
+                - group [ref=e879]:
+                  - generic "原始技术信息" [ref=e880] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                - generic [ref=e881]: 最近出现 2026/7/25 11:14:59
+                - button "确认这一条" [ref=e882] [cursor=pointer]
+              - generic [ref=e883]:
+                - generic [ref=e884]: Humanitarian Data Exchange·Health 抓取失败
+                - generic [ref=e886]: 来源网站证书校验失败，本轮数据未更新。
+                - group [ref=e887]:
+                  - generic "原始技术信息" [ref=e888] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                - generic [ref=e889]: 最近出现 2026/7/25 11:14:51
+                - button "确认这一条" [ref=e890] [cursor=pointer]
+              - generic [ref=e891]:
+                - generic [ref=e892]: 郑州数据交易中心 抓取结果为0
+                - generic [ref=e894]: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - group [ref=e895]:
+                  - generic "原始技术信息" [ref=e896] [cursor=pointer]
+                  - text: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - generic [ref=e897]: 最近出现 2026/7/24 16:24:49
+                - button "确认这一条" [ref=e898] [cursor=pointer]
+              - generic [ref=e899]:
+                - generic [ref=e900]: 贵阳大数据交易所 抓取结果为0
+                - generic [ref=e902]: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - group [ref=e903]:
+                  - generic "原始技术信息" [ref=e904] [cursor=pointer]
+                  - text: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - generic [ref=e905]: 最近出现 2026/7/24 16:24:17
+                - button "确认这一条" [ref=e906] [cursor=pointer]
+              - generic [ref=e907]:
+                - generic [ref=e908]: 湖南大数据交易所 抓取结果为0
+                - generic [ref=e910]: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - group [ref=e911]:
+                  - generic "原始技术信息" [ref=e912] [cursor=pointer]
+                  - text: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - generic [ref=e913]: 最近出现 2026/7/24 16:23:43
+                - button "确认这一条" [ref=e914] [cursor=pointer]
+              - generic [ref=e915]:
+                - generic [ref=e916]: 德阳数据交易中心 抓取失败
+                - generic [ref=e918]: 来源暂时不可访问，本轮数据未更新。
+                - group [ref=e919]:
+                  - generic "原始技术信息" [ref=e920] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [WinError 10053] 你的主机中的软件中止了一个已建立的连接。>"
+                - generic [ref=e921]: 最近出现 2026/7/24 16:22:51
+                - button "确认这一条" [ref=e922] [cursor=pointer]
+              - generic [ref=e923]:
+                - generic [ref=e924]: 华东江苏大数据交易中心 抓取失败
+                - generic [ref=e926]: 来源网站证书校验失败，本轮数据未更新。
+                - group [ref=e927]:
+                  - generic "原始技术信息" [ref=e928] [cursor=pointer]
+                  - text: "fetch failed after 3 attempts: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+                - generic [ref=e929]: 最近出现 2026/7/24 16:21:46
+                - button "确认这一条" [ref=e930] [cursor=pointer]
+              - generic [ref=e931]:
+                - generic [ref=e932]: 北方大数据交易中心 抓取结果为0
+                - generic [ref=e934]: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - group [ref=e935]:
+                  - generic "原始技术信息" [ref=e936] [cursor=pointer]
+                  - text: 来源可访问，但解析后没有得到任何记录。可能是接口、页面结构或查询条件发生变化。
+                - generic [ref=e937]: 最近出现 2026/7/24 16:21:42
+                - button "确认这一条" [ref=e938] [cursor=pointer]
+              - generic [ref=e939]:
+                - generic [ref=e940]: 中国数据要素产业新闻 数据已过期
+                - generic [ref=e942]: 最近成功抓取超过 180 分钟。
+                - group [ref=e943]:
+                  - generic "原始技术信息" [ref=e944] [cursor=pointer]
+                  - text: 最近成功抓取超过 180 分钟。
+                - generic [ref=e945]: 最近出现 2026/7/25 12:56:52
+                - button "确认这一条" [ref=e946] [cursor=pointer]
+              - generic [ref=e947]:
+                - generic [ref=e948]: 江苏省数据交易所 全量采集不完整
+                - generic [ref=e950]: 官方目录声明 3429 条，本次成功结构化 3428 条；缺失 1 条。
+                - group [ref=e951]:
+                  - generic "原始技术信息" [ref=e952] [cursor=pointer]
+                  - text: 官方目录声明 3429 条，本次成功结构化 3428 条；缺失 1 条。
+                - generic [ref=e953]: 最近出现 2026/7/25 12:52:47
+                - button "确认这一条" [ref=e954] [cursor=pointer]
+      - generic [ref=e955]:
+        - generic [ref=e956]:
+          - generic [ref=e957]:
+            - heading "运行记录与证据快照" [level=2] [ref=e958]
+            - paragraph [ref=e959]: 检查采集运行、来源快照和数据更新证据。
+          - generic [ref=e960]: 结果均可追溯至来源链接、抓取时间和原始快照
+        - generic [ref=e961]:
+          - generic [ref=e962]:
+            - button "运行记录" [ref=e963] [cursor=pointer]
+            - button "原始快照" [ref=e964] [cursor=pointer]
+          - table [ref=e967]:
+            - rowgroup [ref=e968]:
+              - row [ref=e969]:
+                - columnheader "时间" [ref=e970]
+                - columnheader "来源" [ref=e971]
+                - columnheader "状态" [ref=e972]
+                - columnheader "结果" [ref=e973]
+                - columnheader "耗时" [ref=e974]
+                - columnheader "快照" [ref=e975]
+            - rowgroup [ref=e976]:
+              - row [ref=e977]:
+                - cell "2026/7/25 12:58:16" [ref=e978]
+                - cell "WHO·全球卫生动态" [ref=e979]
+                - cell "运行中" [ref=e980]
+                - cell "0 / 新增 0 / 更新 0" [ref=e982]
+                - cell "0 ms" [ref=e983]
+                - cell "—" [ref=e984]
+              - row [ref=e985]:
+                - cell "2026/7/25 12:58:08" [ref=e986]
+                - cell "GDELT·全球医疗数据产业" [ref=e987]
+                - cell "运行中" [ref=e988]
+                - cell "0 / 新增 0 / 更新 0" [ref=e990]
+                - cell "0 ms" [ref=e991]
+                - cell "—" [ref=e992]
+              - row [ref=e993]:
+                - cell "2026/7/25 12:58:00" [ref=e994]
+                - cell "国家数据局·官方动态" [ref=e995]
+                - cell "正常" [ref=e996]
+                - cell "20 / 新增 1 / 更新 0" [ref=e998]
+                - cell "290 ms" [ref=e999]
+                - cell "f15ef444f61f436b9d240dba91130ad8" [ref=e1000]
+              - row [ref=e1001]:
+                - cell "2026/7/25 12:57:52" [ref=e1002]
+                - cell "中国数据要素产业新闻" [ref=e1003]
+                - cell "正常" [ref=e1004]
+                - cell "100 / 新增 4 / 更新 6" [ref=e1006]
+                - cell "2,019 ms" [ref=e1007]
+                - cell "b3f8aff6a8e24b149c66e7eb6a9ee77c" [ref=e1008]
+              - row [ref=e1009]:
+                - cell "2026/7/25 12:57:44" [ref=e1010]
+                - cell "国家数据集管理服务平台" [ref=e1011]
+                - cell "正常" [ref=e1012]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1014]
+                - cell "528 ms" [ref=e1015]
+                - cell "0c7fa4ccbb4d476f82ee386d8ebc42be" [ref=e1016]
+              - row [ref=e1017]:
+                - cell "2026/7/25 12:57:36" [ref=e1018]
+                - cell "国家公共数据资源登记平台" [ref=e1019]
+                - cell "正常" [ref=e1020]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1022]
+                - cell "484 ms" [ref=e1023]
+                - cell "5958d39c82f74a1ea7d5115f340787c5" [ref=e1024]
+              - row [ref=e1025]:
+                - cell "2026/7/25 12:57:28" [ref=e1026]
+                - cell "UK National Data Library·Health" [ref=e1027]
+                - cell "正常" [ref=e1028]
+                - cell "60 / 新增 0 / 更新 0" [ref=e1030]
+                - cell "42,382 ms" [ref=e1031]
+                - cell "5caea18e362d410890af74fdce69c554" [ref=e1032]
+              - row [ref=e1033]:
+                - cell "2026/7/25 12:57:20" [ref=e1034]
+                - cell "Humanitarian Data Exchange·Health" [ref=e1035]
+                - cell "正常" [ref=e1036]
+                - cell "30 / 新增 0 / 更新 0" [ref=e1038]
+                - cell "14,503 ms" [ref=e1039]
+                - cell "166ff285e2814d35aa3449ac1b8a6515" [ref=e1040]
+              - row [ref=e1041]:
+                - cell "2026/7/25 12:57:12" [ref=e1042]
+                - cell "Hugging Face·Medical Datasets" [ref=e1043]
+                - cell "正常" [ref=e1044]
+                - cell "50 / 新增 1 / 更新 0" [ref=e1046]
+                - cell "6,681 ms" [ref=e1047]
+                - cell "5ea3db9aee6346e1a630427e1e05c210" [ref=e1048]
+              - row [ref=e1049]:
+                - cell "2026/7/25 12:57:04" [ref=e1050]
+                - cell "Hugging Face·Chinese Medical Datasets" [ref=e1051]
+                - cell "正常" [ref=e1052]
+                - cell "31 / 新增 0 / 更新 0" [ref=e1054]
+                - cell "6,368 ms" [ref=e1055]
+                - cell "ab53e9006ed3404e81fb640e8f4b8e59" [ref=e1056]
+              - row [ref=e1057]:
+                - cell "2026/7/25 12:56:56" [ref=e1058]
+                - cell "魔搭社区·医疗数据集" [ref=e1059]
+                - cell "正常" [ref=e1060]
+                - cell "52 / 新增 0 / 更新 1" [ref=e1062]
+                - cell "1,565 ms" [ref=e1063]
+                - cell "2838538bdc8945cf89cd3ef02b096a46" [ref=e1064]
+              - row [ref=e1065]:
+                - cell "2026/7/25 12:56:48" [ref=e1066]
+                - cell "魔搭社区·健康与医学数据集" [ref=e1067]
+                - cell "正常" [ref=e1068]
+                - cell "100 / 新增 0 / 更新 5" [ref=e1070]
+                - cell "2,022 ms" [ref=e1071]
+                - cell "5a640d7f1be74a57a0478d121356667e" [ref=e1072]
+              - row [ref=e1073]:
+                - cell "2026/7/25 12:49:05" [ref=e1074]
+                - cell "江苏省数据交易所" [ref=e1075]
+                - cell "partial" [ref=e1076]
+                - cell "3,428 / 新增 1,328 / 更新 0" [ref=e1078]
+                - cell "221,628 ms" [ref=e1079]
+                - cell "892a65cd2762446ab12d5c1eea03a468" [ref=e1080]
+              - row [ref=e1081]:
+                - cell "2026/7/25 12:43:29" [ref=e1082]
+                - cell "江苏省数据交易所" [ref=e1083]
+                - cell "正常" [ref=e1084]
+                - cell "2,100 / 新增 2,100 / 更新 0" [ref=e1086]
+                - cell "36,218 ms" [ref=e1087]
+                - cell "e4a99c1ccd57481fb8f53bce52c4cd48" [ref=e1088]
+              - row [ref=e1089]:
+                - cell "2026/7/25 12:25:28" [ref=e1090]
+                - cell "北部湾大数据交易中心" [ref=e1091]
+                - cell "正常" [ref=e1092]
+                - cell "463 / 新增 463 / 更新 0" [ref=e1094]
+                - cell "289,356 ms" [ref=e1095]
+                - cell "c36dc42846dd42fb9c94979cdadbc776" [ref=e1096]
+              - row [ref=e1097]:
+                - cell "2026/7/25 12:15:45" [ref=e1098]
+                - cell "中国政府采购网·竞争性磋商（医疗数字化）" [ref=e1099]
+                - cell "正常" [ref=e1100]
+                - cell "1 / 新增 1 / 更新 0" [ref=e1102]
+                - cell "1,245 ms" [ref=e1103]
+                - cell "9b3bf9cfe66a456d84f1110de2c67d50" [ref=e1104]
+              - row [ref=e1105]:
+                - cell "2026/7/25 12:15:37" [ref=e1106]
+                - cell "中国政府采购网·地方公开招标（医疗数字化）" [ref=e1107]
+                - cell "正常" [ref=e1108]
+                - cell "2 / 新增 1 / 更新 0" [ref=e1110]
+                - cell "1,527 ms" [ref=e1111]
+                - cell "ca47b546eb42453cb6d066ed1579e1f5" [ref=e1112]
+              - row [ref=e1113]:
+                - cell "2026/7/25 12:15:29" [ref=e1114]
+                - cell "中国政府采购网·中央公开招标（医疗数字化）" [ref=e1115]
+                - cell "正常" [ref=e1116]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1118]
+                - cell "1,702 ms" [ref=e1119]
+                - cell "1649b1b22d96457592b28dc1a8786742" [ref=e1120]
+              - row [ref=e1121]:
+                - cell "2026/7/25 12:15:21" [ref=e1122]
+                - cell "全球数据产业新闻" [ref=e1123]
+                - cell "失败" [ref=e1124]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1126]
+                - cell "18,830 ms" [ref=e1127]
+                - cell "—" [ref=e1128]
+              - row [ref=e1129]:
+                - cell "2026/7/25 12:15:05" [ref=e1130]
+                - cell "GDELT·全球医疗数据产业" [ref=e1131]
+                - cell "失败" [ref=e1132]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1134]
+                - cell "18,874 ms" [ref=e1135]
+                - cell "—" [ref=e1136]
+              - row [ref=e1137]:
+                - cell "2026/7/25 12:14:49" [ref=e1138]
+                - cell "中国数据要素产业新闻" [ref=e1139]
+                - cell "失败" [ref=e1140]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1142]
+                - cell "18,835 ms" [ref=e1143]
+                - cell "—" [ref=e1144]
+              - row [ref=e1145]:
+                - cell "2026/7/25 11:34:02" [ref=e1146]
+                - cell "陕西丝路数据交易平台" [ref=e1147]
+                - cell "正常" [ref=e1148]
+                - cell "27 / 新增 0 / 更新 27" [ref=e1150]
+                - cell "30,870 ms" [ref=e1151]
+                - cell "9e1ed16abead45d79b178a245517a6d5" [ref=e1152]
+              - row [ref=e1153]:
+                - cell "2026/7/25 11:34:01" [ref=e1154]
+                - cell "长春数据交易中心" [ref=e1155]
+                - cell "正常" [ref=e1156]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1158]
+                - cell "1,132 ms" [ref=e1159]
+                - cell "cfd6284c3fdd42518faa332cfb391c11" [ref=e1160]
+              - row [ref=e1161]:
+                - cell "2026/7/25 11:34:01" [ref=e1162]
+                - cell "西部数据交易中心" [ref=e1163]
+                - cell "正常" [ref=e1164]
+                - cell "6 / 新增 0 / 更新 0" [ref=e1166]
+                - cell "1,637 ms" [ref=e1167]
+                - cell "e83c989b4d9a452596fb9875bc8acb02" [ref=e1168]
+              - row [ref=e1169]:
+                - cell "2026/7/25 11:34:01" [ref=e1170]
+                - cell "福建大数据交易所" [ref=e1171]
+                - cell "正常" [ref=e1172]
+                - cell "12 / 新增 0 / 更新 0" [ref=e1174]
+                - cell "1,041 ms" [ref=e1175]
+                - cell "1a7aef6f163f43018cf4b4b6285906ce" [ref=e1176]
+              - row [ref=e1177]:
+                - cell "2026/7/25 11:34:00" [ref=e1178]
+                - cell "深圳数据交易所" [ref=e1179]
+                - cell "正常" [ref=e1180]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1182]
+                - cell "418 ms" [ref=e1183]
+                - cell "7dfe843f1b044a8ca6d97e5e3c4085f2" [ref=e1184]
+              - row [ref=e1185]:
+                - cell "2026/7/25 11:34:00" [ref=e1186]
+                - cell "浙江大数据交易中心" [ref=e1187]
+                - cell "正常" [ref=e1188]
+                - cell "300 / 新增 0 / 更新 0" [ref=e1190]
+                - cell "3,056 ms" [ref=e1191]
+                - cell "178551e570a740ffa8e5b350a1907cf6" [ref=e1192]
+              - row [ref=e1193]:
+                - cell "2026/7/25 11:33:59" [ref=e1194]
+                - cell "杭州数据交易所" [ref=e1195]
+                - cell "正常" [ref=e1196]
+                - cell "2 / 新增 2 / 更新 0" [ref=e1198]
+                - cell "623 ms" [ref=e1199]
+                - cell "cb369d1a33364a64991a423c646571df" [ref=e1200]
+              - row [ref=e1201]:
+                - cell "2026/7/25 11:33:59" [ref=e1202]
+                - cell "德阳数据交易中心" [ref=e1203]
+                - cell "正常" [ref=e1204]
+                - cell "30 / 新增 0 / 更新 0" [ref=e1206]
+                - cell "1,578 ms" [ref=e1207]
+                - cell "62b4c019ca334483ab288c2c62ad7d7c" [ref=e1208]
+              - row [ref=e1209]:
+                - cell "2026/7/25 11:33:58" [ref=e1210]
+                - cell "广州数据交易所" [ref=e1211]
+                - cell "正常" [ref=e1212]
+                - cell "13 / 新增 5 / 更新 8" [ref=e1214]
+                - cell "2,002 ms" [ref=e1215]
+                - cell "56c9591e4ed646de9fa3a3bb862811ca" [ref=e1216]
+              - row [ref=e1217]:
+                - cell "2026/7/25 11:33:58" [ref=e1218]
+                - cell "山东数据交易中心" [ref=e1219]
+                - cell "正常" [ref=e1220]
+                - cell "9 / 新增 0 / 更新 0" [ref=e1222]
+                - cell "2,872 ms" [ref=e1223]
+                - cell "c7df332487324a029bac4a09030e4811" [ref=e1224]
+              - row [ref=e1225]:
+                - cell "2026/7/25 11:33:55" [ref=e1226]
+                - cell "安徽省数据交易所" [ref=e1227]
+                - cell "正常" [ref=e1228]
+                - cell "6 / 新增 0 / 更新 0" [ref=e1230]
+                - cell "3,971 ms" [ref=e1231]
+                - cell "f3fc730a4e354ef9ae0639df7513adaa" [ref=e1232]
+              - row [ref=e1233]:
+                - cell "2026/7/25 11:33:55" [ref=e1234]
+                - cell "华东江苏大数据交易中心" [ref=e1235]
+                - cell "正常" [ref=e1236]
+                - cell "3 / 新增 0 / 更新 0" [ref=e1238]
+                - cell "3,098 ms" [ref=e1239]
+                - cell "6a0ecbe34b9e4a379ade1afa4fdd5722" [ref=e1240]
+              - row [ref=e1241]:
+                - cell "2026/7/25 11:33:55" [ref=e1242]
+                - cell "北京国际大数据交易所" [ref=e1243]
+                - cell "正常" [ref=e1244]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1246]
+                - cell "2,823 ms" [ref=e1247]
+                - cell "221a2f22118e4d1cad9a4c50697453a2" [ref=e1248]
+              - row [ref=e1249]:
+                - cell "2026/7/25 11:33:55" [ref=e1250]
+                - cell "上海数据交易所" [ref=e1251]
+                - cell "正常" [ref=e1252]
+                - cell "3 / 新增 3 / 更新 0" [ref=e1254]
+                - cell "3,831 ms" [ref=e1255]
+                - cell "f328d1c4f1a54673a21eefedead1212b" [ref=e1256]
+              - row [ref=e1257]:
+                - cell "2026/7/25 11:15:45" [ref=e1258]
+                - cell "中国政府采购网·竞争性磋商（医疗数字化）" [ref=e1259]
+                - cell "正常" [ref=e1260]
+                - cell "1 / 新增 0 / 更新 0" [ref=e1262]
+                - cell "1,000 ms" [ref=e1263]
+                - cell "e7c85e279de54c5a8b7638e3b0426009" [ref=e1264]
+              - row [ref=e1265]:
+                - cell "2026/7/25 11:15:37" [ref=e1266]
+                - cell "中国政府采购网·地方公开招标（医疗数字化）" [ref=e1267]
+                - cell "正常" [ref=e1268]
+                - cell "2 / 新增 1 / 更新 0" [ref=e1270]
+                - cell "2,093 ms" [ref=e1271]
+                - cell "c52505f1720d4ff685adfec03f497c41" [ref=e1272]
+              - row [ref=e1273]:
+                - cell "2026/7/25 11:15:29" [ref=e1274]
+                - cell "中国政府采购网·中央公开招标（医疗数字化）" [ref=e1275]
+                - cell "正常" [ref=e1276]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1278]
+                - cell "2,404 ms" [ref=e1279]
+                - cell "7ca3156bf96440a9a03891d6fe217502" [ref=e1280]
+              - row [ref=e1281]:
+                - cell "2026/7/25 11:15:21" [ref=e1282]
+                - cell "全球数据产业新闻" [ref=e1283]
+                - cell "正常" [ref=e1284]
+                - cell "100 / 新增 2 / 更新 1" [ref=e1286]
+                - cell "1,900 ms" [ref=e1287]
+                - cell "64843509ad1a43d4adb2371b093409ba" [ref=e1288]
+              - row [ref=e1289]:
+                - cell "2026/7/25 11:15:13" [ref=e1290]
+                - cell "WHO·全球卫生动态" [ref=e1291]
+                - cell "正常" [ref=e1292]
+                - cell "15 / 新增 0 / 更新 0" [ref=e1294]
+                - cell "3,974 ms" [ref=e1295]
+                - cell "98ad4d7adc264f5d8ceac921acc0aa33" [ref=e1296]
+              - row [ref=e1297]:
+                - cell "2026/7/25 11:15:05" [ref=e1298]
+                - cell "GDELT·全球医疗数据产业" [ref=e1299]
+                - cell "正常" [ref=e1300]
+                - cell "75 / 新增 36 / 更新 0" [ref=e1302]
+                - cell "48,456 ms" [ref=e1303]
+                - cell "eaf22bcb81324232bfe79c1c35c4f83a" [ref=e1304]
+              - row [ref=e1305]:
+                - cell "2026/7/25 11:14:57" [ref=e1306]
+                - cell "国家数据局·官方动态" [ref=e1307]
+                - cell "正常" [ref=e1308]
+                - cell "19 / 新增 1 / 更新 0" [ref=e1310]
+                - cell "617 ms" [ref=e1311]
+                - cell "20e9c260e2f44479afb860904fe68898" [ref=e1312]
+              - row [ref=e1313]:
+                - cell "2026/7/25 11:14:49" [ref=e1314]
+                - cell "中国数据要素产业新闻" [ref=e1315]
+                - cell "失败" [ref=e1316]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1318]
+                - cell "18,794 ms" [ref=e1319]
+                - cell "—" [ref=e1320]
+              - row [ref=e1321]:
+                - cell "2026/7/25 11:14:41" [ref=e1322]
+                - cell "国家数据集管理服务平台" [ref=e1323]
+                - cell "正常" [ref=e1324]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1326]
+                - cell "624 ms" [ref=e1327]
+                - cell "1fff94e2454045ca95eeefbe75c98389" [ref=e1328]
+              - row [ref=e1329]:
+                - cell "2026/7/25 11:14:33" [ref=e1330]
+                - cell "国家公共数据资源登记平台" [ref=e1331]
+                - cell "正常" [ref=e1332]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1334]
+                - cell "521 ms" [ref=e1335]
+                - cell "0bd8331d04e3404e887f315f72052d26" [ref=e1336]
+              - row [ref=e1337]:
+                - cell "2026/7/25 11:14:25" [ref=e1338]
+                - cell "UK National Data Library·Health" [ref=e1339]
+                - cell "失败" [ref=e1340]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1342]
+                - cell "33,820 ms" [ref=e1343]
+                - cell "—" [ref=e1344]
+              - row [ref=e1345]:
+                - cell "2026/7/25 11:14:17" [ref=e1346]
+                - cell "Humanitarian Data Exchange·Health" [ref=e1347]
+                - cell "失败" [ref=e1348]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1350]
+                - cell "33,870 ms" [ref=e1351]
+                - cell "—" [ref=e1352]
+              - row [ref=e1353]:
+                - cell "2026/7/25 11:14:09" [ref=e1354]
+                - cell "Hugging Face·Medical Datasets" [ref=e1355]
+                - cell "失败" [ref=e1356]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1358]
+                - cell "32,550 ms" [ref=e1359]
+                - cell "—" [ref=e1360]
+              - row [ref=e1361]:
+                - cell "2026/7/25 11:14:01" [ref=e1362]
+                - cell "Hugging Face·Chinese Medical Datasets" [ref=e1363]
+                - cell "失败" [ref=e1364]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1366]
+                - cell "28,294 ms" [ref=e1367]
+                - cell "—" [ref=e1368]
+              - row [ref=e1369]:
+                - cell "2026/7/25 11:13:53" [ref=e1370]
+                - cell "魔搭社区·医疗数据集" [ref=e1371]
+                - cell "正常" [ref=e1372]
+                - cell "52 / 新增 0 / 更新 5" [ref=e1374]
+                - cell "1,712 ms" [ref=e1375]
+                - cell "ef9c254465a645169906df34166a4d67" [ref=e1376]
+              - row [ref=e1377]:
+                - cell "2026/7/25 11:13:45" [ref=e1378]
+                - cell "魔搭社区·健康与医学数据集" [ref=e1379]
+                - cell "正常" [ref=e1380]
+                - cell "100 / 新增 0 / 更新 6" [ref=e1382]
+                - cell "2,254 ms" [ref=e1383]
+                - cell "cce4d5213fc34ff582c781c2d02b8572" [ref=e1384]
+              - row [ref=e1385]:
+                - cell "2026/7/25 03:54:45" [ref=e1386]
+                - cell "中国政府采购网·竞争性磋商（医疗数字化）" [ref=e1387]
+                - cell "正常" [ref=e1388]
+                - cell "3 / 新增 0 / 更新 0" [ref=e1390]
+                - cell "2,112 ms" [ref=e1391]
+                - cell "e4417b513efa44cfad538cb3f5b093e8" [ref=e1392]
+              - row [ref=e1393]:
+                - cell "2026/7/25 03:54:37" [ref=e1394]
+                - cell "中国政府采购网·地方公开招标（医疗数字化）" [ref=e1395]
+                - cell "正常" [ref=e1396]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1398]
+                - cell "1,899 ms" [ref=e1399]
+                - cell "033e988781dd4a619ede5db9924f777b" [ref=e1400]
+              - row [ref=e1401]:
+                - cell "2026/7/25 03:54:29" [ref=e1402]
+                - cell "中国政府采购网·中央公开招标（医疗数字化）" [ref=e1403]
+                - cell "正常" [ref=e1404]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1406]
+                - cell "1,993 ms" [ref=e1407]
+                - cell "1b0992c70efe42c68293bf754c5d3cbf" [ref=e1408]
+              - row [ref=e1409]:
+                - cell "2026/7/25 03:54:21" [ref=e1410]
+                - cell "全球数据产业新闻" [ref=e1411]
+                - cell "正常" [ref=e1412]
+                - cell "100 / 新增 2 / 更新 0" [ref=e1414]
+                - cell "1,255 ms" [ref=e1415]
+                - cell "9edf888af9d04f469a6a5510c3fc928c" [ref=e1416]
+              - row [ref=e1417]:
+                - cell "2026/7/25 03:54:13" [ref=e1418]
+                - cell "WHO·全球卫生动态" [ref=e1419]
+                - cell "正常" [ref=e1420]
+                - cell "15 / 新增 0 / 更新 0" [ref=e1422]
+                - cell "1,158 ms" [ref=e1423]
+                - cell "c600c668194f49dc8d71a991a7b77bbf" [ref=e1424]
+              - row [ref=e1425]:
+                - cell "2026/7/25 03:54:05" [ref=e1426]
+                - cell "GDELT·全球医疗数据产业" [ref=e1427]
+                - cell "正常" [ref=e1428]
+                - cell "75 / 新增 4 / 更新 0" [ref=e1430]
+                - cell "13,696 ms" [ref=e1431]
+                - cell "d8f3d6052f0746e49370e15f5265078f" [ref=e1432]
+              - row [ref=e1433]:
+                - cell "2026/7/25 03:53:57" [ref=e1434]
+                - cell "国家数据局·官方动态" [ref=e1435]
+                - cell "正常" [ref=e1436]
+                - cell "19 / 新增 0 / 更新 0" [ref=e1438]
+                - cell "303 ms" [ref=e1439]
+                - cell "49d3283eef8c488489c83f2c31aaf59c" [ref=e1440]
+              - row [ref=e1441]:
+                - cell "2026/7/25 03:53:49" [ref=e1442]
+                - cell "中国数据要素产业新闻" [ref=e1443]
+                - cell "正常" [ref=e1444]
+                - cell "100 / 新增 3 / 更新 0" [ref=e1446]
+                - cell "1,607 ms" [ref=e1447]
+                - cell "fe3b2d0179814517b017bd5630e45b14" [ref=e1448]
+              - row [ref=e1449]:
+                - cell "2026/7/25 03:52:53" [ref=e1450]
+                - cell "魔搭社区·医疗数据集" [ref=e1451]
+                - cell "正常" [ref=e1452]
+                - cell "52 / 新增 0 / 更新 3" [ref=e1454]
+                - cell "1,488 ms" [ref=e1455]
+                - cell "a3bbb675c6484e0da1373e836608d56c" [ref=e1456]
+              - row [ref=e1457]:
+                - cell "2026/7/25 02:54:45" [ref=e1458]
+                - cell "中国政府采购网·竞争性磋商（医疗数字化）" [ref=e1459]
+                - cell "正常" [ref=e1460]
+                - cell "3 / 新增 0 / 更新 0" [ref=e1462]
+                - cell "2,025 ms" [ref=e1463]
+                - cell "a7001502d0074f34b1aa51fb1185d11c" [ref=e1464]
+              - row [ref=e1465]:
+                - cell "2026/7/25 02:54:37" [ref=e1466]
+                - cell "中国政府采购网·地方公开招标（医疗数字化）" [ref=e1467]
+                - cell "正常" [ref=e1468]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1470]
+                - cell "1,783 ms" [ref=e1471]
+                - cell "ada7d29b2ac94a3d946ab572736f9fda" [ref=e1472]
+              - row [ref=e1473]:
+                - cell "2026/7/25 02:54:29" [ref=e1474]
+                - cell "中国政府采购网·中央公开招标（医疗数字化）" [ref=e1475]
+                - cell "正常" [ref=e1476]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1478]
+                - cell "1,391 ms" [ref=e1479]
+                - cell "fbe6440f00de4fa69f9e21a748b3dda8" [ref=e1480]
+              - row [ref=e1481]:
+                - cell "2026/7/25 02:54:21" [ref=e1482]
+                - cell "全球数据产业新闻" [ref=e1483]
+                - cell "正常" [ref=e1484]
+                - cell "100 / 新增 1 / 更新 1" [ref=e1486]
+                - cell "1,555 ms" [ref=e1487]
+                - cell "dd511a8f3f9f40a2b9843d237d42f312" [ref=e1488]
+              - row [ref=e1489]:
+                - cell "2026/7/25 02:54:05" [ref=e1490]
+                - cell "GDELT·全球医疗数据产业" [ref=e1491]
+                - cell "失败" [ref=e1492]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1494]
+                - cell "37,941 ms" [ref=e1495]
+                - cell "—" [ref=e1496]
+              - row [ref=e1497]:
+                - cell "2026/7/25 02:53:49" [ref=e1498]
+                - cell "中国数据要素产业新闻" [ref=e1499]
+                - cell "正常" [ref=e1500]
+                - cell "100 / 新增 1 / 更新 0" [ref=e1502]
+                - cell "1,234 ms" [ref=e1503]
+                - cell "832777671f114f2a9140a507c1b41693" [ref=e1504]
+              - row [ref=e1505]:
+                - cell "2026/7/25 01:54:45" [ref=e1506]
+                - cell "中国政府采购网·竞争性磋商（医疗数字化）" [ref=e1507]
+                - cell "正常" [ref=e1508]
+                - cell "3 / 新增 0 / 更新 0" [ref=e1510]
+                - cell "2,372 ms" [ref=e1511]
+                - cell "e24597c955e646a9bf5de204c3682939" [ref=e1512]
+              - row [ref=e1513]:
+                - cell "2026/7/25 01:54:37" [ref=e1514]
+                - cell "中国政府采购网·地方公开招标（医疗数字化）" [ref=e1515]
+                - cell "正常" [ref=e1516]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1518]
+                - cell "2,011 ms" [ref=e1519]
+                - cell "cef17b8e744d41d4bd44c0bdc6608960" [ref=e1520]
+              - row [ref=e1521]:
+                - cell "2026/7/25 01:54:29" [ref=e1522]
+                - cell "中国政府采购网·中央公开招标（医疗数字化）" [ref=e1523]
+                - cell "正常" [ref=e1524]
+                - cell "2 / 新增 0 / 更新 0" [ref=e1526]
+                - cell "1,835 ms" [ref=e1527]
+                - cell "edab3e8039f74ccaa395cc38d991be03" [ref=e1528]
+              - row [ref=e1529]:
+                - cell "2026/7/25 01:54:21" [ref=e1530]
+                - cell "全球数据产业新闻" [ref=e1531]
+                - cell "正常" [ref=e1532]
+                - cell "100 / 新增 0 / 更新 0" [ref=e1534]
+                - cell "2,044 ms" [ref=e1535]
+                - cell "2018c187ce2e4c5e83eaef8a1b14fad5" [ref=e1536]
+              - row [ref=e1537]:
+                - cell "2026/7/25 01:54:13" [ref=e1538]
+                - cell "WHO·全球卫生动态" [ref=e1539]
+                - cell "正常" [ref=e1540]
+                - cell "15 / 新增 0 / 更新 0" [ref=e1542]
+                - cell "2,013 ms" [ref=e1543]
+                - cell "44c4022daa4f4421aa7e61c90a1a69d0" [ref=e1544]
+              - row [ref=e1545]:
+                - cell "2026/7/25 01:54:05" [ref=e1546]
+                - cell "GDELT·全球医疗数据产业" [ref=e1547]
+                - cell "正常" [ref=e1548]
+                - cell "75 / 新增 4 / 更新 0" [ref=e1550]
+                - cell "14,956 ms" [ref=e1551]
+                - cell "15f761bd4a124aeebbbeb094d9a7fc1a" [ref=e1552]
+              - row [ref=e1553]:
+                - cell "2026/7/25 01:53:57" [ref=e1554]
+                - cell "国家数据局·官方动态" [ref=e1555]
+                - cell "正常" [ref=e1556]
+                - cell "19 / 新增 0 / 更新 0" [ref=e1558]
+                - cell "270 ms" [ref=e1559]
+                - cell "1e27002329d34d9184dbbadbdf0a9e36" [ref=e1560]
+              - row [ref=e1561]:
+                - cell "2026/7/25 01:53:49" [ref=e1562]
+                - cell "中国数据要素产业新闻" [ref=e1563]
+                - cell "正常" [ref=e1564]
+                - cell "100 / 新增 1 / 更新 0" [ref=e1566]
+                - cell "1,651 ms" [ref=e1567]
+                - cell "839aba0500b54f15ba59674809d90df1" [ref=e1568]
+              - row [ref=e1569]:
+                - cell "2026/7/25 01:53:41" [ref=e1570]
+                - cell "国家数据集管理服务平台" [ref=e1571]
+                - cell "正常" [ref=e1572]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1574]
+                - cell "521 ms" [ref=e1575]
+                - cell "66693feab5184cf6a83bdcf7b87d1c85" [ref=e1576]
+              - row [ref=e1577]:
+                - cell "2026/7/25 01:53:33" [ref=e1578]
+                - cell "国家公共数据资源登记平台" [ref=e1579]
+                - cell "正常" [ref=e1580]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1582]
+                - cell "419 ms" [ref=e1583]
+                - cell "448e06876ca0453f8e149efe0ad4a1fb" [ref=e1584]
+              - row [ref=e1585]:
+                - cell "2026/7/25 01:53:25" [ref=e1586]
+                - cell "UK National Data Library·Health" [ref=e1587]
+                - cell "正常" [ref=e1588]
+                - cell "60 / 新增 0 / 更新 0" [ref=e1590]
+                - cell "9,871 ms" [ref=e1591]
+                - cell "e4e08df6a0894670aa39f82687e1a076" [ref=e1592]
+              - row [ref=e1593]:
+                - cell "2026/7/25 01:53:17" [ref=e1594]
+                - cell "Humanitarian Data Exchange·Health" [ref=e1595]
+                - cell "正常" [ref=e1596]
+                - cell "30 / 新增 0 / 更新 0" [ref=e1598]
+                - cell "4,643 ms" [ref=e1599]
+                - cell "f319f619c25d4205992c4da09b17d241" [ref=e1600]
+              - row [ref=e1601]:
+                - cell "2026/7/25 01:53:09" [ref=e1602]
+                - cell "Hugging Face·Medical Datasets" [ref=e1603]
+                - cell "正常" [ref=e1604]
+                - cell "50 / 新增 0 / 更新 0" [ref=e1606]
+                - cell "1,200 ms" [ref=e1607]
+                - cell "c5a9b4a994b041fda7e1c53fb81e25af" [ref=e1608]
+              - row [ref=e1609]:
+                - cell "2026/7/25 01:53:01" [ref=e1610]
+                - cell "Hugging Face·Chinese Medical Datasets" [ref=e1611]
+                - cell "正常" [ref=e1612]
+                - cell "31 / 新增 0 / 更新 0" [ref=e1614]
+                - cell "942 ms" [ref=e1615]
+                - cell "11ca4e9796e94f69bb142c31e5732c59" [ref=e1616]
+              - row [ref=e1617]:
+                - cell "2026/7/25 01:52:53" [ref=e1618]
+                - cell "魔搭社区·医疗数据集" [ref=e1619]
+                - cell "正常" [ref=e1620]
+                - cell "52 / 新增 0 / 更新 1" [ref=e1622]
+                - cell "1,388 ms" [ref=e1623]
+                - cell "9ff9dd057ea943b388da680d07734b93" [ref=e1624]
+              - row [ref=e1625]:
+                - cell "2026/7/25 01:52:45" [ref=e1626]
+                - cell "魔搭社区·健康与医学数据集" [ref=e1627]
+                - cell "正常" [ref=e1628]
+                - cell "100 / 新增 0 / 更新 0" [ref=e1630]
+                - cell "2,454 ms" [ref=e1631]
+                - cell "d5e7c6d6985e48e3a8c00d1d26ac49a3" [ref=e1632]
+              - row [ref=e1633]:
+                - cell "2026/7/25 01:46:54" [ref=e1634]
+                - cell "中国数据要素产业新闻" [ref=e1635]
+                - cell "正常" [ref=e1636]
+                - cell "100 / 新增 0 / 更新 0" [ref=e1638]
+                - cell "1,468 ms" [ref=e1639]
+                - cell "33d2c1aee657452cb740cb7655c58a5c" [ref=e1640]
+              - row [ref=e1641]:
+                - cell "2026/7/25 01:46:46" [ref=e1642]
+                - cell "国家数据集管理服务平台" [ref=e1643]
+                - cell "正常" [ref=e1644]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1646]
+                - cell "506 ms" [ref=e1647]
+                - cell "e3f03fdc1218475d86e0c16e7447150c" [ref=e1648]
+              - row [ref=e1649]:
+                - cell "2026/7/25 01:46:38" [ref=e1650]
+                - cell "国家公共数据资源登记平台" [ref=e1651]
+                - cell "正常" [ref=e1652]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1654]
+                - cell "507 ms" [ref=e1655]
+                - cell "8a93e22bfd69457d996aff1623c468ec" [ref=e1656]
+              - row [ref=e1657]:
+                - cell "2026/7/25 01:46:30" [ref=e1658]
+                - cell "UK National Data Library·Health" [ref=e1659]
+                - cell "正常" [ref=e1660]
+                - cell "60 / 新增 0 / 更新 0" [ref=e1662]
+                - cell "8,923 ms" [ref=e1663]
+                - cell "12f7a099c97a46ada106e947009f469c" [ref=e1664]
+              - row [ref=e1665]:
+                - cell "2026/7/25 01:46:22" [ref=e1666]
+                - cell "Humanitarian Data Exchange·Health" [ref=e1667]
+                - cell "正常" [ref=e1668]
+                - cell "30 / 新增 0 / 更新 0" [ref=e1670]
+                - cell "4,176 ms" [ref=e1671]
+                - cell "f8aadd58bfd24ffaa68006a16645d40a" [ref=e1672]
+              - row [ref=e1673]:
+                - cell "2026/7/25 01:46:14" [ref=e1674]
+                - cell "Hugging Face·Medical Datasets" [ref=e1675]
+                - cell "正常" [ref=e1676]
+                - cell "50 / 新增 0 / 更新 0" [ref=e1678]
+                - cell "1,514 ms" [ref=e1679]
+                - cell "77739159df624afba74877047275b082" [ref=e1680]
+              - row [ref=e1681]:
+                - cell "2026/7/25 01:46:06" [ref=e1682]
+                - cell "Hugging Face·Chinese Medical Datasets" [ref=e1683]
+                - cell "正常" [ref=e1684]
+                - cell "31 / 新增 0 / 更新 0" [ref=e1686]
+                - cell "1,018 ms" [ref=e1687]
+                - cell "3865e95833af435f807c88f1c1334428" [ref=e1688]
+              - row [ref=e1689]:
+                - cell "2026/7/25 01:45:58" [ref=e1690]
+                - cell "魔搭社区·医疗数据集" [ref=e1691]
+                - cell "正常" [ref=e1692]
+                - cell "52 / 新增 0 / 更新 0" [ref=e1694]
+                - cell "1,592 ms" [ref=e1695]
+                - cell "69c8baa262eb4037ac62899ed3981a72" [ref=e1696]
+              - row [ref=e1697]:
+                - cell "2026/7/25 01:45:50" [ref=e1698]
+                - cell "魔搭社区·健康与医学数据集" [ref=e1699]
+                - cell "正常" [ref=e1700]
+                - cell "100 / 新增 0 / 更新 0" [ref=e1702]
+                - cell "2,313 ms" [ref=e1703]
+                - cell "34b58a9582c24cf7abaf0afdf6319633" [ref=e1704]
+              - row [ref=e1705]:
+                - cell "2026/7/25 01:44:10" [ref=e1706]
+                - cell "全球数据产业新闻" [ref=e1707]
+                - cell "正常" [ref=e1708]
+                - cell "100 / 新增 100 / 更新 0" [ref=e1710]
+                - cell "2,706 ms" [ref=e1711]
+                - cell "644d394b1f2c48e5b342f2d9831a20e8" [ref=e1712]
+              - row [ref=e1713]:
+                - cell "2026/7/25 01:44:09" [ref=e1714]
+                - cell "WHO·全球卫生动态" [ref=e1715]
+                - cell "正常" [ref=e1716]
+                - cell "15 / 新增 0 / 更新 15" [ref=e1718]
+                - cell "1,477 ms" [ref=e1719]
+                - cell "a119df7d3c8849b18365c82c24f23ecd" [ref=e1720]
+              - row [ref=e1721]:
+                - cell "2026/7/25 01:43:57" [ref=e1722]
+                - cell "GDELT·全球医疗数据产业" [ref=e1723]
+                - cell "正常" [ref=e1724]
+                - cell "75 / 新增 42 / 更新 0" [ref=e1726]
+                - cell "11,891 ms" [ref=e1727]
+                - cell "24e02a5d0b3442659a04249b262f8d75" [ref=e1728]
+              - row [ref=e1729]:
+                - cell "2026/7/25 01:43:55" [ref=e1730]
+                - cell "国家数据局·官方动态" [ref=e1731]
+                - cell "正常" [ref=e1732]
+                - cell "19 / 新增 0 / 更新 19" [ref=e1734]
+                - cell "1,206 ms" [ref=e1735]
+                - cell "82898a4939a2421288da98414ee7b934" [ref=e1736]
+              - row [ref=e1737]:
+                - cell "2026/7/25 01:43:52" [ref=e1738]
+                - cell "中国数据要素产业新闻" [ref=e1739]
+                - cell "正常" [ref=e1740]
+                - cell "100 / 新增 64 / 更新 11" [ref=e1742]
+                - cell "3,092 ms" [ref=e1743]
+                - cell "e0dcf70dfad34b48a2c07b05d563c5ec" [ref=e1744]
+              - row [ref=e1745]:
+                - cell "2026/7/25 01:42:25" [ref=e1746]
+                - cell "Humanitarian Data Exchange·Health" [ref=e1747]
+                - cell "运行中" [ref=e1748]
+                - cell "0 / 新增 0 / 更新 0" [ref=e1750]
+                - cell "0 ms" [ref=e1751]
+                - cell "—" [ref=e1752]
+              - row [ref=e1753]:
+                - cell "2026/7/25 01:42:17" [ref=e1754]
+                - cell "Hugging Face·Medical Datasets" [ref=e1755]
+                - cell "正常" [ref=e1756]
+                - cell "50 / 新增 0 / 更新 0" [ref=e1758]
+                - cell "1,633 ms" [ref=e1759]
+                - cell "68e2d5940f104024aca9f66da222862c" [ref=e1760]
+              - row [ref=e1761]:
+                - cell "2026/7/25 01:42:09" [ref=e1762]
+                - cell "Hugging Face·Chinese Medical Datasets" [ref=e1763]
+                - cell "正常" [ref=e1764]
+                - cell "31 / 新增 0 / 更新 0" [ref=e1766]
+                - cell "5,114 ms" [ref=e1767]
+                - cell "65b8889d7cef43aaa273e89e71437567" [ref=e1768]
+              - row [ref=e1769]:
+                - cell "2026/7/25 01:42:01" [ref=e1770]
+                - cell "魔搭社区·医疗数据集" [ref=e1771]
+                - cell "正常" [ref=e1772]
+                - cell "52 / 新增 0 / 更新 1" [ref=e1774]
+                - cell "1,866 ms" [ref=e1775]
+                - cell "c5fdd023c6b4439298dca35e833e0040" [ref=e1776]
+    - generic [ref=e86]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=e87] [cursor=pointer]

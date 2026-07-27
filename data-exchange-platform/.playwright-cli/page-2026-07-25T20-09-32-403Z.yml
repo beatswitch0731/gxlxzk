@@ -1,0 +1,172 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e4]:
+    - generic [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - link [ref=f1e10] [cursor=pointer]:
+          - /url: /
+          - img "湖北省数据流通交易平台" [ref=f1e11]
+        - menubar [ref=f1e110]:
+          - menuitem [ref=f1e111] [cursor=pointer]:
+            - link "首页" [ref=f1e112]:
+              - /url: /
+          - menuitem [ref=f1e114] [cursor=pointer]:
+            - link "数据资源目录" [ref=f1e115]:
+              - /url: /dataResourceDirectory
+          - menuitem [ref=f1e117] [cursor=pointer]:
+            - link "数据产品" [ref=f1e118]:
+              - /url: /product
+          - menuitem [ref=f1e120] [cursor=pointer]:
+            - link "特色专区" [ref=f1e121]:
+              - /url: /specialArea
+          - menuitem [ref=f1e123] [cursor=pointer]:
+            - link "需求大厅" [ref=f1e124]:
+              - /url: /demand
+          - menuitem "更多 " [ref=f1e126]:
+            - generic [ref=f1e127] [cursor=pointer]:
+              - text: 更多
+              - generic [ref=f1e128]: 
+      - button "工作台" [ref=f1e16] [cursor=pointer]
+      - generic [ref=f1e17] [cursor=pointer]:
+        - generic [ref=f1e18]: 登录
+        - generic [ref=f1e19]: 注册
+      - button [ref=f1e22] [cursor=pointer]
+    - generic [ref=f1e26]:
+      - generic [ref=f1e29]:
+        - generic [ref=f1e30]:
+          - generic [ref=f1e36]:
+            - button "Go to slide 1" [ref=f1e134] [cursor=pointer]
+            - button "Go to slide 2" [ref=f1e135] [cursor=pointer]
+          - generic [ref=f1e38]:
+            - button "Previous slide" [disabled]
+            - button "Next slide" [ref=f1e140] [cursor=pointer]
+          - generic [ref=f1e43]:
+            - generic [ref=f1e44]: 浏览量：117次
+            - generic [ref=f1e45]:
+              - generic [ref=f1e46]: 用户评分：
+              - generic [ref=f1e47]: 暂无评分
+        - generic [ref=f1e48]:
+          - generic [ref=f1e141]: 基于动态计算的人类蛋白质科学高质量数据集V3.0
+          - generic [ref=f1e143]: 合规认证
+          - generic [ref=f1e49]: 描述： 本产品为九种蛋白质静态结构Fibroblast growth factor receptor 2、Peroxisome proliferator-activated receptor alpha、Peroxisome proliferator-activated receptor gamma、Signal transducer and activator of transcription 1-alpha/beta、Estrogen receptor、Vitamin D3 receptor、Histone deacetylase 1、NAD-dependent protein deacetylase sirtuin-1、Histone-lysine N-methyltransferase EZH2（以下简称为FGFR2、PPARA、PPARG、STAT1、ESR1、VDR、HDAC1、SIRT1、EZH2）与600个代表性分子片段的小分子结合后进行分子动力学模拟产生的大体系长时间模拟轨迹、可视化结果以及相应分析数据的数据集。
+          - generic [ref=f1e50]: 一口价
+          - generic [ref=f1e52]:
+            - generic [ref=f1e53]: 套餐
+            - radiogroup [ref=f1e148]:
+              - radio "【一口价】 6,000,000.00元" [checked] [ref=f1e149] [cursor=pointer]
+              - radio "【面议】" [ref=f1e151] [cursor=pointer]
+          - generic [ref=f1e55]:
+            - generic [ref=f1e56]:
+              - generic [ref=f1e57] [cursor=pointer]: 申请购买
+              - generic [ref=f1e58]:
+                - generic [ref=f1e59] [cursor=pointer]: 
+                - generic [ref=f1e60] [cursor=pointer]: 收藏
+            - generic [active] [ref=f1e155]: 咨询电话
+      - generic [ref=f1e160]:
+        - generic [ref=f1e161]:
+          - img "商家logo" [ref=f1e163]
+          - generic [ref=f1e164]:
+            - generic [ref=f1e165]: 长江科算（湖北）信息科技有限公司
+            - generic [ref=f1e167]: 数商类型： 数据处理及工具提供方、数据产品提供方
+        - generic [ref=f1e169] [cursor=pointer]:
+          - img "图标" [ref=f1e170]
+          - generic [ref=f1e171]: 进入店铺
+      - generic [ref=f1e62]:
+        - generic [ref=f1e63]:
+          - tablist [ref=f1e67]:
+            - tab " 详情介绍" [selected] [ref=f1e69]:
+              - generic [ref=f1e70]:
+                - generic [ref=f1e71]: 
+                - text: 详情介绍
+            - tab " 产品参数" [ref=f1e72]:
+              - generic [ref=f1e73]:
+                - generic [ref=f1e74]: 
+                - text: 产品参数
+            - tab " 使用案例" [ref=f1e75]:
+              - generic [ref=f1e76]:
+                - generic [ref=f1e77]: 
+                - text: 使用案例
+            - tab " 用户评价（0）" [ref=f1e172]:
+              - generic [ref=f1e79]:
+                - generic [ref=f1e80]: 
+                - text: 用户评价（0）
+          - generic:
+            - tabpanel " 详情介绍"
+        - generic [ref=f1e81]:
+          - generic [ref=f1e82]: 基本信息
+          - table [ref=f1e175]:
+            - rowgroup [ref=f1e176]:
+              - row [ref=f1e177]:
+                - rowheader "产品编号" [ref=f1e178]
+                - cell "421105117752016506..." [ref=f1e179]
+                - rowheader "产品供应商" [ref=f1e180]
+                - cell "长江科算（湖北）信息科技有限公司" [ref=f1e181]
+            - rowgroup [ref=f1e182]:
+              - row [ref=f1e183]:
+                - rowheader "商品分类" [ref=f1e184]
+                - cell "数据集" [ref=f1e185]
+                - rowheader "展示类型" [ref=f1e186]
+                - cell "-" [ref=f1e187]
+            - rowgroup [ref=f1e188]:
+              - row [ref=f1e189]:
+                - rowheader "交付方式" [ref=f1e190]
+                - cell "下载地址" [ref=f1e191]
+                - rowheader "数据更新频率" [ref=f1e192]
+                - cell "年更新" [ref=f1e193]
+            - rowgroup [ref=f1e194]:
+              - row [ref=f1e195]:
+                - rowheader "覆盖范围" [ref=f1e196]
+                - cell "全国" [ref=f1e197]
+                - rowheader "应用场景" [ref=f1e198]
+                - cell "人工智能,生物制造" [ref=f1e199]
+        - generic [ref=f1e85]:
+          - generic [ref=f1e86]: 来源信息
+          - table [ref=f1e202]:
+            - rowgroup [ref=f1e203]:
+              - row [ref=f1e204]:
+                - rowheader "数据类型" [ref=f1e205]
+                - cell "企业数据" [ref=f1e206]
+                - rowheader "来源方式" [ref=f1e207]
+                - cell "自产" [ref=f1e208]
+        - generic [ref=f1e89]:
+          - generic [ref=f1e90]: 服务说明
+          - table [ref=f1e211]:
+            - rowgroup [ref=f1e212]:
+              - row [ref=f1e213]:
+                - rowheader "提供测试" [ref=f1e214]
+                - cell "否" [ref=f1e215]
+                - rowheader "测试数量" [ref=f1e216]
+                - cell "0条" [ref=f1e217]
+            - rowgroup [ref=f1e218]:
+              - row [ref=f1e219]:
+                - rowheader "计费方式" [ref=f1e220]
+                - cell "-" [ref=f1e221]
+    - generic [ref=f1e93]:
+      - generic [ref=f1e95]:
+        - generic [ref=f1e96]:
+          - img "湖北省数据流通交易平台" [ref=f1e97] [cursor=pointer]
+          - generic [ref=f1e98]: 湖北省数据流通交易平台
+        - generic [ref=f1e99]:
+          - generic [ref=f1e100]:
+            - generic [ref=f1e101]: 友情链接
+            - generic [ref=f1e222]:
+              - link "湖北省数据流通综合服务门户" [ref=f1e223] [cursor=pointer]:
+                - /url: https://hubei-data.com
+              - link "湖北省数据存证平台" [ref=f1e224] [cursor=pointer]:
+                - /url: https://dce.hubei-data.com
+              - link "楚天数链" [ref=f1e225] [cursor=pointer]:
+                - /url: https://dce.hubei-data.com/chain
+              - link "湖北省数据产权登记平台" [ref=f1e226] [cursor=pointer]:
+                - /url: https://dpr.hubei-data.com
+              - link "湖北省数据局" [ref=f1e227] [cursor=pointer]:
+                - /url: https://sjj.hubei.gov.cn/
+          - generic [ref=f1e102]:
+            - generic [ref=f1e103]: 平台协议
+            - generic [ref=f1e228]:
+              - generic [ref=f1e229] [cursor=pointer]: 用户协议
+              - generic [ref=f1e230] [cursor=pointer]: 隐私政策
+          - generic [ref=f1e104]: 联系我们
+      - generic [ref=f1e108]:
+        - generic [ref=f1e109]: 版权所有 © 中部数据服务（湖北）有限公司
+        - link "鄂ICP备2025160894号-1" [ref=f1e231] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/#/Integrated/index
+  - tooltip "联系电话：13554191898" [ref=f1e232]

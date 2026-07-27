@@ -1,0 +1,4 @@
+interface:
+  display_name: "全国交易所数据集发现"
+  short_description: "按疾病和业务主题检索全国数据交易所并返回可追溯覆盖报告"
+  default_prompt: "Use $discover-exchange-datasets to search Chinese data exchanges for relevant datasets and report source coverage."

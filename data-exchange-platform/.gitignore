@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+!legacy/scraper-bytecode/*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Local environments and generated browser/runtime files
+.venv/
+node_modules/
+playwright-report/
+test-results/
+
+# Runtime state
+logs/
+tmp/
+*.log
+*.db-wal
+*.db-shm
+
+# Local secrets
+.env
+.env.*
+!.env.example
+storage/agent_secret.json
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

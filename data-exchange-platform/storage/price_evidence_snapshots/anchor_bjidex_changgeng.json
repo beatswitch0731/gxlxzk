@@ -1,0 +1,31 @@
+{
+  "benchmark_eligible": true,
+  "canonical_deal_key": "changgeng_y90_2025",
+  "captured_at": "2026-07-24T07:26:26.147887+00:00",
+  "claim_type": "transaction",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "derivation_note": "公开规模为约3000例，单价为近似值。",
+  "evidence_id": "anchor:bjidex_changgeng",
+  "evidence_score": 80,
+  "exclusion_reason": "缺少可归一的直接交易证据。",
+  "metadata": {
+    "note": ">200万元/~3000例，刷新北京纪录。北京市单例医疗数据资产交易纪录。",
+    "origin": "pricing.anchors"
+  },
+  "modality": "多模态融合",
+  "price_amount": 2000000,
+  "price_raw": "2000000",
+  "published_at": "2025-01",
+  "quantity": 3000,
+  "quantity_raw": "~3000例",
+  "source_authority": "official_transaction",
+  "source_id": "anchor:62885e2e101b",
+  "source_name": "北数所",
+  "source_url": "https://www.bjidex.com/platform",
+  "specialty": "肝癌",
+  "title": "清华长庚医院肝癌钇90治疗数据集",
+  "unit": "case",
+  "unit_price": 666.6666666666666,
+  "verification_status": "partially_verified"
+}

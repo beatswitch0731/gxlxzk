@@ -1,0 +1,32 @@
+{
+  "benchmark_eligible": true,
+  "canonical_deal_key": "minqing_3specialty_2026",
+  "captured_at": "2026-07-13T13:16:58.735835",
+  "claim_type": "listing",
+  "currency": "CNY",
+  "data_category": "综合医疗数据",
+  "date_confidence": "declared",
+  "evidence_id": "dataset:fjbde:fjbdex_minqing",
+  "evidence_score": 58,
+  "exclusion_reason": "",
+  "metadata": {
+    "confidence": "high",
+    "origin": "datasets",
+    "raw_json": ""
+  },
+  "modality": "文本EMR",
+  "price_amount": 450000.0,
+  "price_raw": "450000",
+  "published_at": "2026-01",
+  "quantity": 3,
+  "quantity_raw": "",
+  "source_authority": "reputable_secondary",
+  "source_id": "exchange:fjbde",
+  "source_name": "fjbde",
+  "source_url": "https://www.mqxww.com/html/35/20260119/696ddc735b9fa.shtml",
+  "specialty": "综合专病",
+  "title": "闽清县总医院3专科专病库数据集",
+  "unit": "specialty",
+  "unit_price": 150000.0,
+  "verification_status": "partially_verified"
+}

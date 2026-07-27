@@ -1,0 +1,467 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e5]:
+          - generic [ref=f2e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=f2e7]
+          - paragraph [ref=f2e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=f2e9]:
+          - button "刷新当前数据" [ref=f2e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=f2e11] [cursor=pointer]
+      - navigation "主要功能" [ref=f2e12]:
+        - button "总览" [ref=f2e13] [cursor=pointer]
+        - button "全国找数据" [ref=f2e14] [cursor=pointer]
+        - button "商务机会" [ref=f2e15] [cursor=pointer]
+        - button "价格决策" [ref=f2e16] [cursor=pointer]
+        - button "产业情报" [ref=f2e17] [cursor=pointer]
+        - button "数据运营" [ref=f2e18] [cursor=pointer]
+      - generic [ref=f2e19]:
+        - generic [ref=f2e20]: 实时联网与自动调度正常
+        - generic [ref=f2e23]: 22/22 家交易所有结构化索引 · 22 家索引新鲜 · 严格结果仅含可打开详情
+    - main [ref=f2e24]:
+      - text: 公开市场证据
+      - generic [ref=f2e122]:
+        - generic [ref=f2e123]:
+          - generic [ref=f2e124]:
+            - heading "全国找数据" [level=2] [ref=f2e125]
+            - paragraph [ref=f2e126]: 先按疾病、模态或机构检索全国交易所，再查看平台已收录的数据目录。
+          - generic [ref=f2e127]: 结果均可追溯至来源链接、抓取时间和原始快照
+        - generic [ref=f2e128]:
+          - generic [ref=f2e129]:
+            - button "全国交易所检索" [ref=f2e130] [cursor=pointer]
+            - button "已收录数据目录" [ref=f2e131] [cursor=pointer]
+          - generic [ref=f2e132]:
+            - generic [ref=f2e133]:
+              - generic [ref=f2e134]:
+                - generic [ref=f2e135]:
+                  - generic [ref=f2e136]: 跨交易所发现
+                  - strong [ref=f2e137]: 全国数据交易所实时检索
+                - generic [ref=f2e138]: 可联网刷新
+              - paragraph [ref=f2e140]: 按疾病、模态、机构或数据主题查询。系统并发刷新支持定向检索的公开交易所，并保留本次来源快照。
+              - generic [ref=f2e141]:
+                - textbox "疾病、模态、机构或数据主题" [ref=f2e142]: 安全隐患
+                - generic [ref=f2e143]:
+                  - checkbox "高质量数据集" [ref=f2e144]
+                  - text: 高质量数据集
+                - generic [ref=f2e145]:
+                  - checkbox "本次强制联网" [ref=f2e146]
+                  - text: 本次强制联网
+                - button "实时检索" [ref=f2e167] [cursor=pointer]
+              - generic "常用检索示例" [ref=f2e148]:
+                - generic [ref=f2e149]: 常用：
+                - button "前列腺" [ref=f2e150] [cursor=pointer]
+                - button "肺癌影像" [ref=f2e151] [cursor=pointer]
+                - button "病理切片" [ref=f2e152] [cursor=pointer]
+                - button "真实世界数据" [ref=f2e153] [cursor=pointer]
+              - paragraph [ref=f2e154]: 强制联网通常需要 5-15 秒。平台不绕过登录或付费访问；未检出不等于全国不存在。
+            - generic [ref=f2e155]:
+              - generic [ref=f2e168]:
+                - generic [ref=f2e169]:
+                  - strong [ref=f2e170]: 发现主题匹配
+                  - generic [ref=f2e171]: 主题 安全隐患 · 扩展词 安全隐患 · 完成 2026/7/25 13:05:07
+                - generic [ref=f2e172]: 已执行当前检索
+              - generic [ref=f2e173]:
+                - generic [ref=f2e174]:
+                  - text: 登记交易所
+                  - strong [ref=f2e175]: "22"
+                - generic [ref=f2e176]:
+                  - text: 索引可检索
+                  - strong [ref=f2e177]: "22"
+                - generic [ref=f2e178]:
+                  - text: 本次成功
+                  - strong [ref=f2e179]: "12"
+                - generic [ref=f2e180]:
+                  - text: 本次失败
+                  - strong [ref=f2e181]: "0"
+                - generic [ref=f2e182]:
+                  - text: 主题匹配
+                  - strong [ref=f2e183]: "20"
+              - generic [ref=f2e184]:
+                - strong [ref=f2e185]: 详情页级严格口径
+                - text: ：只展示可直达且带稳定产品 ID 的交易所单产品详情页；首页、市场列表、搜索页、新闻页以及失效/下架记录全部排除。本次排除 5 条。
+              - generic [ref=f2e186]:
+                - generic [ref=f2e187]: 上海数据交易所 本次无结果
+                - generic [ref=f2e188]: 北京国际大数据交易所 本次无结果
+                - generic [ref=f2e189]: 华东江苏大数据交易中心 正常
+                - generic [ref=f2e190]: 北部湾大数据交易中心 正常
+                - generic [ref=f2e191]: 安徽省数据交易所 正常
+                - generic [ref=f2e192]: 杭州数据交易所 正常
+                - generic [ref=f2e193]: 德阳数据交易中心 正常
+                - generic [ref=f2e194]: 广州数据交易所 正常
+                - generic [ref=f2e195]: 深圳数据交易所 正常
+                - generic [ref=f2e196]: 福建大数据交易所 正常
+                - generic [ref=f2e197]: 山东数据交易中心 正常
+                - generic [ref=f2e198]: 长春数据交易中心 本次无结果
+                - generic [ref=f2e199]: 江苏省数据交易所 本次无结果
+                - generic [ref=f2e200]: 西部数据交易中心 正常
+                - generic [ref=f2e201]: 浙江大数据交易中心 正常
+                - generic [ref=f2e202]: 陕西丝路数据交易平台 正常
+              - article [ref=f2e203]:
+                - generic [ref=f2e204]:
+                  - generic [ref=f2e205]: 交易所单产品详情页
+                  - generic [ref=f2e206]: 精确
+                  - generic [ref=f2e207]: 存在质量信号
+                - link "兴旺数据消防通道安全隐患智能监测" [ref=f2e208] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=8148
+                - generic [ref=f2e209]: 广州数据交易所 · 肇庆高新区兴旺数据有限公司 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e210]: 依托无人机飞行采集到的数据，通过消防通道堵塞识别算法和障碍物乱堆乱放识别算法，智能发现堵塞原因，并将相关信息推送到管理系统平台，为园区、厂区等场景的安全管理部门提供标准化数据服务。
+                - generic [ref=f2e211]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e212]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e213]:
+                  - strong [ref=f2e214]: 联系入口
+                  - generic [ref=f2e215]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e216] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=8148
+                - generic [ref=f2e217]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e218]:
+                - generic [ref=f2e219]:
+                  - generic [ref=f2e220]: 交易所单产品详情页
+                  - generic [ref=f2e221]: 官方详情接口已复核
+                  - generic [ref=f2e222]: 精确
+                  - generic [ref=f2e223]: 质量信息不足
+                - link "安全隐患数据" [active] [ref=f2e224] [cursor=pointer]:
+                  - /url: https://www.bbgdex.com:9003/newDataMall/product/detail/?id=3064&goodsCode=GP25122500102&zoneNo=&title=%E5%AE%89%E5%85%A8%E9%9A%90%E6%82%A3%E6%95%B0%E6%8D%AE&zoneName=
+                - generic [ref=f2e225]: 北部湾大数据交易中心 · 广西计算中心有限责任公司 · 抓取 2026/7/25 13:04:48
+                - generic [ref=f2e226]: 安全隐患数据用于汇总企业安全管理全过程信息，涵盖隐患排查、整改跟踪、监督检查、教育培训、事故及应急等内容。通过数据化管理形成安全台账和闭环记录，帮助企业及时掌握风险情况，提升隐患治理效率，推动安全管理规范化、精细化。
+                - generic [ref=f2e227]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e228]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e229]:
+                  - strong [ref=f2e230]: 联系入口
+                  - generic [ref=f2e231]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e232] [cursor=pointer]:
+                    - /url: https://www.bbgdex.com:9003/newDataMall/product/detail/?id=3064&goodsCode=GP25122500102&zoneNo=&title=%E5%AE%89%E5%85%A8%E9%9A%90%E6%82%A3%E6%95%B0%E6%8D%AE&zoneName=
+                - generic [ref=f2e233]: 匹配词：安全隐患 · 来源证据分 95
+              - article [ref=f2e234]:
+                - generic [ref=f2e235]:
+                  - generic [ref=f2e236]: 交易所单产品详情页
+                  - generic [ref=f2e237]: 精确
+                  - generic [ref=f2e238]: 质量信息不足
+                - link "阳江市对学校校舍或者其他教育教学设施设备存在重大安全隐患未及时采取措施的的处罚信息" [ref=f2e239] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=79368
+                - generic [ref=f2e240]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e241]: 该数据是阳江市阳东区2023年对学校校舍或者其他教育教学设施、设备存在重大安全隐患，未及时采取措施的的处罚办事指南信息，包含了基本信息、实施主体、服务范围和条件限制等信息项，并以此为基础对变动情况进行跟踪、采集、分析、预测、公布的活动，并采取持续监测等手段，加强对数据分析，提高数据的时效性和准确性。
+                - generic [ref=f2e242]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e243]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e244]:
+                  - strong [ref=f2e245]: 联系入口
+                  - generic [ref=f2e246]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e247] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=79368
+                - generic [ref=f2e248]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e249]:
+                - generic [ref=f2e250]:
+                  - generic [ref=f2e251]: 交易所单产品详情页
+                  - generic [ref=f2e252]: 精确
+                  - generic [ref=f2e253]: 质量信息不足
+                - link "惠州市惠城区组织参加全省铁路沿线安全隐患专题会议信息" [ref=f2e254] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=60122
+                - generic [ref=f2e255]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e256]: 该数据包含了广东省惠州市惠城区应急管理局2022年至今组织参加全省铁路沿线安全隐患专题会议信息，应用于惠城区组织参加全省铁路沿线安全隐患专题会议业务场景。经由惠城区应急管理局记录而成的数据。
+                - generic [ref=f2e257]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e258]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e259]:
+                  - strong [ref=f2e260]: 联系入口
+                  - generic [ref=f2e261]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e262] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=60122
+                - generic [ref=f2e263]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e264]:
+                - generic [ref=f2e265]:
+                  - generic [ref=f2e266]: 交易所单产品详情页
+                  - generic [ref=f2e267]: 精确
+                  - generic [ref=f2e268]: 质量信息不足
+                - link "惠州市惠城区组织参加全省铁路沿线安全隐患专题会议数据信息" [ref=f2e269] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=60111
+                - generic [ref=f2e270]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e271]: 该数据包含了广东省惠州市惠城区2022年至今参加全省铁路沿线安全隐患专题会议信息，应用于惠城区组织参加全省铁路沿线安全隐患专题会议业务场景。经由惠城区应急管理局记录而成的数据。
+                - generic [ref=f2e272]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e273]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e274]:
+                  - strong [ref=f2e275]: 联系入口
+                  - generic [ref=f2e276]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e277] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=60111
+                - generic [ref=f2e278]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e279]:
+                - generic [ref=f2e280]:
+                  - generic [ref=f2e281]: 交易所单产品详情页
+                  - generic [ref=f2e282]: 精确
+                  - generic [ref=f2e283]: 质量信息不足
+                - link "广州地铁轨道交通建设工程安全隐患条目库数据产品" [ref=f2e284] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=7354
+                - generic [ref=f2e285]: 广州数据交易所 · 广州地铁集团有限公司 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e286]: 广州地铁轨道交通建设工程安全隐患条目库整合了安全隐患排查标准及其适用的轨道建设场景等数据，轨道交通企业可利用该产品训练安全管理人工智能助手，将其集成至轨道交通建设工程项目全流程中，赋能安全隐患排查。
+                - generic [ref=f2e287]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e288]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e289]:
+                  - strong [ref=f2e290]: 联系入口
+                  - generic [ref=f2e291]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e292] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=7354
+                - generic [ref=f2e293]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e294]:
+                - generic [ref=f2e295]:
+                  - generic [ref=f2e296]: 交易所单产品详情页
+                  - generic [ref=f2e297]: 精确
+                  - generic [ref=f2e298]: 质量信息不足
+                - link "工地安全隐患数据集" [ref=f2e299] [cursor=pointer]:
+                  - /url: https://mall.hzdex.cn/data-exchange/112109600193351
+                - generic [ref=f2e300]: 杭州数据交易所 · 浙江蓝宸数联科技有限公司 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e301]: 用于智慧工地安全隐患图文大模型训练，能够实现工地场景描述、隐患分析、隐患等级、参考依据、整改措施等输出，从而提升工地安全隐患的检出效率，降低安全隐患监管人力。
+                - generic [ref=f2e302]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e303]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e304]:
+                  - strong [ref=f2e305]: 联系入口
+                  - generic [ref=f2e306]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e307] [cursor=pointer]:
+                    - /url: https://mall.hzdex.cn/data-exchange/112109600193351
+                - generic [ref=f2e308]: 匹配词：安全隐患 · 来源证据分 75
+              - article [ref=f2e309]:
+                - generic [ref=f2e310]:
+                  - generic [ref=f2e311]: 交易所单产品详情页
+                  - generic [ref=f2e312]: 官方详情接口已复核
+                  - generic [ref=f2e313]: 强匹配
+                  - generic [ref=f2e314]: 质量信息不足
+                - link "智慧公寓数据平台" [ref=f2e315] [cursor=pointer]:
+                  - /url: https://ditm.zjdex.com/data-service/product-details?id=2036274612620533761&productType=6
+                - generic [ref=f2e316]: 浙江大数据交易中心 · 宁波市方升智能科技有限公司 · 抓取 2026/7/25 13:04:51
+                - generic [ref=f2e317]: 通过物联网设备实时采集水电表、门禁、消防、环境等信息，结合大数据分析形成运营看板，直观呈现入住率、收支流水、设备状态、投诉处理等关键指标，降低人工成本，减少安全隐患。
+                - generic [ref=f2e318]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e319]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e320]:
+                  - strong [ref=f2e321]: 联系入口
+                  - generic [ref=f2e322]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e323] [cursor=pointer]:
+                    - /url: https://ditm.zjdex.com/data-service/product-details?id=2036274612620533761&productType=6
+                - generic [ref=f2e324]: 匹配词：安全隐患 · 来源证据分 95
+              - article [ref=f2e325]:
+                - generic [ref=f2e326]:
+                  - generic [ref=f2e327]: 交易所单产品详情页
+                  - generic [ref=f2e328]: 官方详情接口已复核
+                  - generic [ref=f2e329]: 强匹配
+                  - generic [ref=f2e330]: 质量信息不足
+                - link "县域网络安全服务" [ref=f2e331] [cursor=pointer]:
+                  - /url: https://ditm.zjdex.com/data-service/product-details?id=1848969321786318850&productType=6
+                - generic [ref=f2e332]: 浙江大数据交易中心 · 中国联合网络通信有限公司嘉兴市分公司 · 抓取 2026/7/24 23:32:04
+                - generic [ref=f2e333]: 根据省数据局相关安全要求，提供网络安全服务，形成标准网络安全风险报告，并针对风险单位进行通报预警，督促完成风险整改工作，并组织复测及回头看，确保安全隐患整改到位。
+                - generic [ref=f2e334]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e335]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e336]:
+                  - strong [ref=f2e337]: 联系入口
+                  - generic [ref=f2e338]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e339] [cursor=pointer]:
+                    - /url: https://ditm.zjdex.com/data-service/product-details?id=1848969321786318850&productType=6
+                - generic [ref=f2e340]: 匹配词：安全隐患 · 来源证据分 95
+              - article [ref=f2e341]:
+                - generic [ref=f2e342]:
+                  - generic [ref=f2e343]: 交易所单产品详情页
+                  - generic [ref=f2e344]: 官方详情接口已复核
+                  - generic [ref=f2e345]: 强匹配
+                  - generic [ref=f2e346]: 质量信息不足
+                - link "海亮教育智慧后勤数据宝" [ref=f2e347] [cursor=pointer]:
+                  - /url: https://ditm.zjdex.com/data-service/product-details?id=1801432820664180738&productType=6
+                - generic [ref=f2e348]: 浙江大数据交易中心 · 杭州海亮数字科技有限公司 · 抓取 2026/7/24 23:32:04
+                - generic [ref=f2e349]: 针对基础教育学生饮食营养情况、校园安全隐患情况、后勤健康情况进行系统性分析，为中小学、后勤运营企业提供数据分析支撑。
+                - generic [ref=f2e350]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e351]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e352]:
+                  - strong [ref=f2e353]: 联系入口
+                  - generic [ref=f2e354]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e355] [cursor=pointer]:
+                    - /url: https://ditm.zjdex.com/data-service/product-details?id=1801432820664180738&productType=6
+                - generic [ref=f2e356]: 匹配词：安全隐患 · 来源证据分 95
+              - article [ref=f2e357]:
+                - generic [ref=f2e358]:
+                  - generic [ref=f2e359]: 交易所单产品详情页
+                  - generic [ref=f2e360]: 官方详情接口已复核
+                  - generic [ref=f2e361]: 强匹配
+                  - generic [ref=f2e362]: 质量信息不足
+                - link "代码审计服务" [ref=f2e363] [cursor=pointer]:
+                  - /url: https://ditm.zjdex.com/data-service/product-details?id=1740670147400245249&productType=6
+                - generic [ref=f2e364]: 浙江大数据交易中心 · 杭州渡安科技有限公司 · 抓取 2026/7/24 23:32:04
+                - generic [ref=f2e365]: 专业代码审计服务，深入分析源代码，识别潜在漏洞和安全隐患，提供详尽报告和定制化建议，确保软件系统强固无缺。
+                - generic [ref=f2e366]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e367]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e368]:
+                  - strong [ref=f2e369]: 联系入口
+                  - generic [ref=f2e370]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e371] [cursor=pointer]:
+                    - /url: https://ditm.zjdex.com/data-service/product-details?id=1740670147400245249&productType=6
+                - generic [ref=f2e372]: 匹配词：安全隐患 · 来源证据分 95
+              - article [ref=f2e373]:
+                - generic [ref=f2e374]:
+                  - generic [ref=f2e375]: 交易所单产品详情页
+                  - generic [ref=f2e376]: 强匹配
+                  - generic [ref=f2e377]: 质量信息不足
+                - link "揭阳市普宁市雷电防护装置日常监督检查数据目录" [ref=f2e378] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=97240
+                - generic [ref=f2e379]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e380]: 该数据是揭阳市普宁市气象局产生的2023年1-6月雷电防护装置日常监督检查信息，对普宁市区域内易燃易爆等场所进行防雷安全日常监督检查，有利于提高企业的防雷安全意识，提升防雷安全防御能力，消除防雷安全隐患。
+                - generic [ref=f2e381]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e382]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e383]:
+                  - strong [ref=f2e384]: 联系入口
+                  - generic [ref=f2e385]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e386] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=97240
+                - generic [ref=f2e387]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e388]:
+                - generic [ref=f2e389]:
+                  - generic [ref=f2e390]: 交易所单产品详情页
+                  - generic [ref=f2e391]: 强匹配
+                  - generic [ref=f2e392]: 质量信息不足
+                - link "阳江市对校车安全的检查信息" [ref=f2e393] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=79372
+                - generic [ref=f2e394]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e395]: 该数据是阳江市阳东区2022年对校车安全的检查办事指南信息，包含了基本信息、实施主体、服务范围和条件限制等信息项。县级以上人民政府教育行政部门应当加强校车安全管理工作的监管工作，督促学校做好校车安全源头管理和安全隐患排查，对学校的安全教育及应急演练开展情况进行检查，指导监督学校建立校车安全管理工作制度、应急预案和安全管理台账。
+                - generic [ref=f2e396]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e397]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e398]:
+                  - strong [ref=f2e399]: 联系入口
+                  - generic [ref=f2e400]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e401] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=79372
+                - generic [ref=f2e402]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e403]:
+                - generic [ref=f2e404]:
+                  - generic [ref=f2e405]: 交易所单产品详情页
+                  - generic [ref=f2e406]: 强匹配
+                  - generic [ref=f2e407]: 质量信息不足
+                - link "河源市对小水电站运行管理安全生产情况的检查信息" [ref=f2e408] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=72834
+                - generic [ref=f2e409]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e410]: 该数据包含了2022年以来河源市水务局对小水电站运行管理安全生产情况的检查信息，包括对在建工程防汛安全暨重点监管小水电安全隐患抽查工作情况等内容。
+                - generic [ref=f2e411]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e412]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e413]:
+                  - strong [ref=f2e414]: 联系入口
+                  - generic [ref=f2e415]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e416] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=72834
+                - generic [ref=f2e417]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e418]:
+                - generic [ref=f2e419]:
+                  - generic [ref=f2e420]: 交易所单产品详情页
+                  - generic [ref=f2e421]: 强匹配
+                  - generic [ref=f2e422]: 质量信息不足
+                - link "河源市对汛前防汛组织检查信息" [ref=f2e423] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=72832
+                - generic [ref=f2e424]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e425]: 该数据包含了自2022年以来，河源市水务局对汛前防汛组织检查信息，包括了对水库电站安全隐患“一线三排、日常维护、值班值守、消除安全隐患的监督检查。
+                - generic [ref=f2e426]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e427]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e428]:
+                  - strong [ref=f2e429]: 联系入口
+                  - generic [ref=f2e430]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e431] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=72832
+                - generic [ref=f2e432]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e433]:
+                - generic [ref=f2e434]:
+                  - generic [ref=f2e435]: 交易所单产品详情页
+                  - generic [ref=f2e436]: 强匹配
+                  - generic [ref=f2e437]: 质量信息不足
+                - link "惠州市惠城区交通运输安全小程序企业填报表信息" [ref=f2e438] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=59664
+                - generic [ref=f2e439]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e440]: 该数据包含了惠州市惠城区交通运输安全小程序企业填报表信息，信息项包含了、公司id、表单数据、待审核，通过、未阅读，已阅读、资质;、负责人、驾驶人、安全隐患、安全会议、上报时间、源ID等
+                - generic [ref=f2e441]:
+                  - text: 公开价格：有条件开放
+                  - generic [ref=f2e442]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e443]:
+                  - strong [ref=f2e444]: 联系入口
+                  - generic [ref=f2e445]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e446] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=59664
+                - generic [ref=f2e447]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e448]:
+                - generic [ref=f2e449]:
+                  - generic [ref=f2e450]: 交易所单产品详情页
+                  - generic [ref=f2e451]: 强匹配
+                  - generic [ref=f2e452]: 质量信息不足
+                - link "茂名市电白区管道天然气经营企业抢险电话信息" [ref=f2e453] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=50532
+                - generic [ref=f2e454]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e455]: 该数据包含2003年企业开业至今电白区管道天然气经营企业抢险电话信息，客户可以利用该电话信息致电于电白区管道天然气有限公司工作人员咨询有关管道天然气的相关安全隐患问题等。
+                - generic [ref=f2e456]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e457]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e458]:
+                  - strong [ref=f2e459]: 联系入口
+                  - generic [ref=f2e460]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e461] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=50532
+                - generic [ref=f2e462]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e463]:
+                - generic [ref=f2e464]:
+                  - generic [ref=f2e465]: 交易所单产品详情页
+                  - generic [ref=f2e466]: 强匹配
+                  - generic [ref=f2e467]: 质量信息不足
+                - link "佛山市禅城区行政强制实施清单信息" [ref=f2e468] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=33814
+                - generic [ref=f2e469]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e470]: 该数据包含行政强制实施清单涵盖了对有证据证明不符合食品安全标准或者有证据证明存在安全隐患以及用于违法生产经营的食品、食用农产品、食品添加剂、食品相关产品的查封扣押行政强制措施、对违法从事生产经营活动的场所查封的行政强制措施、对有证据证明是侵犯奥林匹克标志专有权的物品进行扣押、对有证据证明是侵犯奥林匹克标志专有权的物品进行查封等数据
+                - generic [ref=f2e471]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e472]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e473]:
+                  - strong [ref=f2e474]: 联系入口
+                  - generic [ref=f2e475]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e476] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=33814
+                - generic [ref=f2e477]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e478]:
+                - generic [ref=f2e479]:
+                  - generic [ref=f2e480]: 交易所单产品详情页
+                  - generic [ref=f2e481]: 强匹配
+                  - generic [ref=f2e482]: 质量信息不足
+                - link "惠州市企业隐患自查自纠信息" [ref=f2e483] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=9213
+                - generic [ref=f2e484]: 广州数据交易所 · 开放广东 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e485]: 该数据包含了惠州市2021年至今，应用于惠州市应急局收集的安全生产检查工作记录的企业安全隐患信息，以及企业自行整改的情况信息的业务场景。经由惠州市电子证照系统记录而成的数据，
+                - generic [ref=f2e486]:
+                  - text: 公开价格：无条件开放
+                  - generic [ref=f2e487]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e488]:
+                  - strong [ref=f2e489]: 联系入口
+                  - generic [ref=f2e490]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e491] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=9213
+                - generic [ref=f2e492]: 匹配词：安全隐患 · 来源证据分 85
+              - article [ref=f2e493]:
+                - generic [ref=f2e494]:
+                  - generic [ref=f2e495]: 交易所单产品详情页
+                  - generic [ref=f2e496]: 强匹配
+                  - generic [ref=f2e497]: 质量信息不足
+                - link "数据安全风险评估" [ref=f2e498] [cursor=pointer]:
+                  - /url: https://www.cantonde.com/sjjy.html#/detail?id=1581
+                - generic [ref=f2e499]: 广州数据交易所 · 广州竞远安全技术股份有限公司 · 抓取 2026/7/25 13:04:49
+                - generic [ref=f2e500]: 数据安全风险评估：对企业数据安全管理、数据安全技术、数据全生命周期处理活动、个人信息保护等进行风险评估，发现安全隐患并提出整改建议，促进企业健全数据安全管理工作体系，完善各项技术措施和保护能力。
+                - generic [ref=f2e501]:
+                  - text: 公开价格：面议 · 可议价
+                  - generic [ref=f2e502]: 缺少可验证数量与计价单位，不能换算为每例市场价。
+                - generic [ref=f2e503]:
+                  - strong [ref=f2e504]: 联系入口
+                  - generic [ref=f2e505]: 详情页未公开联系人，请通过供应方或交易所产品详情页联系。
+                  - link "打开交易所单产品详情页 →" [ref=f2e506] [cursor=pointer]:
+                    - /url: https://www.cantonde.com/sjjy.html#/detail?id=1581
+                - generic [ref=f2e507]: 匹配词：安全隐患 · 来源证据分 85
+              - generic [ref=f2e508]: 公开索引覆盖率 100%；本次可定向刷新 16 个，另有 6 个旧版来源使用最近索引、0 个仅监测入口暂不能结构化检索。检索覆盖仅限公开页面、官方接口和已维护采集器，不绕过登录或付费访问。 结果只展示可直达且带稳定产品 ID 的交易所单产品详情页；首页、市场列表、搜索页、新闻页、登记目录和失效/下架记录不进入结果。 未检出只能表述为“当前索引和本次可检索来源未发现”，不能证明全国不存在。 只有来源明确写出“高质量数据集”时才标记为官方/来源质量声明。 联系方式仅来自官方公开字段；未公开的产品需通过来源链接联系交易所或供应方。
+    - generic [ref=f2e71]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=f2e72] [cursor=pointer]

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- style="font-size: 80px;" -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- <link rel="icon" href="/left.png"> -->
+  <!-- <link rel="icon" href="./src/assets/image/left.png"> -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+  
+  <script src="/axios.min.js?{sourceMap:true}"></script>
+  <script src="/yidun-captcha.js"></script>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  <link rel="icon" href="#">
+  <title></title>
+  <script type="module" crossorigin src="/assets/index-07a5ecd7.js"></script>
+  <link rel="stylesheet" href="/assets/index-987e7f56.css">
+</head>
+<style>
+  #app {
+    background-image: linear-gradient(0deg, #f2f7fb 0%, #f5f8fb 56%, #f8f8fb 100%);
+    /* background-color: red; */
+  }
+</style>
+
+<body>
+  <div id="app" style="min-width: 16.25rem;"></div>
+  
+  <script>
+    let baseUrl = ''
+    if (true) {
+      if (location.href.includes('localhost')) {
+        baseUrl = '/dev-api'
+      } else {
+        baseUrl = ''
+      }
+    }
+    let searchDescription = '数据交易服务平台旨在面向数据供需方提供交易所核心服务和数商增值服务，提高数据交易市场协同效率，繁荣数商生态。'
+    let searchKeywords = '交易服务,数据要素,交易撮合,服务生态,活动资讯'
+    window.onload = function () {
+      axios.get(`${baseUrl}/dtxp/site-info-properties/query`)
+        .then(response => {
+          if (response.data.code === 200) {
+            const data = response.data;
+            document.title = data.data.siteName;
+            document.querySelector('link[rel="icon"]').href = baseUrl + data.data.iconFileUrl
+            localStorage.setItem('projectName', data.data.siteName);
+            const metaDescription = document.querySelector('meta[name="description"]');
+            const metaKeywords = document.querySelector('meta[name="keywords"]');
+            if (metaDescription) {
+              metaDescription.setAttribute('content', data.data.siteDec);
+            }
+            if (metaKeywords) {
+              metaKeywords.setAttribute('content', data.data.siteKeyWords);
+            }
+          }
+        })
+        .catch(error => {
+          console.error(error);
+        });
+    }    
+  </script>
+  <script>
+    var _hmt = _hmt || [];
+    (function () {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?f51a99654ee6486d205dbab4e997768b";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(hm, s);
+    })();
+    // var _hmt = _hmt || [];
+    // (function () {
+    //   var hm = document.createElement("script");
+    //   hm.src = "https://hm.baidu.com/hm.js?4a6e6878538254a2578d9f3c5f43a81c";
+    //   var s = document.getElementsByTagName("script")[0];
+    //   s.parentNode.insertBefore(hm, s);
+    // })();
+  </script>
+</body>
+
+</html>

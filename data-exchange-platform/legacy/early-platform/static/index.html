@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国数据交易所 · 医疗数据集聚合平台</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .price-fixed { color: #059669; font-weight: 600; }
+        .price-negotiable { color: #d97706; }
+        .price-free { color: #2563eb; }
+        .price-unknown { color: #6b7280; }
+        .source-url { font-size: 0.75rem; color: #6b7280; }
+        .source-url:hover { color: #2563eb; }
+        .tag { font-size: 0.75rem; padding: 0.125rem 0.5rem; border-radius: 9999px; }
+        .tag-exchange { background: #eff6ff; color: #1e40af; }
+        .tag-subcategory { background: #f0fdf4; color: #166534; }
+        .tag-price { background: #fff7ed; color: #c2410c; }
+        tr:hover { background: #f9fafb; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <div class="max-w-7xl mx-auto px-4 py-6">
+        <!-- Header -->
+        <div class="mb-6">
+            <h1 class="text-2xl font-bold text-gray-900">中国数据交易所 · 医疗数据集聚合平台</h1>
+            <p class="text-sm text-gray-600 mt-1">实时聚合全国数据交易所医疗数据集，明码标价与面议分类展示，每条数据均可溯源。</p>
+        </div>
+
+        <!-- Stats -->
+        <div id="stats" class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-6"></div>
+
+        <!-- Filters -->
+        <div class="bg-white rounded-lg shadow p-4 mb-6">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <div>
+                    <label class="block text-xs font-medium text-gray-700 mb-1">关键词</label>
+                    <input type="text" id="keyword" placeholder="数据集/医院/疾病..." class="w-full border rounded px-3 py-2 text-sm" onkeydown="if(event.key==='Enter')loadDatasets()">
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-gray-700 mb-1">交易所</label>
+                    <select id="exchange" class="w-full border rounded px-3 py-2 text-sm">
+                        <option value="">全部</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-gray-700 mb-1">价格类型</label>
+                    <select id="price_type" class="w-full border rounded px-3 py-2 text-sm">
+                        <option value="">全部</option>
+                        <option value="fixed">明码标价</option>
+                        <option value="negotiable">面议</option>
+                        <option value="free">免费</option>
+                        <option value="unknown">未知</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-gray-700 mb-1">排序</label>
+                    <select id="sort_by" class="w-full border rounded px-3 py-2 text-sm">
+                        <option value="captured_at">采集时间</option>
+                        <option value="price_value">价格</option>
+                        <option value="release_date">发布时间</option>
+                        <option value="title">名称</option>
+                    </select>
+                </div>
+                <div class="flex items-end gap-2">
+                    <button onclick="loadDatasets()" class="flex-1 bg-blue-600 text-white text-sm px-4 py-2 rounded hover:bg-blue-700">查询</button>
+                    <button onclick="resetFilters()" class="bg-gray-200 text-gray-700 text-sm px-4 py-2 rounded hover:bg-gray-300">重置</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="bg-white rounded-lg shadow overflow-hidden">
+            <div class="p-3 border-b bg-gray-50 flex justify-between items-center">
+                <span class="text-sm font-medium text-gray-700">结果列表 <span id="total_label" class="text-gray-500 font-normal">(0)</span></span>
+                <div class="flex gap-2">
+                    <button onclick="triggerCrawl('hzdex')" class="text-xs bg-green-600 text-white px-3 py-1 rounded hover:bg-green-700">立即抓取杭数所</button>
+                    <button onclick="exportCSV()" class="text-xs bg-gray-600 text-white px-3 py-1 rounded hover:bg-gray-700">导出CSV</button>
+                </div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead class="bg-gray-100 text-gray-700">
+                        <tr>
+                            <th class="px-4 py-2 text-left">数据集名称</th>
+                            <th class="px-4 py-2 text-left">提供方</th>
+                            <th class="px-4 py-2 text-left">交易所</th>
+                            <th class="px-4 py-2 text-left">细分</th>
+                            <th class="px-4 py-2 text-right">价格</th>
+                            <th class="px-4 py-2 text-left">数据量</th>
+                            <th class="px-4 py-2 text-left">更新时间</th>
+                            <th class="px-4 py-2 text-left">来源</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results"></tbody>
+                </table>
+            </div>
+            <div id="pagination" class="p-3 border-t bg-gray-50 flex justify-between items-center"></div>
+        </div>
+
+        <!-- Footer -->
+        <div class="mt-6 text-xs text-gray-500">
+            <p>说明：本平台数据来自各交易所公开页面，价格以“面议”为主；明码标价数据会按人民币元统一显示。所有数据均带 source_url 与 captured_at 可溯源。</p>
+        </div>
+    </div>
+
+    <script>
+        const API = window.location.origin;
+        let currentPage = 1, pageSize = 20, total = 0;
+
+        async function loadStats() {
+            try {
+                const res = await fetch(`${API}/api/stats`);
+                const s = await res.json();
+                const html = `
+                    <div class="bg-white rounded shadow p-3"><div class="text-2xl font-bold text-blue-600">${s.total}</div><div class="text-xs text-gray-600">医疗数据集</div></div>
+                    <div class="bg-white rounded shadow p-3"><div class="text-2xl font-bold text-green-600">${s.fixed_price_stats.count}</div><div class="text-xs text-gray-600">明码标价</div></div>
+                    <div class="bg-white rounded shadow p-3"><div class="text-2xl font-bold text-amber-600">${(s.by_price_type.find(p=>p.price_type==='negotiable')||{}).cnt||0}</div><div class="text-xs text-gray-600">面议</div></div>
+                    <div class="bg-white rounded shadow p-3"><div class="text-2xl font-bold text-purple-600">${s.by_exchange.length}</div><div class="text-xs text-gray-600">接入交易所</div></div>
+                    <div class="bg-white rounded shadow p-3"><div class="text-2xl font-bold text-gray-800">${s.fixed_price_stats.avg ? Math.round(s.fixed_price_stats.avg).toLocaleString() : '-'}</div><div class="text-xs text-gray-600">均价（元）</div></div>
+                `;
+                document.getElementById('stats').innerHTML = html;
+            } catch (e) { console.error('stats', e); }
+        }
+
+        async function loadExchanges() {
+            try {
+                const res = await fetch(`${API}/api/exchanges?status=active`);
+                const data = await res.json();
+                const sel = document.getElementById('exchange');
+                data.forEach(e => {
+                    const opt = document.createElement('option');
+                    opt.value = e.exchange_id;
+                    opt.textContent = `${e.province}·${e.name}`;
+                    sel.appendChild(opt);
+                });
+            } catch (e) { console.error('exchanges', e); }
+        }
+
+        function buildPriceClass(type) {
+            return type === 'fixed' ? 'price-fixed' : type === 'negotiable' ? 'price-negotiable' : type === 'free' ? 'price-free' : 'price-unknown';
+        }
+        function formatPrice(item) {
+            if (item.price_type === 'fixed') return `${item.price_value.toLocaleString()} ${item.price_unit || '元'}`;
+            if (item.price_type === 'free') return '免费';
+            if (item.price_type === 'negotiable') return '面议';
+            return item.price_raw || '未知';
+        }
+
+        async function loadDatasets(page = 1) {
+            currentPage = page;
+            const params = new URLSearchParams();
+            const keyword = document.getElementById('keyword').value;
+            const exchange = document.getElementById('exchange').value;
+            const priceType = document.getElementById('price_type').value;
+            const sortBy = document.getElementById('sort_by').value;
+            if (keyword) params.append('keyword', keyword);
+            if (exchange) params.append('exchange', exchange);
+            if (priceType) params.append('price_type', priceType);
+            params.append('sort_by', sortBy);
+            params.append('order', sortBy === 'price_value' || sortBy === 'title' ? 'asc' : 'desc');
+            params.append('page', page);
+            params.append('page_size', pageSize);
+
+            const res = await fetch(`${API}/api/datasets?${params.toString()}`);
+            const result = await res.json();
+            total = result.total;
+            document.getElementById('total_label').textContent = `(${total})`;
+
+            const tbody = document.getElementById('results');
+            tbody.innerHTML = result.data.map(item => `
+                <tr class="border-b">
+                    <td class="px-4 py-3">
+                        <div class="font-medium text-gray-900">${item.title}</div>
+                        <div class="text-xs text-gray-500 mt-1">${item.description ? item.description.substring(0, 60) + '...' : ''}</div>
+                    </td>
+                    <td class="px-4 py-3">${item.provider || '-'}</td>
+                    <td class="px-4 py-3"><span class="tag tag-exchange">${item.exchange_id}</span></td>
+                    <td class="px-4 py-3"><span class="tag tag-subcategory">${item.subcategory || '综合'}</span></td>
+                    <td class="px-4 py-3 text-right ${buildPriceClass(item.price_type)}">${formatPrice(item)}</td>
+                    <td class="px-4 py-3 text-gray-600">${item.data_count || '-'}</td>
+                    <td class="px-4 py-3 text-gray-600">${item.update_frequency || '-'}</td>
+                    <td class="px-4 py-3">
+                        <a href="${item.source_url}" target="_blank" class="source-url" title="${item.source_url}">🔗 来源</a>
+                        <div class="text-xs text-gray-400">${item.captured_at?.split('T')[0] || ''}</div>
+                    </td>
+                </tr>
+            `).join('');
+
+            renderPagination();
+        }
+
+        function renderPagination() {
+            const totalPages = Math.ceil(total / pageSize) || 1;
+            let html = `<span class="text-xs text-gray-600">第 ${currentPage} / ${totalPages} 页</span>`;
+            html += '<div class="flex gap-2">';
+            if (currentPage > 1) html += `<button onclick="loadDatasets(${currentPage-1})" class="px-2 py-1 text-xs border rounded hover:bg-gray-100">上一页</button>`;
+            if (currentPage < totalPages) html += `<button onclick="loadDatasets(${currentPage+1})" class="px-2 py-1 text-xs border rounded hover:bg-gray-100">下一页</button>`;
+            html += '</div>';
+            document.getElementById('pagination').innerHTML = html;
+        }
+
+        function resetFilters() {
+            document.getElementById('keyword').value = '';
+            document.getElementById('exchange').value = '';
+            document.getElementById('price_type').value = '';
+            document.getElementById('sort_by').value = 'captured_at';
+            loadDatasets(1);
+        }
+
+        async function triggerCrawl(exchangeId) {
+            if (!confirm('这会启动 Playwright 浏览器抓取，可能需要几十秒。确认？')) return;
+            const btn = event.target;
+            btn.textContent = '抓取中...';
+            btn.disabled = true;
+            try {
+                const res = await fetch(`${API}/api/crawl/${exchangeId}?keyword=医疗&max_pages=5`, {method: 'POST'});
+                const data = await res.json();
+                alert(data.error || `抓取完成，共 ${data.items} 条`);
+                loadDatasets(1);
+                loadStats();
+            } catch (e) {
+                alert('抓取失败：' + e);
+            } finally {
+                btn.textContent = '立即抓取杭数所';
+                btn.disabled = false;
+            }
+        }
+
+        async function exportCSV() {
+            const res = await fetch(`${API}/api/datasets?price_type=fixed&page_size=1000`);
+            const data = await res.json();
+            const rows = data.data.map(i => [i.title, i.provider, i.exchange_id, i.subcategory, i.price_type, i.price_value, i.price_unit, i.data_count, i.source_url, i.captured_at].map(v => `"${(v||'').toString().replace(/"/g,'""')}"`).join(','));
+            const csv = ['title,provider,exchange,subcategory,price_type,price_value,price_unit,data_count,source_url,captured_at', ...rows].join('\n');
+            const blob = new Blob(['\uFEFF'+csv], {type: 'text/csv;charset=utf-8;'});
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `medical_datasets_${new Date().toISOString().slice(0,10)}.csv`;
+            a.click();
+        }
+
+        (async function init() {
+            await loadExchanges();
+            await loadStats();
+            await loadDatasets(1);
+        })();
+    </script>
+</body>
+</html>

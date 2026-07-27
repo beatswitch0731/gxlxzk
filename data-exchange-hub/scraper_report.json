@@ -1,0 +1,500 @@
+[
+  {
+    "success": true,
+    "platform": "shde",
+    "platform_name": "上海数据交易所",
+    "total_found": 13,
+    "saved": 0,
+    "diagnostic": {
+      "platform": "shde",
+      "platform_name": "上海数据交易所",
+      "url": "https://www.chinadep.com",
+      "requires_login": false,
+      "has_credentials": false,
+      "login_attempted": false,
+      "login_success": false,
+      "login_error": null,
+      "pages_tried": [
+        {
+          "url": "https://www.chinadep.com/dex-inter/zh/sector/international/list",
+          "products_found": 13,
+          "error": null,
+          "diagnostic": {
+            "url": "https://www.chinadep.com/dex-inter/zh/sector/international/list",
+            "status": "loaded",
+            "title": "上海数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.chinadep.com/dex-inter/zh/sector/international/list",
+            "source_length": 49123,
+            "body_text_length": 2080
+          }
+        }
+      ],
+      "products_found": 13,
+      "products_saved": 0,
+      "errors": [],
+      "page_details": [
+        {
+          "url": "https://www.chinadep.com/dex-inter/zh/sector/international/list",
+          "status": "loaded",
+          "title": "上海数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.chinadep.com/dex-inter/zh/sector/international/list",
+          "source_length": 49123,
+          "body_text_length": 2080
+        }
+      ]
+    },
+    "message": "从上海数据交易所抓取到13条，新保存0条"
+  },
+  {
+    "success": true,
+    "platform": "bjde",
+    "platform_name": "北京国际大数据交易所",
+    "total_found": 0,
+    "saved": 0,
+    "diagnostic": {
+      "platform": "bjde",
+      "platform_name": "北京国际大数据交易所",
+      "url": "https://www.bjidex.com",
+      "requires_login": true,
+      "has_credentials": false,
+      "login_attempted": false,
+      "login_success": false,
+      "login_error": "未配置账号密码，请在 selenium_scraper.py 的 LOGIN_CREDENTIALS 中填入",
+      "pages_tried": [
+        {
+          "url": "https://www.bjidex.com/",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.bjidex.com/",
+            "status": "loaded",
+            "title": "北京国际大数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.bjidex.com/",
+            "source_length": 58156,
+            "body_text_length": 1016
+          }
+        },
+        {
+          "url": "https://www.bjidex.com/dataProduct",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.bjidex.com/dataProduct",
+            "status": "loaded",
+            "title": "北京国际大数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.bjidex.com/",
+            "source_length": 58157,
+            "body_text_length": 1016
+          }
+        },
+        {
+          "url": "https://www.bjidex.com/product/list",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.bjidex.com/product/list",
+            "status": "loaded",
+            "title": "北京国际大数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.bjidex.com/",
+            "source_length": 58006,
+            "body_text_length": 1016
+          }
+        }
+      ],
+      "products_found": 0,
+      "products_saved": 0,
+      "errors": [],
+      "page_details": [
+        {
+          "url": "https://www.bjidex.com/",
+          "status": "loaded",
+          "title": "北京国际大数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.bjidex.com/",
+          "source_length": 58156,
+          "body_text_length": 1016
+        },
+        {
+          "url": "https://www.bjidex.com/dataProduct",
+          "status": "loaded",
+          "title": "北京国际大数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.bjidex.com/",
+          "source_length": 58157,
+          "body_text_length": 1016
+        },
+        {
+          "url": "https://www.bjidex.com/product/list",
+          "status": "loaded",
+          "title": "北京国际大数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.bjidex.com/",
+          "source_length": 58006,
+          "body_text_length": 1016
+        }
+      ]
+    },
+    "message": "从北京国际大数据交易所抓取到0条，新保存0条"
+  },
+  {
+    "success": true,
+    "platform": "gzde",
+    "platform_name": "广州数据交易所",
+    "total_found": 0,
+    "saved": 0,
+    "diagnostic": {
+      "platform": "gzde",
+      "platform_name": "广州数据交易所",
+      "url": "https://www.cantonde.cn",
+      "requires_login": true,
+      "has_credentials": false,
+      "login_attempted": false,
+      "login_success": false,
+      "login_error": "未配置账号密码，请在 selenium_scraper.py 的 LOGIN_CREDENTIALS 中填入",
+      "pages_tried": [
+        {
+          "url": "https://www.cantonde.cn/",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.cantonde.cn/",
+            "status": "loaded",
+            "title": "隐私错误",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.cantonde.cn/",
+            "source_length": 135892,
+            "body_text_length": 194
+          }
+        },
+        {
+          "url": "https://www.cantonde.cn/dataProduct",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.cantonde.cn/dataProduct",
+            "status": "loaded",
+            "title": "隐私错误",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.cantonde.cn/dataProduct",
+            "source_length": 135892,
+            "body_text_length": 194
+          }
+        },
+        {
+          "url": "https://www.cantonde.cn/product",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.cantonde.cn/product",
+            "status": "loaded",
+            "title": "隐私错误",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.cantonde.cn/product",
+            "source_length": 135892,
+            "body_text_length": 194
+          }
+        }
+      ],
+      "products_found": 0,
+      "products_saved": 0,
+      "errors": [],
+      "page_details": [
+        {
+          "url": "https://www.cantonde.cn/",
+          "status": "loaded",
+          "title": "隐私错误",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.cantonde.cn/",
+          "source_length": 135892,
+          "body_text_length": 194
+        },
+        {
+          "url": "https://www.cantonde.cn/dataProduct",
+          "status": "loaded",
+          "title": "隐私错误",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.cantonde.cn/dataProduct",
+          "source_length": 135892,
+          "body_text_length": 194
+        },
+        {
+          "url": "https://www.cantonde.cn/product",
+          "status": "loaded",
+          "title": "隐私错误",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.cantonde.cn/product",
+          "source_length": 135892,
+          "body_text_length": 194
+        }
+      ]
+    },
+    "message": "从广州数据交易所抓取到0条，新保存0条"
+  },
+  {
+    "success": true,
+    "platform": "szde",
+    "platform_name": "深圳数据交易所",
+    "total_found": 0,
+    "saved": 0,
+    "diagnostic": {
+      "platform": "szde",
+      "platform_name": "深圳数据交易所",
+      "url": "https://www.szdex.com",
+      "requires_login": true,
+      "has_credentials": false,
+      "login_attempted": false,
+      "login_success": false,
+      "login_error": "未配置账号密码，请在 selenium_scraper.py 的 LOGIN_CREDENTIALS 中填入",
+      "pages_tried": [
+        {
+          "url": "https://www.szdex.com/portal/home",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.szdex.com/portal/home",
+            "status": "loaded",
+            "title": "深圳数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.szdex.com/portal/home",
+            "source_length": 95361,
+            "body_text_length": 406
+          }
+        }
+      ],
+      "products_found": 0,
+      "products_saved": 0,
+      "errors": [
+        "https://www.szdex.com/portal/product: 需要登录",
+        "https://www.szdex.com/portal/market: 需要登录"
+      ],
+      "page_details": [
+        {
+          "url": "https://www.szdex.com/portal/home",
+          "status": "loaded",
+          "title": "深圳数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.szdex.com/portal/home",
+          "source_length": 95361,
+          "body_text_length": 406
+        },
+        {
+          "url": "https://www.szdex.com/portal/product",
+          "status": "redirected_to_login",
+          "title": "深圳数据交易所-登录",
+          "has_content": false,
+          "has_login_redirect": true,
+          "current_url": "https://ssologin.szdex.com/account/login/portal/?client_id=b3243c75-d7ea-4626-b4b8-71a3b54ba830&redirect_uri=https%3A%2F%2Fwww.szdex.com%2Fportal%2Fproduct&sjLy=SJSC&response_type=code",
+          "source_length": 18112,
+          "body_text_length": 91
+        },
+        {
+          "url": "https://www.szdex.com/portal/market",
+          "status": "redirected_to_login",
+          "title": "深圳数据交易所-登录",
+          "has_content": false,
+          "has_login_redirect": true,
+          "current_url": "https://ssologin.szdex.com/account/login/portal/?client_id=b3243c75-d7ea-4626-b4b8-71a3b54ba830&redirect_uri=https%3A%2F%2Fwww.szdex.com%2Fportal%2Fmarket&sjLy=SJSC&response_type=code",
+          "source_length": 17780,
+          "body_text_length": 91
+        }
+      ]
+    },
+    "message": "从深圳数据交易所抓取到0条，新保存0条"
+  },
+  {
+    "success": true,
+    "platform": "hzde",
+    "platform_name": "杭州数据交易所",
+    "total_found": 0,
+    "saved": 0,
+    "diagnostic": {
+      "platform": "hzde",
+      "platform_name": "杭州数据交易所",
+      "url": "https://www.hzdex.cn",
+      "requires_login": true,
+      "has_credentials": false,
+      "login_attempted": false,
+      "login_success": false,
+      "login_error": "未配置账号密码，请在 selenium_scraper.py 的 LOGIN_CREDENTIALS 中填入",
+      "pages_tried": [
+        {
+          "url": "https://www.hzdex.cn/",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.hzdex.cn/",
+            "status": "loaded",
+            "title": "杭州数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.hzdex.cn/",
+            "source_length": 245418,
+            "body_text_length": 420
+          }
+        },
+        {
+          "url": "https://www.hzdex.cn/product",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.hzdex.cn/product",
+            "status": "loaded",
+            "title": "杭州数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.hzdex.cn/product",
+            "source_length": 293978,
+            "body_text_length": 275
+          }
+        },
+        {
+          "url": "https://www.hzdex.cn/market",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "https://www.hzdex.cn/market",
+            "status": "loaded",
+            "title": "杭州数据交易所",
+            "has_content": true,
+            "has_login_redirect": false,
+            "current_url": "https://www.hzdex.cn/market",
+            "source_length": 293978,
+            "body_text_length": 275
+          }
+        }
+      ],
+      "products_found": 0,
+      "products_saved": 0,
+      "errors": [],
+      "page_details": [
+        {
+          "url": "https://www.hzdex.cn/",
+          "status": "loaded",
+          "title": "杭州数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.hzdex.cn/",
+          "source_length": 245418,
+          "body_text_length": 420
+        },
+        {
+          "url": "https://www.hzdex.cn/product",
+          "status": "loaded",
+          "title": "杭州数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.hzdex.cn/product",
+          "source_length": 293978,
+          "body_text_length": 275
+        },
+        {
+          "url": "https://www.hzdex.cn/market",
+          "status": "loaded",
+          "title": "杭州数据交易所",
+          "has_content": true,
+          "has_login_redirect": false,
+          "current_url": "https://www.hzdex.cn/market",
+          "source_length": 293978,
+          "body_text_length": 275
+        }
+      ]
+    },
+    "message": "从杭州数据交易所抓取到0条，新保存0条"
+  },
+  {
+    "success": true,
+    "platform": "gyde",
+    "platform_name": "贵阳大数据交易所",
+    "total_found": 0,
+    "saved": 0,
+    "diagnostic": {
+      "platform": "gyde",
+      "platform_name": "贵阳大数据交易所",
+      "url": "http://www.gbdex.com/website/",
+      "requires_login": true,
+      "has_credentials": false,
+      "login_attempted": false,
+      "login_success": false,
+      "login_error": "未配置账号密码，请在 selenium_scraper.py 的 LOGIN_CREDENTIALS 中填入",
+      "pages_tried": [
+        {
+          "url": "http://www.gbdex.com/website/",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "http://www.gbdex.com/website/",
+            "status": "loaded",
+            "title": "www.gbdex.com",
+            "has_content": false,
+            "has_login_redirect": false,
+            "current_url": "http://www.gbdex.com/website/",
+            "source_length": 315539,
+            "body_text_length": 67
+          }
+        },
+        {
+          "url": "http://www.gbdex.com/website/product",
+          "products_found": 0,
+          "error": "未找到产品数据（可能需要登录或页面结构不匹配）",
+          "diagnostic": {
+            "url": "http://www.gbdex.com/website/product",
+            "status": "loaded",
+            "title": "www.gbdex.com",
+            "has_content": false,
+            "has_login_redirect": false,
+            "current_url": "http://www.gbdex.com/website/product",
+            "source_length": 315553,
+            "body_text_length": 67
+          }
+        }
+      ],
+      "products_found": 0,
+      "products_saved": 0,
+      "errors": [],
+      "page_details": [
+        {
+          "url": "http://www.gbdex.com/website/",
+          "status": "loaded",
+          "title": "www.gbdex.com",
+          "has_content": false,
+          "has_login_redirect": false,
+          "current_url": "http://www.gbdex.com/website/",
+          "source_length": 315539,
+          "body_text_length": 67
+        },
+        {
+          "url": "http://www.gbdex.com/website/product",
+          "status": "loaded",
+          "title": "www.gbdex.com",
+          "has_content": false,
+          "has_login_redirect": false,
+          "current_url": "http://www.gbdex.com/website/product",
+          "source_length": 315553,
+          "body_text_length": 67
+        }
+      ]
+    },
+    "message": "从贵阳大数据交易所抓取到0条，新保存0条"
+  }
+]

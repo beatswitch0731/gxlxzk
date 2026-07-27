@@ -1,0 +1,32 @@
+{
+  "benchmark_eligible": true,
+  "canonical_deal_key": "shandong_liver_2026",
+  "captured_at": "2026-07-13T13:16:58.735835",
+  "claim_type": "transaction",
+  "currency": "CNY",
+  "data_category": "综合医疗数据",
+  "date_confidence": "unknown",
+  "evidence_id": "dataset:sddep:sddep_liver",
+  "evidence_score": 94,
+  "exclusion_reason": "",
+  "metadata": {
+    "confidence": "high",
+    "origin": "datasets",
+    "raw_json": ""
+  },
+  "modality": "文本EMR",
+  "price_amount": 30000.0,
+  "price_raw": "30000",
+  "published_at": "",
+  "quantity": 1000,
+  "quantity_raw": "1000+例",
+  "source_authority": "official_transaction",
+  "source_id": "exchange:sddep",
+  "source_name": "sddep",
+  "source_url": "http://www.shandong.gov.cn/art/2026/4/8/art_97560_722250.html",
+  "specialty": "肝病",
+  "title": "山东肝病数据集（1000+例）",
+  "unit": "case",
+  "unit_price": 30.0,
+  "verification_status": "verified"
+}

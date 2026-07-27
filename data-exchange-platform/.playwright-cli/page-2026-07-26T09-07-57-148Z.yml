@@ -1,0 +1,53 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - heading "🤖 智能助手" [level=1] [ref=e5]
+      - generic [ref=e6]: 数据交易所聚合平台
+    - button "+ 新建对话" [ref=e7] [cursor=pointer]:
+      - generic [ref=e8]: +
+      - text: 新建对话
+    - generic [ref=e9]:
+      - generic [ref=e10] [cursor=pointer]:
+        - generic [ref=e11]: 💬
+        - generic [ref=e12]: 会话 a8040ee4
+        - generic [ref=e13]: 17分钟前
+      - generic [ref=e14] [cursor=pointer]:
+        - generic [ref=e15]: 💬
+        - generic [ref=e16]: 会话 4ca7b9b2
+        - generic [ref=e17]: 13分钟前
+    - generic [ref=e18]: 商务机会 · 采购需求 · 客户跟进 · 产业简报
+  - main [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]: 医疗商务助手
+      - generic [ref=e22]:
+        - combobox "选择 DeepSeek 模型" [ref=e23]:
+          - option "V4 Flash · 省额度" [selected]
+          - option "V4 Pro · 高质量"
+        - combobox "思考模式" [ref=e24]:
+          - option "快速回答" [selected]
+          - option "思考模式"
+        - generic [ref=e25]: AI 服务在线
+        - button "7日看板" [ref=e28] [cursor=pointer]
+        - button "设置" [ref=e29] [cursor=pointer]
+    - generic [ref=e31]:
+      - generic [ref=e32]: 🏥
+      - heading "医疗数据商务智能助手" [level=2] [ref=e33]
+      - paragraph [ref=e34]: 从全国数据产品、真实采购需求和全球产业新闻中筛选机会， 并协助你准备咨询、客户沟通与下一步商务行动。
+      - generic [ref=e35]:
+        - button "🎯 今日重点商务机会" [ref=e36] [cursor=pointer]:
+          - generic [ref=e37]: 🎯
+          - generic [ref=e38]: 今日重点商务机会
+        - button "🤝 客户跟进建议" [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: 🤝
+          - generic [ref=e41]: 客户跟进建议
+        - button "🌍 近7日产业简报" [ref=e42] [cursor=pointer]:
+          - generic [ref=e43]: 🌍
+          - generic [ref=e44]: 近7日产业简报
+        - button "🛡️ 检查数据可信度" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]: 🛡️
+          - generic [ref=e47]: 检查数据可信度
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=e50]
+        - button "发送" [ref=e51] [cursor=pointer]
+      - generic [ref=e55]: V4 Flash · 快速回答 · 最多 800 tokens · AI 结论需核验来源

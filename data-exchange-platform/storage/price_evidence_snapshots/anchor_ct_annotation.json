@@ -1,0 +1,30 @@
+{
+  "benchmark_eligible": false,
+  "canonical_deal_key": "research_ct_annotation",
+  "captured_at": "2026-07-24T07:26:26.150906+00:00",
+  "claim_type": "research",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "evidence_id": "anchor:ct_annotation",
+  "evidence_score": 30,
+  "exclusion_reason": "行业调研未提供直接来源，保留为研究参考。",
+  "metadata": {
+    "note": "CT影像标注 200-1000元/例，取中值600元。",
+    "origin": "pricing.anchors"
+  },
+  "modality": "影像DICOM",
+  "price_amount": 600,
+  "price_raw": "600",
+  "published_at": "2025",
+  "quantity": 1,
+  "quantity_raw": "每例",
+  "source_authority": "research",
+  "source_id": "anchor:6ffcac733f13",
+  "source_name": "行业调研",
+  "source_url": "internal://research/ct_annotation",
+  "specialty": "CT标注",
+  "title": "CT影像标注",
+  "unit": "case",
+  "unit_price": 600.0,
+  "verification_status": "unverified"
+}

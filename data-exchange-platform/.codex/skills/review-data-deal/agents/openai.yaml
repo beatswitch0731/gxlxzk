@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据交易防亏审查"
+  short_description: "对照市场基准审查数据买卖报价、利润风险、谈判区间与下一步行动"
+  default_prompt: "Use $review-data-deal to review a dataset quote and identify margin risk."

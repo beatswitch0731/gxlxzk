@@ -1,0 +1,202 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - heading "🤖 智能助手" [level=1] [ref=e5]
+        - generic [ref=e6]: 数据交易所聚合平台
+      - button "+ 新建对话" [ref=e7] [cursor=pointer]:
+        - generic [ref=e8]: +
+        - text: 新建对话
+      - generic [ref=e9]: 暂无会话
+      - generic [ref=e11]: 商务机会 · 采购需求 · 客户跟进 · 产业简报
+    - main [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: 医疗商务助手
+        - generic [ref=e15]:
+          - combobox "模型调用模式" [ref=e16]:
+            - option "省额度模式" [selected]
+            - option "深度分析"
+          - generic [ref=e17]: AI 服务在线
+          - button "7日看板" [active] [ref=e20] [cursor=pointer]
+          - button "设置" [ref=e21] [cursor=pointer]
+      - generic [ref=e23]:
+        - generic [ref=e24]: 🏥
+        - heading "医疗数据商务智能助手" [level=2] [ref=e25]
+        - paragraph [ref=e26]: 从全国数据产品、真实采购需求和全球产业新闻中筛选机会， 并协助你准备咨询、客户沟通与下一步商务行动。
+        - generic [ref=e27]:
+          - button "🎯 今日重点商务机会" [ref=e28] [cursor=pointer]:
+            - generic [ref=e29]: 🎯
+            - generic [ref=e30]: 今日重点商务机会
+          - button "🤝 客户跟进建议" [ref=e31] [cursor=pointer]:
+            - generic [ref=e32]: 🤝
+            - generic [ref=e33]: 客户跟进建议
+          - button "🌍 近7日产业简报" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: 🌍
+            - generic [ref=e36]: 近7日产业简报
+          - button "🛡️ 检查数据可信度" [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]: 🛡️
+            - generic [ref=e39]: 检查数据可信度
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=e42]
+          - button "发送" [ref=e43] [cursor=pointer]
+        - generic [ref=e47]: 默认省额度模式 · 深度分析仅在你主动选择时启用 · AI 结论需核验来源
+  - dialog [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - heading "近7日产业情报看板" [level=3] [ref=e52]
+        - paragraph [ref=e53]: 产业信号、来源可信度和商务机会均直接取自平台数据
+      - button "关闭看板" [ref=e54] [cursor=pointer]: ×
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]: 7日资讯
+        - strong [ref=e58]: "100"
+      - generic [ref=e59]:
+        - generic [ref=e60]: 商务机会
+        - strong [ref=e61]: 9,216
+      - generic [ref=e62]:
+        - generic [ref=e63]: 数据产品
+        - strong [ref=e64]: 9,380
+      - generic [ref=e65]:
+        - generic [ref=e66]: 开放告警
+        - strong [ref=e67]: "12"
+    - generic [ref=e68]:
+      - article [ref=e69]:
+        - generic [ref=e70]: 产业信号强度
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]: 政策监管
+            - strong [ref=e76]: "35"
+          - generic [ref=e77]:
+            - generic [ref=e78]: 医疗数据
+            - strong [ref=e81]: "25"
+          - generic [ref=e82]:
+            - generic [ref=e83]: 可信计算
+            - strong [ref=e86]: "1"
+          - generic [ref=e87]:
+            - generic [ref=e88]: 市场交易
+            - strong [ref=e90]: "0"
+          - generic [ref=e91]:
+            - generic [ref=e92]: AI数据集
+            - strong [ref=e95]: "20"
+      - article [ref=e96]:
+        - generic [ref=e97]: 国内 / 全球资讯
+        - generic [ref=e98]:
+          - generic [ref=e100]:
+            - strong [ref=e101]: 57%
+            - generic [ref=e102]: 全球
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - text: 国内
+              - strong [ref=e106]: "183"
+            - generic [ref=e107]:
+              - text: 全球
+              - strong [ref=e109]: "238"
+            - generic [ref=e110]:
+              - text: 权威来源
+              - strong [ref=e112]: "144"
+      - article [ref=e113]:
+        - generic [ref=e114]: 商务机会结构
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: 对标产品
+            - strong [ref=e120]: 8,761
+          - generic [ref=e121]:
+            - generic [ref=e122]: 买方需求
+            - strong [ref=e125]: "107"
+          - generic [ref=e126]:
+            - generic [ref=e127]: 产业信号
+            - strong [ref=e130]: "76"
+          - generic [ref=e131]:
+            - generic [ref=e132]: 政策窗口
+            - strong [ref=e135]: "5"
+      - article [ref=e136]:
+        - generic [ref=e137]: 来源运行健康度
+        - generic [ref=e138]:
+          - generic [ref=e143]:
+            - generic [ref=e144]: 新鲜 29
+            - generic [ref=e145]: 过期 5
+            - generic [ref=e146]: 未运行 2
+          - generic [ref=e147]: 成功运行 228 · 失败 21
+      - article [ref=e148]:
+        - generic [ref=e149]: 最新可信时间线
+        - generic [ref=e150]:
+          - generic [ref=e153]:
+            - generic [ref=e154]: 07/17 16:47 · 全球 · 证据 60
+            - link "Scientific update on Bundibugyo MCM research and development 17 July 2026 13:00 – 15:00 CET" [ref=e155] [cursor=pointer]:
+              - /url: https://www.who.int/news-room/events/detail/2026/07/17/default-calendar/scientific-update-on-bundibugyo-mcm-research-and-development
+            - generic [ref=e156]: WHO·全球卫生动态
+          - generic [ref=e159]:
+            - generic [ref=e160]: 07/17 16:47 · 全球 · 证据 60
+            - link "Global health days and weeks" [ref=e161] [cursor=pointer]:
+              - /url: https://www.who.int/campaigns/world-ntd-day/2025
+            - generic [ref=e162]: WHO·全球卫生动态
+          - generic [ref=e165]:
+            - generic [ref=e166]: 07/17 16:47 · 全球 · 证据 60
+            - link "1 July 2026 The digital choices shaping our children’s health" [ref=e167] [cursor=pointer]:
+              - /url: https://www.who.int/news-room/commentaries/detail/the-digital-choices-shaping-our-children-s-health
+            - generic [ref=e168]: WHO·全球卫生动态
+          - generic [ref=e171]:
+            - generic [ref=e172]: 07/17 16:47 · 全球 · 证据 60
+            - link "14 July 2026 Departmental update WHO launches climate, health and migration research roadmap for the Western Pacific Region" [ref=e173] [cursor=pointer]:
+              - /url: https://www.who.int/news/item/14-07-2026-who-launches-climate--health-and-migration-research-roadmap-for-the-western-pacific-region
+            - generic [ref=e174]: WHO·全球卫生动态
+          - generic [ref=e177]:
+            - generic [ref=e178]: 07/17 16:47 · 全球 · 证据 60
+            - 'link "15 July 2026 News release New WHO guidelines: up to 45% of dementia risk could be prevented or delayed" [ref=e179] [cursor=pointer]':
+              - /url: https://www.who.int/news/item/15-07-2026-new-who-guidelines--up-to-45--of-dementia-risk-could-be-prevented-or-delayed
+            - generic [ref=e180]: WHO·全球卫生动态
+          - generic [ref=e183]:
+            - generic [ref=e184]: 07/17 16:47 · 全球 · 证据 60
+            - link "World Health Assembly" [ref=e185] [cursor=pointer]:
+              - /url: https://www.who.int/mega-menu/about-us/governance/wha
+            - generic [ref=e186]: WHO·全球卫生动态
+          - generic [ref=e189]:
+            - generic [ref=e190]: 07/17 16:47 · 全球 · 证据 60
+            - link "UHC global monitoring report" [ref=e191] [cursor=pointer]:
+              - /url: https://www.who.int/mega-menu/data/reports/uhc-global-monitoring-report
+            - generic [ref=e192]: WHO·全球卫生动态
+          - generic [ref=e195]:
+            - generic [ref=e196]: 07/17 16:47 · 全球 · 证据 60
+            - link "World Health Statistics" [ref=e197] [cursor=pointer]:
+              - /url: https://www.who.int/mega-menu/data/reports/world-health-statistics
+            - generic [ref=e198]: WHO·全球卫生动态
+      - article [ref=e199]:
+        - generic [ref=e200]: 当前高分商务机会
+        - generic [ref=e201]:
+          - generic [ref=e202]:
+            - generic [ref=e203]: "1"
+            - generic [ref=e204]:
+              - generic [ref=e205]: 96分 · 买方需求
+              - link "中南大学湘雅医院感染病科、产科、骨科、骨科研究室、心血管内科年度耗材入围遴选项目遴选公告" [ref=e206] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/zygg/gkzb/202607/t20260716_26950280.htm
+              - generic [ref=e207]: 中南大学湘雅医院
+          - generic [ref=e208]:
+            - generic [ref=e209]: "2"
+            - generic [ref=e210]:
+              - generic [ref=e211]: 95分 · 对标产品
+              - link "基于医疗大模型增强的临床辅助决策" [ref=e212] [cursor=pointer]:
+                - /url: https://nidts.chinadep.com/ep-hall/spec?id=4717
+              - generic [ref=e213]: 卫宁健康科技集团股份有限公司
+          - generic [ref=e214]:
+            - generic [ref=e215]: "3"
+            - generic [ref=e216]:
+              - generic [ref=e217]: 92分 · 对标产品
+              - link "医疗费用合规性检测模型" [ref=e218] [cursor=pointer]:
+                - /url: https://nidts.chinadep.com/reg-hall/product-detail?id=2193
+              - generic [ref=e219]: 上海数字产业发展有限公司
+          - generic [ref=e220]:
+            - generic [ref=e221]: "4"
+            - generic [ref=e222]:
+              - generic [ref=e223]: 90分 · 买方需求
+              - link "江西德盟工程管理有限公司关于宁都县中医院医用耗材集约化管理平台（SPD）（项目编号：JXDM20..." [ref=e224] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260717_26955019.htm
+              - generic [ref=e225]: 宁都县中医院
+          - generic [ref=e226]:
+            - generic [ref=e227]: "5"
+            - generic [ref=e228]:
+              - generic [ref=e229]: 90分 · 买方需求
+              - link "祥云县中医医院医学影像类设备采购项目（二次） 公开招标公告" [ref=e230] [cursor=pointer]:
+                - /url: https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202607/t20260716_26950645.htm
+              - generic [ref=e231]: 祥云县中医医院
+    - generic [ref=e232]: 数据生成时间：07/17 17:03。图表为确定性统计，不消耗模型额度。

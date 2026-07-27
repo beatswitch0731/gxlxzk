@@ -1,0 +1,1117 @@
+/*
+ * Medical Data Market Intelligence UI v2
+ * Design read: trust-first B2B intelligence workspace.
+ * Dials: variance 4, motion 3, density 8.
+ * This is a local, dependency-free system for the existing vanilla HTML app.
+ */
+
+:root {
+  --platform-bg: #f3f5f8;
+  --platform-surface: #ffffff;
+  --platform-surface-muted: #f8f9fb;
+  --platform-ink: #111827;
+  --platform-muted: #647084;
+  --platform-line: #dfe4ec;
+  --platform-line-strong: #cbd3df;
+  --platform-accent: #2456d3;
+  --platform-accent-strong: #173ea6;
+  --platform-accent-soft: #edf2ff;
+  --platform-success: #087a55;
+  --platform-success-soft: #e8f6f0;
+  --platform-warning: #9a5b06;
+  --platform-warning-soft: #fff4df;
+  --platform-danger: #b42318;
+  --platform-danger-soft: #fff0ee;
+  --platform-radius: 12px;
+  --platform-radius-small: 8px;
+  --platform-shadow: 0 8px 24px rgb(24 39 75 / 0.07);
+  --platform-shadow-raised: 0 14px 34px rgb(24 39 75 / 0.11);
+  --platform-focus: 0 0 0 3px rgb(36 86 211 / 0.2);
+}
+
+html {
+  background: var(--platform-bg);
+}
+
+body.platform-page {
+  background:
+    radial-gradient(circle at 82% 0%, rgb(36 86 211 / 0.07), transparent 25rem),
+    var(--platform-bg);
+  color: var(--platform-ink);
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+body.platform-page button,
+body.platform-page input,
+body.platform-page select {
+  border-radius: var(--platform-radius-small);
+}
+
+body.platform-page button {
+  position: relative;
+  overflow: hidden;
+  min-height: 38px;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 100ms ease, box-shadow 160ms ease;
+}
+
+body.platform-page button:hover {
+  text-decoration: none;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), 0 5px 12px rgb(24 39 75 / 0.1);
+}
+
+body.platform-page button:active {
+  transform: translateY(1px);
+}
+
+body.platform-page button:focus-visible,
+body.platform-page a:focus-visible,
+body.platform-page input:focus-visible,
+body.platform-page select:focus-visible,
+body.platform-page summary:focus-visible {
+  outline: none;
+  box-shadow: var(--platform-focus);
+}
+
+body.platform-page input,
+body.platform-page select {
+  border-color: var(--platform-line-strong);
+  min-height: 40px;
+}
+
+body.platform-page input:hover,
+body.platform-page select:hover {
+  border-color: #aeb9c9;
+}
+
+body.platform-page input:focus,
+body.platform-page select:focus {
+  border-color: var(--platform-accent);
+  outline: none;
+  box-shadow: var(--platform-focus);
+}
+
+body.platform-page a {
+  color: var(--platform-accent);
+  text-underline-offset: 3px;
+}
+
+/* Unified intelligence workspace */
+
+body.intelligence-page .shell {
+  display: grid;
+  grid-template-columns: 268px minmax(0, 1fr);
+  grid-template-areas:
+    "sidebar main"
+    "sidebar footer";
+  gap: 0 24px;
+  width: min(100%, 1640px);
+  max-width: none;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 18px 24px 26px;
+}
+
+body.intelligence-page .app-header {
+  grid-area: sidebar;
+  position: sticky;
+  top: 18px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100dvh - 36px);
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius);
+  background: var(--platform-surface);
+  box-shadow: var(--platform-shadow);
+}
+
+body.intelligence-page .brand-row {
+  display: block;
+  padding: 24px 20px 18px;
+  border-bottom: 1px solid var(--platform-line);
+}
+
+body.intelligence-page .brand-kicker {
+  color: var(--platform-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+body.intelligence-page .brand-row h1 {
+  max-width: 9em;
+  margin: 9px 0 9px;
+  font-size: 23px;
+  line-height: 1.22;
+  letter-spacing: -0.035em;
+}
+
+body.intelligence-page .brand-row p {
+  max-width: 24em;
+  color: var(--platform-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+body.intelligence-page .brand-row .actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+body.intelligence-page .brand-row .actions button {
+  width: 100%;
+}
+
+body.intelligence-page .primary-nav {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  overflow: visible;
+}
+
+body.intelligence-page .primary-nav button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--platform-radius-small);
+  color: #455166;
+  text-align: left;
+}
+
+body.intelligence-page .primary-nav button::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  width: 5px;
+  height: 5px;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  opacity: 0.55;
+  transform: rotate(45deg);
+}
+
+body.intelligence-page .primary-nav button.active {
+  border-color: transparent;
+  background: var(--platform-accent-soft);
+  color: var(--platform-accent-strong);
+}
+
+body.intelligence-page .realtime-panel {
+  margin: auto 12px 12px;
+  padding: 14px;
+  border: 1px solid #cdd9f7;
+  border-radius: var(--platform-radius-small);
+  background: #f5f8ff;
+}
+
+body.intelligence-page .realtime-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #273653;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+body.intelligence-page .status-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--platform-success);
+  box-shadow: 0 0 0 3px rgb(8 122 85 / 0.13);
+}
+
+body.intelligence-page .status-dot.warning {
+  background: var(--platform-warning);
+  box-shadow: 0 0 0 3px rgb(154 91 6 / 0.13);
+}
+
+body.intelligence-page .status-dot.failed {
+  background: var(--platform-danger);
+  box-shadow: 0 0 0 3px rgb(180 35 24 / 0.13);
+}
+
+body.intelligence-page .realtime-detail {
+  margin-top: 7px;
+  color: var(--platform-muted);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+body.intelligence-page main {
+  grid-area: main;
+  min-width: 0;
+  padding: 2px 0 0;
+}
+
+body.intelligence-page > .shell > .footer-note {
+  grid-area: footer;
+}
+
+body.intelligence-page .overview-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  min-height: 196px;
+  margin-bottom: 0;
+  padding: 30px 32px;
+  overflow: hidden;
+  border: 1px solid #1c3f93;
+  border-radius: var(--platform-radius);
+  background:
+    radial-gradient(circle at 88% 18%, rgb(70 120 244 / 0.24), transparent 32%),
+    #142f70;
+  box-shadow: 0 12px 30px rgb(20 47 112 / 0.18);
+}
+
+body.intelligence-page .overview-hero::before {
+  content: "公开市场证据";
+  position: absolute;
+  top: 26px;
+  right: 30px;
+  color: rgb(255 255 255 / 0.38);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+body.intelligence-page .hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  color: #d9e5ff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+body.intelligence-page .hero-eyebrow .status-dot {
+  background: #54d6a5;
+  box-shadow: 0 0 0 4px rgb(84 214 165 / 0.17);
+}
+
+body.intelligence-page .hero-proof {
+  display: flex;
+  gap: 18px;
+  margin-top: 18px;
+  color: rgb(255 255 255 / 0.74);
+  font-size: 11px;
+}
+
+body.intelligence-page .hero-proof span {
+  position: relative;
+  padding-left: 12px;
+}
+
+body.intelligence-page .hero-proof span::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #7fa5ff;
+}
+
+body.intelligence-page .overview-hero h2 {
+  max-width: 15em;
+  margin: 0 0 9px;
+  font-size: clamp(24px, 2.2vw, 34px);
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+body.intelligence-page .overview-hero p {
+  max-width: 660px;
+  color: #dbe5ff;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+body.intelligence-page .overview-hero .actions {
+  justify-content: flex-end;
+}
+
+body.intelligence-page .overview-hero button {
+  min-height: 42px;
+  padding-inline: 17px;
+  border: 1px solid rgb(255 255 255 / 0.72);
+  background: #ffffff;
+  color: #173a93;
+}
+
+body.intelligence-page .overview-hero button + button {
+  border-color: rgb(255 255 255 / 0.32);
+  background: transparent;
+  color: #ffffff;
+}
+
+body.intelligence-page .metrics {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0;
+  margin: 14px 0;
+  overflow: hidden;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius);
+  background: var(--platform-surface);
+  box-shadow: 0 4px 14px rgb(24 39 75 / 0.045);
+}
+
+body.intelligence-page .metric {
+  min-height: 105px;
+  padding: 17px 16px;
+  border: 0;
+  border-right: 1px solid var(--platform-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.intelligence-page .metric:last-child {
+  border-right: 0;
+}
+
+body.intelligence-page .metric strong {
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 27px;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+body.intelligence-page .metric small {
+  display: block;
+  margin-top: 7px;
+  line-height: 1.35;
+}
+
+body.intelligence-page .card {
+  border-color: var(--platform-line);
+  border-radius: var(--platform-radius);
+  box-shadow: 0 4px 14px rgb(24 39 75 / 0.045);
+}
+
+body.intelligence-page .overview-grid {
+  grid-template-columns: minmax(0, 1.7fr) minmax(290px, 0.8fr);
+  gap: 14px;
+}
+
+body.intelligence-page .workflow-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius-small);
+}
+
+body.intelligence-page .workflow-card {
+  min-height: 96px;
+  padding: 16px;
+  border: 0;
+  border-right: 1px solid var(--platform-line);
+  border-bottom: 1px solid var(--platform-line);
+  border-radius: 0;
+  background: transparent;
+}
+
+body.intelligence-page .workflow-card:nth-child(2n) {
+  border-right: 0;
+}
+
+body.intelligence-page .workflow-card:nth-last-child(-n + 2) {
+  border-bottom: 0;
+}
+
+body.intelligence-page .workflow-card:hover {
+  border-color: var(--platform-line);
+  background: var(--platform-accent-soft);
+  box-shadow: inset 3px 0 0 var(--platform-accent);
+}
+
+body.intelligence-page .workflow-card strong {
+  color: #1d366f;
+}
+
+body.intelligence-page .section-heading {
+  align-items: center;
+  margin: 2px 0 16px;
+  padding: 2px 2px 0;
+}
+
+body.intelligence-page .section-heading h2 {
+  font-size: 24px;
+  letter-spacing: -0.03em;
+}
+
+body.intelligence-page .tabs {
+  gap: 0;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--platform-line);
+}
+
+body.intelligence-page .tabs button {
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+}
+
+body.intelligence-page .tabs button.active {
+  border-color: var(--platform-accent);
+  background: transparent;
+}
+
+body.intelligence-page .search-panel {
+  position: relative;
+  padding: 20px;
+  overflow: hidden;
+  border-color: #cbd7f6;
+  background: #f5f8ff;
+}
+
+body.intelligence-page .search-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.9);
+}
+
+body.intelligence-page .search-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 5px;
+}
+
+body.intelligence-page .search-panel-heading strong {
+  display: block;
+  color: #163274;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+body.intelligence-page .section-kicker {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--platform-accent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+body.intelligence-page .live-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border: 1px solid #c7d6f8;
+  border-radius: 999px;
+  background: #fff;
+  color: #36528c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+body.intelligence-page .live-chip .status-dot {
+  width: 6px;
+  height: 6px;
+}
+
+body.intelligence-page .search-panel input[type="text"] {
+  min-width: 300px;
+  font-size: 15px;
+}
+
+body.intelligence-page .query-chips {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: -2px 0 10px;
+  color: var(--platform-muted);
+  font-size: 11px;
+}
+
+body.intelligence-page .query-chips button {
+  min-height: 28px;
+  padding: 4px 9px;
+  border: 1px solid #d5def1;
+  background: rgb(255 255 255 / 0.75);
+  color: #36528c;
+  font-size: 11px;
+}
+
+body.intelligence-page .query-chips button:hover {
+  border-color: #aebfe7;
+  background: #fff;
+}
+
+body.intelligence-page .source-mode {
+  margin-top: 5px;
+}
+
+body.intelligence-page .source-mode .badge {
+  background: #f0f3f8;
+  color: #526178;
+  font-size: 10px;
+}
+
+body.intelligence-page .loading-panel {
+  padding: 18px;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius-small);
+  background: var(--platform-surface);
+}
+
+body.intelligence-page .loading-copy {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 18px;
+}
+
+body.intelligence-page .loading-copy strong,
+body.intelligence-page .loading-copy span {
+  display: block;
+}
+
+body.intelligence-page .loading-copy span {
+  color: var(--platform-muted);
+  font-size: 11px;
+}
+
+body.intelligence-page .spinner {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  border: 2px solid #dbe4f8;
+  border-top-color: var(--platform-accent);
+  border-radius: 50%;
+  animation: platform-spin 800ms linear infinite;
+}
+
+body.intelligence-page .skeleton-row {
+  height: 12px;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #edf0f5 25%, #f8f9fb 50%, #edf0f5 75%) 0 0 / 200% 100%;
+  animation: platform-shimmer 1.3s ease-in-out infinite;
+}
+
+body.intelligence-page .skeleton-row.short {
+  width: 63%;
+}
+
+@keyframes platform-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes platform-shimmer {
+  to { background-position: -200% 0; }
+}
+
+body.intelligence-page .coverage {
+  grid-template-columns: repeat(5, minmax(110px, 1fr));
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius-small);
+}
+
+body.intelligence-page .coverage > div {
+  padding: 12px;
+  border: 0;
+  border-right: 1px solid var(--platform-line);
+  border-radius: 0;
+}
+
+body.intelligence-page .coverage > div:last-child {
+  border-right: 0;
+}
+
+body.intelligence-page .record {
+  padding: 15px 2px;
+}
+
+body.intelligence-page .record-title {
+  line-height: 1.45;
+}
+
+body.intelligence-page .table-wrap {
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius-small);
+}
+
+body.intelligence-page th {
+  background: #f6f8fb;
+}
+
+body.intelligence-page th,
+body.intelligence-page td {
+  padding: 11px 10px;
+}
+
+body.intelligence-page .toast {
+  border: 1px solid rgb(255 255 255 / 0.14);
+  background: #18243d;
+  box-shadow: 0 12px 34px rgb(17 24 39 / 0.28);
+}
+
+/* Price intelligence shares the same platform language */
+
+body.pricing-page {
+  --bg: var(--platform-bg);
+  --paper: var(--platform-surface);
+  --ink: var(--platform-ink);
+  --muted: var(--platform-muted);
+  --line: var(--platform-line);
+  --blue: var(--platform-accent);
+  --green: var(--platform-accent);
+  --green2: var(--platform-accent-soft);
+  --amber: var(--platform-warning);
+  --amber2: var(--platform-warning-soft);
+  --red: var(--platform-danger);
+  --red2: var(--platform-danger-soft);
+}
+
+body.pricing-page .wrap {
+  max-width: 1440px;
+  padding: 28px 30px 34px;
+}
+
+body.pricing-page .header {
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--platform-line);
+}
+
+body.pricing-page h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+body.pricing-page .price-kicker {
+  margin-bottom: 7px;
+  color: var(--platform-accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+}
+
+body.pricing-page .pricing-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 14px;
+  overflow: hidden;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius);
+  background: var(--platform-surface);
+}
+
+body.pricing-page .pricing-steps > div {
+  position: relative;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  padding: 12px 15px;
+  border-right: 1px solid var(--platform-line);
+}
+
+body.pricing-page .pricing-steps > div:last-child {
+  border-right: 0;
+}
+
+body.pricing-page .pricing-steps span {
+  grid-row: 1 / span 2;
+  display: grid;
+  place-items: center;
+  align-self: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid #c9d6f5;
+  border-radius: 50%;
+  background: var(--platform-accent-soft);
+  color: var(--platform-accent-strong);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+body.pricing-page .pricing-steps strong {
+  font-size: 12px;
+}
+
+body.pricing-page .pricing-steps small {
+  color: var(--platform-muted);
+  font-size: 10px;
+}
+
+body.pricing-page .section-kicker {
+  margin-bottom: 4px;
+  color: var(--platform-accent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+}
+
+body.pricing-page .empty-state {
+  max-width: 430px;
+}
+
+body.pricing-page .empty-state strong {
+  display: block;
+  margin: 12px 0 6px;
+  color: #32415a;
+  font-size: 16px;
+}
+
+body.pricing-page .empty-state p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+body.pricing-page .empty-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  border: 1px solid #cad7f5;
+  border-radius: 11px;
+  background: var(--platform-accent-soft);
+  color: var(--platform-accent-strong);
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+body.pricing-page .nav a {
+  border-radius: var(--platform-radius-small);
+  background: var(--platform-surface);
+}
+
+body.pricing-page .notice {
+  border: 1px solid #e7d4ac;
+  border-left: 4px solid var(--platform-warning);
+  border-radius: var(--platform-radius-small);
+}
+
+body.pricing-page .metrics {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--platform-line);
+  border-radius: var(--platform-radius);
+  background: var(--platform-surface);
+}
+
+body.pricing-page .metric {
+  border: 0;
+  border-right: 1px solid var(--platform-line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.pricing-page .metric:last-child {
+  border-right: 0;
+}
+
+body.pricing-page .grid {
+  grid-template-columns: minmax(350px, 0.72fr) minmax(0, 1.55fr);
+  align-items: start;
+}
+
+body.pricing-page .card {
+  position: relative;
+  border-color: var(--platform-line);
+  border-radius: var(--platform-radius);
+  box-shadow: 0 4px 14px rgb(24 39 75 / 0.045);
+}
+
+body.pricing-page .card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(36 86 211 / 0.28), transparent);
+}
+
+body.pricing-page .primary {
+  background: var(--platform-accent);
+}
+
+body.pricing-page .primary:hover {
+  background: var(--platform-accent-strong);
+}
+
+body.pricing-page .secondary {
+  background: #eef1f6;
+  color: #334155;
+}
+
+body.pricing-page .formula {
+  background: #17233a;
+  color: #e4ebff;
+}
+
+body.pricing-page .price {
+  border: 1px solid var(--platform-line);
+  background: var(--platform-surface-muted);
+}
+
+html.embedded body.pricing-page {
+  background: var(--platform-surface);
+}
+
+html.embedded body.pricing-page .wrap {
+  padding: 0;
+}
+
+@media (max-width: 1180px) {
+  body.intelligence-page .shell {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 0 16px;
+    padding-inline: 16px;
+  }
+
+  body.intelligence-page .metrics {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  body.intelligence-page .metric:nth-child(3) {
+    border-right: 0;
+  }
+
+  body.intelligence-page .metric:nth-child(-n + 3) {
+    border-bottom: 1px solid var(--platform-line);
+  }
+}
+
+@media (max-width: 860px) {
+  body.intelligence-page .shell {
+    display: block;
+    width: 100%;
+    padding: 10px 10px 24px;
+  }
+
+  body.intelligence-page .app-header {
+    position: relative;
+    top: auto;
+    min-height: auto;
+    margin-bottom: 14px;
+  }
+
+  body.intelligence-page .brand-row {
+    padding: 17px 16px 14px;
+  }
+
+  body.intelligence-page .brand-row h1 {
+    max-width: none;
+    font-size: 22px;
+  }
+
+  body.intelligence-page .brand-row .actions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  body.intelligence-page .primary-nav {
+    display: flex;
+    gap: 5px;
+    padding: 9px 10px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  body.intelligence-page .primary-nav button {
+    width: auto;
+    min-height: 38px;
+    flex: 0 0 auto;
+  }
+
+  body.intelligence-page .primary-nav button::after {
+    display: none;
+  }
+
+  body.intelligence-page .realtime-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 10px 14px;
+    border-width: 1px 0 0;
+    border-radius: 0;
+  }
+
+  body.intelligence-page .realtime-detail {
+    margin: 0;
+    text-align: right;
+  }
+
+  body.intelligence-page .overview-hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 25px 22px;
+  }
+
+  body.intelligence-page .overview-hero::before {
+    display: none;
+  }
+
+  body.intelligence-page .overview-hero .actions {
+    justify-content: flex-start;
+    margin-top: 18px;
+  }
+
+  body.intelligence-page .overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.pricing-page .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  body.intelligence-page .brand-row .actions {
+    grid-template-columns: 1fr;
+  }
+
+  body.intelligence-page .realtime-panel {
+    align-items: flex-start;
+  }
+
+  body.intelligence-page .realtime-detail {
+    max-width: 50%;
+  }
+
+  body.intelligence-page .overview-hero h2 {
+    max-width: 11em;
+    font-size: 27px;
+  }
+
+  body.intelligence-page .overview-hero .actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  body.intelligence-page .overview-hero button {
+    width: 100%;
+  }
+
+  body.intelligence-page .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  body.intelligence-page .metric {
+    min-height: 98px;
+    border-right: 1px solid var(--platform-line);
+    border-bottom: 1px solid var(--platform-line);
+  }
+
+  body.intelligence-page .metric:nth-child(2n) {
+    border-right: 0;
+  }
+
+  body.intelligence-page .metric:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+
+  body.intelligence-page .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.intelligence-page .workflow-card,
+  body.intelligence-page .workflow-card:nth-child(2n),
+  body.intelligence-page .workflow-card:nth-last-child(-n + 2) {
+    border-right: 0;
+    border-bottom: 1px solid var(--platform-line);
+  }
+
+  body.intelligence-page .workflow-card:last-child {
+    border-bottom: 0;
+  }
+
+  body.intelligence-page .coverage {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  body.intelligence-page .coverage > div {
+    border-right: 1px solid var(--platform-line);
+    border-bottom: 1px solid var(--platform-line);
+  }
+
+  body.intelligence-page .coverage > div:nth-child(2n) {
+    border-right: 0;
+  }
+
+  body.intelligence-page .coverage > div:last-child {
+    grid-column: 1 / -1;
+    border-bottom: 0;
+  }
+
+  body.intelligence-page .search-panel input[type="text"] {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.pricing-page .wrap {
+    padding: 14px 10px 24px;
+  }
+
+  body.pricing-page .pricing-steps {
+    grid-template-columns: 1fr;
+  }
+
+  body.pricing-page .pricing-steps > div {
+    border-right: 0;
+    border-bottom: 1px solid var(--platform-line);
+  }
+
+  body.pricing-page .pricing-steps > div:last-child {
+    border-bottom: 0;
+  }
+
+  body.pricing-page .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  body.pricing-page .metric:nth-child(2n) {
+    border-right: 0;
+  }
+
+  body.pricing-page .metric:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.platform-page *,
+  body.platform-page *::before,
+  body.platform-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  body.intelligence-page .spinner,
+  body.intelligence-page .skeleton-row {
+    animation: none !important;
+  }
+}

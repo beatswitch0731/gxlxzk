@@ -1,0 +1,564 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=e7]
+          - paragraph [ref=e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=e9]:
+          - button "刷新当前数据" [ref=e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=e11] [cursor=pointer]
+      - navigation "主要功能" [ref=e12]:
+        - button "总览" [ref=e13] [cursor=pointer]
+        - button "全国找数据" [ref=e14] [cursor=pointer]
+        - button "商务机会" [ref=e15] [cursor=pointer]
+        - button "价格决策" [ref=e16] [cursor=pointer]
+        - button "产业情报" [ref=e17] [cursor=pointer]
+        - button "数据运营" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]: 实时联网与自动调度正常
+        - generic [ref=e23]: 20/20 家交易所可检索 · 20 家索引新鲜
+    - main [ref=e24]:
+      - text: 公开市场证据
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - heading "产业情报" [level=2] [ref=e124]
+            - paragraph [ref=e125]: 查看国内外医疗数据、数据交易、可信计算和 AI 数据集的时效性信息。
+          - generic [ref=e126]: 结果均可追溯至来源链接、抓取时间和原始快照
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - button "产业新闻" [ref=e129] [cursor=pointer]
+            - button "咨询摘要" [ref=e130] [cursor=pointer]
+          - generic [ref=e131]:
+            - textbox "输入关键词" [ref=e132]
+            - combobox [ref=e133]:
+              - option "全部地区" [selected]
+              - option "中国"
+              - option "全球"
+            - combobox [ref=e134]:
+              - option "不限时间" [selected]
+              - option "近24小时"
+              - option "近3天"
+              - option "近7天"
+            - button "查询" [ref=e135] [cursor=pointer]
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - heading "数据交易行业实时情报" [level=2] [ref=e140]
+                - paragraph [ref=e141]: 覆盖交易市场、数据资产化、流通合规、可信技术、AI数据供给和采购合作。悬停或键盘聚焦时自动暂停。
+              - generic [ref=e142]:
+                - generic [ref=e143]: 12 条可信信息
+                - generic [ref=e144]: 本次已生成AI要点
+                - button "继续滚动" [active] [pressed] [ref=e574] [cursor=pointer]
+            - generic "行业情报主题" [ref=e146]:
+              - button "全部主题" [ref=e147] [cursor=pointer]
+              - button "交易市场" [ref=e148] [cursor=pointer]
+              - button "定价与资产化" [ref=e149] [cursor=pointer]
+              - button "流通与合规" [ref=e150] [cursor=pointer]
+              - button "可信技术" [ref=e151] [cursor=pointer]
+              - button "AI数据供给" [ref=e152] [cursor=pointer]
+              - button "采购与合作" [ref=e153] [cursor=pointer]
+            - generic "滚动行业情报，悬停暂停" [ref=e154]:
+              - generic [ref=e155]:
+                - generic [ref=e156]:
+                  - article [ref=e157]:
+                    - generic [ref=e158]:
+                      - generic [ref=e159]: 公开聚合索引
+                      - strong [ref=e160]: 中国数据要素产业新闻 / 汽车之家
+                      - generic [ref=e161]: 国内 · 可信技术
+                    - generic [ref=e162]:
+                      - heading [level=3] [ref=e163]:
+                        - link "【视频】如祺出行智驾数据上架行业可信数据空间 - 汽车之家" [ref=e164] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZEQzXzVBVHJHVVlIaU5qVzFkUXZkcjZqQ0Z6d1EyR3JuOGJXa1RhUENEUGp1YjBGOTNwN2FjYkFBUUduaG9BeUxXM0ZjbHBoQ2JYc0djRjNYaFE?oc=5
+                      - paragraph [ref=e165]:
+                        - strong [ref=e166]: AI 要点：
+                        - text: 如祺出行智驾数据上架行业可信数据空间，促进自动驾驶数据流通。
+                      - generic [ref=e167]:
+                        - generic [ref=e168]: 可信数据空间
+                        - generic [ref=e169]: 数据空间
+                    - generic [ref=e170]:
+                      - strong [ref=e171]: 发布时间
+                      - generic [ref=e172]: 2026/7/24 23:34:56
+                      - generic [ref=e173]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e174] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZEQzXzVBVHJHVVlIaU5qVzFkUXZkcjZqQ0Z6d1EyR3JuOGJXa1RhUENEUGp1YjBGOTNwN2FjYkFBUUduaG9BeUxXM0ZjbHBoQ2JYc0djRjNYaFE?oc=5
+                  - article [ref=e175]:
+                    - generic [ref=e176]:
+                      - generic [ref=e177]: 公开聚合索引
+                      - strong [ref=e178]: 中国数据要素产业新闻 / 观点网
+                      - generic [ref=e179]: 国内 · 可信技术
+                    - generic [ref=e180]:
+                      - heading [level=3] [ref=e181]:
+                        - link "中欧汽车可信数据空间合作签约 含生态与技术两项 - 观点网" [ref=e182] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbnMwZlJvNEVGdEthOU5ZOGNhU001SGdxblBUbVpjTXM0M0RyRjlhNVhGYTRoODVpUXl6MzMyUzdVWW15RHloRFV3TUZkRkgtT29OV3lydU4yaGZhOHROMER3?oc=5
+                      - paragraph [ref=e183]:
+                        - strong [ref=e184]: AI 要点：
+                        - text: 中欧汽车可信数据空间合作签约，推动跨境数据流通与可信技术应用。
+                      - generic [ref=e185]:
+                        - generic [ref=e186]: 可信数据空间
+                        - generic [ref=e187]: 数据空间
+                    - generic [ref=e188]:
+                      - strong [ref=e189]: 发布时间
+                      - generic [ref=e190]: 2026/7/24 19:40:01
+                      - generic [ref=e191]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e192] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbnMwZlJvNEVGdEthOU5ZOGNhU001SGdxblBUbVpjTXM0M0RyRjlhNVhGYTRoODVpUXl6MzMyUzdVWW15RHloRFV3TUZkRkgtT29OV3lydU4yaGZhOHROMER3?oc=5
+                  - article [ref=e193]:
+                    - generic [ref=e194]:
+                      - generic [ref=e195]: 公开聚合索引
+                      - strong [ref=e196]: 中国数据要素产业新闻 / 汽车之心
+                      - generic [ref=e197]: 国内 · 交易市场
+                    - generic [ref=e198]:
+                      - heading [level=3] [ref=e199]:
+                        - link "数据孤岛困局有望破解，500TB智驾数据产品上架汽车行业可信数据空间 - 汽车之心" [ref=e200] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIblZqQnU3RE80NWpKRU9tWVN0eDJ0OHRjV2hNN3hTOTJzenM5VXlqMlN5cXcxUUNCVDNZYmZPYzA5d3kwVjJ0dXJreTlWb1k?oc=5
+                      - paragraph [ref=e201]:
+                        - strong [ref=e202]: AI 要点：
+                        - text: 500TB智驾数据产品上架汽车行业可信数据空间，破解数据孤岛困局。
+                      - generic [ref=e203]:
+                        - generic [ref=e204]: 数据产品
+                        - generic [ref=e205]: 上架
+                    - generic [ref=e206]:
+                      - strong [ref=e207]: 发布时间
+                      - generic [ref=e208]: 2026/7/24 17:44:35
+                      - generic [ref=e209]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e210] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIblZqQnU3RE80NWpKRU9tWVN0eDJ0OHRjV2hNN3hTOTJzenM5VXlqMlN5cXcxUUNCVDNZYmZPYzA5d3kwVjJ0dXJreTlWb1k?oc=5
+                  - article [ref=e211]:
+                    - generic [ref=e212]:
+                      - generic [ref=e213]: 公开聚合索引
+                      - strong [ref=e214]: 中国数据要素产业新闻 / caam.org.cn
+                      - generic [ref=e215]: 国内 · 可信技术
+                    - generic [ref=e216]:
+                      - heading [level=3] [ref=e217]:
+                        - link "中欧汽车行业可信数据空间生态与技术合作正式签约 - caam.org.cn" [ref=e218] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQclVCck10WkZNOVJDYUlOUXJyWEx2bk82MG1ndk9VMVRpMS1yQTJXbE5qam1jWDdBSjRybHZyNGZUcGdVOFBFcUlvQnpIV21ZOTFvVjVHWm5Sdjh5YlAxT293?oc=5
+                      - paragraph [ref=e219]:
+                        - strong [ref=e220]: AI 要点：
+                        - text: 中欧汽车行业可信数据空间生态与技术合作正式签约，促进跨境数据流通。
+                      - generic [ref=e221]:
+                        - generic [ref=e222]: 可信数据空间
+                        - generic [ref=e223]: 数据空间
+                    - generic [ref=e224]:
+                      - strong [ref=e225]: 发布时间
+                      - generic [ref=e226]: 2026/7/23 20:17:47
+                      - generic [ref=e227]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e228] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQclVCck10WkZNOVJDYUlOUXJyWEx2bk82MG1ndk9VMVRpMS1yQTJXbE5qam1jWDdBSjRybHZyNGZUcGdVOFBFcUlvQnpIV21ZOTFvVjVHWm5Sdjh5YlAxT293?oc=5
+                  - article [ref=e229]:
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: 公开聚合索引
+                      - strong [ref=e232]: 中国数据要素产业新闻 / 新浪财经
+                      - generic [ref=e233]: 国内 · 流通与合规
+                    - generic [ref=e234]:
+                      - heading [level=3] [ref=e235]:
+                        - 'link "官宣: “促进APEC数据跨境流动合作中国中心”将落户深圳前海 - 新浪财经" [ref=e236] [cursor=pointer]':
+                          - /url: https://news.google.com/rss/articles/CBMieEFVX3lxTE42RURESXZnNzRzSkVGYm9CdTlpUWVjNHZkUVNCdFdjZmprdU9OUG1FZmlqQjJSd2FKN2FWQTVlbDJPNXRRMFNJSE1JNk12VnJGYTZUNUwyZk96em9tNVpHdkVRNzI0cm9nLVpMUF9tcDVsbG5CZ3NQWA?oc=5
+                      - paragraph [ref=e237]:
+                        - strong [ref=e238]: AI 要点：
+                        - text: APEC数据跨境流动合作中国中心将落户深圳前海，促进数据跨境流通。
+                      - generic [ref=e239]: 数据跨境
+                    - generic [ref=e241]:
+                      - strong [ref=e242]: 发布时间
+                      - generic [ref=e243]: 2026/7/24 23:22:00
+                      - generic [ref=e244]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e245] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMieEFVX3lxTE42RURESXZnNzRzSkVGYm9CdTlpUWVjNHZkUVNCdFdjZmprdU9OUG1FZmlqQjJSd2FKN2FWQTVlbDJPNXRRMFNJSE1JNk12VnJGYTZUNUwyZk96em9tNVpHdkVRNzI0cm9nLVpMUF9tcDVsbG5CZ3NQWA?oc=5
+                  - article [ref=e246]:
+                    - generic [ref=e247]:
+                      - generic [ref=e248]: 公开聚合索引
+                      - strong [ref=e249]: 中国数据要素产业新闻 / 世界浙商网
+                      - generic [ref=e250]: 国内 · 定价与资产化
+                    - generic [ref=e251]:
+                      - heading [level=3] [ref=e252]:
+                        - link "莲都低空经济数据资产实现省级“零的突破” - 世界浙商网" [ref=e253] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RNzVlQmZ3dlBIUzNhYVJZa0hhWGhvdGdrbGdwamc4RWNmWlpkTlpxMU8ydGlZQnFkUXNSdWxnSG9ud2hIbVpVYWh4S3g4UWFmRUE?oc=5
+                      - paragraph [ref=e254]:
+                        - strong [ref=e255]: AI 要点：
+                        - text: 莲都低空经济数据资产实现省级“零的突破”，数据资产化取得进展。
+                      - generic [ref=e256]: 数据资产
+                    - generic [ref=e258]:
+                      - strong [ref=e259]: 发布时间
+                      - generic [ref=e260]: 2026/7/24 16:47:36
+                      - generic [ref=e261]: 抓取于 2026/7/24 20:43:46
+                      - link "查看可信原文" [ref=e262] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RNzVlQmZ3dlBIUzNhYVJZa0hhWGhvdGdrbGdwamc4RWNmWlpkTlpxMU8ydGlZQnFkUXNSdWxnSG9ud2hIbVpVYWh4S3g4UWFmRUE?oc=5
+                  - article [ref=e263]:
+                    - generic [ref=e264]:
+                      - generic [ref=e265]: 公开聚合索引
+                      - strong [ref=e266]: 中国数据要素产业新闻 / 手机网易网
+                      - generic [ref=e267]: 国内 · 定价与资产化
+                    - generic [ref=e268]:
+                      - heading [level=3] [ref=e269]:
+                        - link "宁波银行绍兴分行：数据资产入表赋能融资 解锁动产融资新场景 - 手机网易网" [ref=e270] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcV9nUDdtaUtBbVd1a29nRVhLaWFBU0REXzZ3TkFnMnlGQ2xpNjdZLUR2TWtxZHcxVWc0RmxLQkJNckhranM2UGdXYTZNUUY0RGpVdmJhdVFDcGp5TG1HT05RRk5Bdw?oc=5
+                      - paragraph [ref=e271]:
+                        - strong [ref=e272]: AI 要点：
+                        - text: 宁波银行绍兴分行数据资产入表赋能融资，解锁动产融资新场景。
+                      - generic [ref=e273]: 数据资产
+                    - generic [ref=e275]:
+                      - strong [ref=e276]: 发布时间
+                      - generic [ref=e277]: 2026/7/24 15:04:12
+                      - generic [ref=e278]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e279] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcV9nUDdtaUtBbVd1a29nRVhLaWFBU0REXzZ3TkFnMnlGQ2xpNjdZLUR2TWtxZHcxVWc0RmxLQkJNckhranM2UGdXYTZNUUY0RGpVdmJhdVFDcGp5TG1HT05RRk5Bdw?oc=5
+                  - article [ref=e280]:
+                    - generic [ref=e281]:
+                      - generic [ref=e282]: 公开聚合索引
+                      - strong [ref=e283]: 全球数据产业新闻 / The Edge Singapore
+                      - generic [ref=e284]: 全球 · AI数据供给
+                    - generic [ref=e285]:
+                      - heading [level=3] [ref=e286]:
+                        - link "Singapore start-up Ropedia raises US$22 mil for robot-training data - The Edge Singapore" [ref=e287] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmZfYnNsd0hGTU5udEpJaUN5bHllMmNDN2xJdmV0LTN5QzdmYVg4YnlCN3dYSUlzRFpxOTV2R0xWY1d4eVhUdlV2T1F6bFgxVHNJRWZ5YVp0R0pJME0tTnEwZWVtWXdPdk83RVFueWg2ZnIzQWpiWnpyc2o0ZHI3NmZzMUNZY3JCdmVsc1R2UnBOcWp5S095eTczZkxka040aGdWZFRSMkluYnRtRnBFRno1dWxYd1hTM1dieWRmalVqMXNiZUVpQdIBzgFBVV95cUxOb2hzRG44S05HMWJoVWl3LUZOdWRDLVhfNVBra3hFOFU1V1NHNVQ4R1hHX2pnWkdYVFBwaERmWnRKLXRWYjNPaFpKU0tvTzRQU1ZTLW9wMzZJNGFJMTY4WUtsOHRvbjlEXzJxbXluRWppN2drOFFkejMza2FINHh2eFNiMWozdE50V0VFSXBjRVVxLWtMdFFIaC1hQW1LMDg1VWFFRlNLb053eFRsY3pvYmROYklZbUtHWUtHQ3Z5eHA5TS1ySDdwdXh6R0hYZw?oc=5
+                      - paragraph [ref=e288]:
+                        - strong [ref=e289]: AI 要点：
+                        - text: 新加坡初创公司Ropedia融资2200万美元，用于机器人训练数据供给。
+                      - generic [ref=e290]: training data
+                    - generic [ref=e292]:
+                      - strong [ref=e293]: 发布时间
+                      - generic [ref=e294]: 2026/7/24 14:03:34
+                      - generic [ref=e295]: 抓取于 2026/7/25 01:44:13
+                      - link "查看可信原文" [ref=e296] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmZfYnNsd0hGTU5udEpJaUN5bHllMmNDN2xJdmV0LTN5QzdmYVg4YnlCN3dYSUlzRFpxOTV2R0xWY1d4eVhUdlV2T1F6bFgxVHNJRWZ5YVp0R0pJME0tTnEwZWVtWXdPdk83RVFueWg2ZnIzQWpiWnpyc2o0ZHI3NmZzMUNZY3JCdmVsc1R2UnBOcWp5S095eTczZkxka040aGdWZFRSMkluYnRtRnBFRno1dWxYd1hTM1dieWRmalVqMXNiZUVpQdIBzgFBVV95cUxOb2hzRG44S05HMWJoVWl3LUZOdWRDLVhfNVBra3hFOFU1V1NHNVQ4R1hHX2pnWkdYVFBwaERmWnRKLXRWYjNPaFpKU0tvTzRQU1ZTLW9wMzZJNGFJMTY4WUtsOHRvbjlEXzJxbXluRWppN2drOFFkejMza2FINHh2eFNiMWozdE50V0VFSXBjRVVxLWtMdFFIaC1hQW1LMDg1VWFFRlNLb053eFRsY3pvYmROYklZbUtHWUtHQ3Z5eHA5TS1ySDdwdXh6R0hYZw?oc=5
+                  - article [ref=e297]:
+                    - generic [ref=e298]:
+                      - generic [ref=e299]: 公开聚合索引
+                      - strong [ref=e300]: 中国数据要素产业新闻 / 搜狐网
+                      - generic [ref=e301]: 国内 · AI数据供给
+                    - generic [ref=e302]:
+                      - heading [level=3] [ref=e303]:
+                        - link "千方科技助力武汉市交通运输局编制高质量数据集建设指南 - 搜狐网" [ref=e304] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJOVWZxd3laTHJvaVN4LXh4MXBVYTl5TXBoR0ZwQ1FuZ1dKeklYc1R2bWNWVFY3SndkNFFLWHl0X2ZfMHZNMC1QLVpPdkJIQUdkdHRDVWxyZU04Ml85MGtwbnVFNGY2ZkUzcnFXUW82YXpvWWlnTnRCamRGbWdvY1JLa3FVQXRlQjRaNQ?oc=5
+                      - paragraph [ref=e305]:
+                        - strong [ref=e306]: AI 要点：
+                        - text: 千方科技助武汉交通局编制高质量数据集建设指南，推动数据流通。
+                      - generic [ref=e307]: 高质量数据集
+                    - generic [ref=e309]:
+                      - strong [ref=e310]: 发布时间
+                      - generic [ref=e311]: 2026/7/24 11:58:00
+                      - generic [ref=e312]: 抓取于 2026/7/25 00:54:08
+                      - link "查看可信原文" [ref=e313] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJOVWZxd3laTHJvaVN4LXh4MXBVYTl5TXBoR0ZwQ1FuZ1dKeklYc1R2bWNWVFY3SndkNFFLWHl0X2ZfMHZNMC1QLVpPdkJIQUdkdHRDVWxyZU04Ml85MGtwbnVFNGY2ZkUzcnFXUW82YXpvWWlnTnRCamRGbWdvY1JLa3FVQXRlQjRaNQ?oc=5
+                  - article [ref=e314]:
+                    - generic [ref=e315]:
+                      - generic [ref=e316]: 公开聚合索引
+                      - strong [ref=e317]: 中国数据要素产业新闻 / 手机网易网
+                      - generic [ref=e318]: 国内 · AI数据供给
+                    - generic [ref=e319]:
+                      - heading [level=3] [ref=e320]:
+                        - link "从WAIC看高质量数据集：告别参数内卷，国标如何重塑产业格局？ - 手机网易网" [ref=e321] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qNGJKTzZhc1pxcUQ5MlNqVlk5QnBEdVcwRUk0RnRKT1NTaDNGd1owMWEwaFFKeG9sYkhRSzZ3OEwxeWpZNFo5VHFidE83Xy02cjdYT1RMcDU3aHZ3a2pJRkRn?oc=5
+                      - paragraph [ref=e322]:
+                        - strong [ref=e323]: AI 要点：
+                        - text: WAIC讨论高质量数据集国标重塑产业，对AI数据供给有重要意义。
+                      - generic [ref=e324]: 高质量数据集
+                    - generic [ref=e326]:
+                      - strong [ref=e327]: 发布时间
+                      - generic [ref=e328]: 2026/7/24 09:51:07
+                      - generic [ref=e329]: 抓取于 2026/7/25 00:54:08
+                      - link "查看可信原文" [ref=e330] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qNGJKTzZhc1pxcUQ5MlNqVlk5QnBEdVcwRUk0RnRKT1NTaDNGd1owMWEwaFFKeG9sYkhRSzZ3OEwxeWpZNFo5VHFidE83Xy02cjdYT1RMcDU3aHZ3a2pJRkRn?oc=5
+                  - article [ref=e331]:
+                    - generic [ref=e332]:
+                      - generic [ref=e333]: 公开聚合索引
+                      - strong [ref=e334]: 中国数据要素产业新闻 / 搜狐网
+                      - generic [ref=e335]: 国内 · 流通与合规
+                    - generic [ref=e336]:
+                      - heading [level=3] [ref=e337]:
+                        - link "欧盟维持韩国GDPR充分性认定，韩欧数据跨境传输保持畅通 - 搜狐网" [ref=e338] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNa0ttLUs2TzdEcTdwQ3p3dkVJX3ZfWktVNkp3NklwTlQ0eTBxWS1CZ3dMVmhkZ3RnYjROZUFsQ1BHcW1nOTVkYmgxalpIN0VJZ3h3VF8xNkVQc0hHSDBmU29rNkpwTXpRU1dqSjE2RTRkZUFwMWotUlh3bkdGb0NYNUF4VU1NcHJPZ3Rpag?oc=5
+                      - paragraph [ref=e339]:
+                        - strong [ref=e340]: AI 要点：
+                        - text: 欧盟维持韩国GDPR充分性认定，保障韩欧数据跨境传输畅通。
+                      - generic [ref=e341]: 数据跨境
+                    - generic [ref=e343]:
+                      - strong [ref=e344]: 发布时间
+                      - generic [ref=e345]: 2026/7/24 09:37:00
+                      - generic [ref=e346]: 抓取于 2026/7/25 01:46:56
+                      - link "查看可信原文" [ref=e347] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNa0ttLUs2TzdEcTdwQ3p3dkVJX3ZfWktVNkp3NklwTlQ0eTBxWS1CZ3dMVmhkZ3RnYjROZUFsQ1BHcW1nOTVkYmgxalpIN0VJZ3h3VF8xNkVQc0hHSDBmU29rNkpwTXpRU1dqSjE2RTRkZUFwMWotUlh3bkdGb0NYNUF4VU1NcHJPZ3Rpag?oc=5
+                  - article [ref=e348]:
+                    - generic [ref=e349]:
+                      - generic [ref=e350]: 公开聚合索引
+                      - strong [ref=e351]: 全球数据产业新闻 / Qazinform
+                      - generic [ref=e352]: 全球 · 交易市场
+                    - generic [ref=e353]:
+                      - heading [level=3] [ref=e354]:
+                        - link "First data exchange platforms registered in Kazakhstan - Qazinform" [ref=e355] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQczRTMXRjN1dOWlYwNExRaVhnUklDZXYtelVZdWtHa1FXRjZ5d1pPMGdzbXZLUWxfTkEtQXd1Um5vRUEyeHJJcS0yRXlaVENmUnJLWnFfa3daU0trbGhYOGZFcUFiZ2pjOU1JOE5NRnA5S2JxcUFzc0tfdFpJcE9MMVlDaXVJLVJyYlZoR0wwWTVaQdIBkgFBVV95cUxQT3prYmQwc1ZHM1BEWkdiVWNxZGI3RHY1SFBSallvbHpFby11ck82UUNOMVVFWC1odXU3X2o2ZHY3blp2TWh4YTBXeTZqRWVtYWlvVHpfXy1ZX3haTVJsR3Z2Zk1vOHJpeDFmdWUxNkJLcXdwanEwU2RxeVV4elRmcGdrM1N4enlsU2tENnRVYmpLQQ?oc=5
+                      - paragraph [ref=e356]:
+                        - strong [ref=e357]: AI 要点：
+                        - text: 哈萨克斯坦注册首批数据交换平台，促进数据流通交易。
+                      - generic [ref=e358]: data exchange
+                    - generic [ref=e360]:
+                      - strong [ref=e361]: 发布时间
+                      - generic [ref=e362]: 2026/7/23 19:44:19
+                      - generic [ref=e363]: 抓取于 2026/7/25 01:44:13
+                      - link "查看可信原文" [ref=e364] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQczRTMXRjN1dOWlYwNExRaVhnUklDZXYtelVZdWtHa1FXRjZ5d1pPMGdzbXZLUWxfTkEtQXd1Um5vRUEyeHJJcS0yRXlaVENmUnJLWnFfa3daU0trbGhYOGZFcUFiZ2pjOU1JOE5NRnA5S2JxcUFzc0tfdFpJcE9MMVlDaXVJLVJyYlZoR0wwWTVaQdIBkgFBVV95cUxQT3prYmQwc1ZHM1BEWkdiVWNxZGI3RHY1SFBSallvbHpFby11ck82UUNOMVVFWC1odXU3X2o2ZHY3blp2TWh4YTBXeTZqRWVtYWlvVHpfXy1ZX3haTVJsR3Z2Zk1vOHJpeDFmdWUxNkJLcXdwanEwU2RxeVV4elRmcGdrM1N4enlsU2tENnRVYmpLQQ?oc=5
+                - generic [ref=e365]:
+                  - article [ref=e366]:
+                    - generic [ref=e367]:
+                      - generic [ref=e368]: 公开聚合索引
+                      - strong [ref=e369]: 中国数据要素产业新闻 / 汽车之家
+                      - generic [ref=e370]: 国内 · 可信技术
+                    - generic [ref=e371]:
+                      - heading [level=3] [ref=e372]:
+                        - link [ref=e373] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZEQzXzVBVHJHVVlIaU5qVzFkUXZkcjZqQ0Z6d1EyR3JuOGJXa1RhUENEUGp1YjBGOTNwN2FjYkFBUUduaG9BeUxXM0ZjbHBoQ2JYc0djRjNYaFE?oc=5
+                          - text: 【视频】如祺出行智驾数据上架行业可信数据空间 - 汽车之家
+                      - paragraph [ref=e374]:
+                        - strong [ref=e375]: AI 要点：
+                        - text: 如祺出行智驾数据上架行业可信数据空间，促进自动驾驶数据流通。
+                      - generic [ref=e376]:
+                        - generic [ref=e377]: 可信数据空间
+                        - generic [ref=e378]: 数据空间
+                    - generic [ref=e379]:
+                      - strong [ref=e380]: 发布时间
+                      - generic [ref=e381]: 2026/7/24 23:34:56
+                      - generic [ref=e382]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e383] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZEQzXzVBVHJHVVlIaU5qVzFkUXZkcjZqQ0Z6d1EyR3JuOGJXa1RhUENEUGp1YjBGOTNwN2FjYkFBUUduaG9BeUxXM0ZjbHBoQ2JYc0djRjNYaFE?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e384]:
+                    - generic [ref=e385]:
+                      - generic [ref=e386]: 公开聚合索引
+                      - strong [ref=e387]: 中国数据要素产业新闻 / 观点网
+                      - generic [ref=e388]: 国内 · 可信技术
+                    - generic [ref=e389]:
+                      - heading [level=3] [ref=e390]:
+                        - link [ref=e391] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbnMwZlJvNEVGdEthOU5ZOGNhU001SGdxblBUbVpjTXM0M0RyRjlhNVhGYTRoODVpUXl6MzMyUzdVWW15RHloRFV3TUZkRkgtT29OV3lydU4yaGZhOHROMER3?oc=5
+                          - text: 中欧汽车可信数据空间合作签约 含生态与技术两项 - 观点网
+                      - paragraph [ref=e392]:
+                        - strong [ref=e393]: AI 要点：
+                        - text: 中欧汽车可信数据空间合作签约，推动跨境数据流通与可信技术应用。
+                      - generic [ref=e394]:
+                        - generic [ref=e395]: 可信数据空间
+                        - generic [ref=e396]: 数据空间
+                    - generic [ref=e397]:
+                      - strong [ref=e398]: 发布时间
+                      - generic [ref=e399]: 2026/7/24 19:40:01
+                      - generic [ref=e400]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e401] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbnMwZlJvNEVGdEthOU5ZOGNhU001SGdxblBUbVpjTXM0M0RyRjlhNVhGYTRoODVpUXl6MzMyUzdVWW15RHloRFV3TUZkRkgtT29OV3lydU4yaGZhOHROMER3?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e402]:
+                    - generic [ref=e403]:
+                      - generic [ref=e404]: 公开聚合索引
+                      - strong [ref=e405]: 中国数据要素产业新闻 / 汽车之心
+                      - generic [ref=e406]: 国内 · 交易市场
+                    - generic [ref=e407]:
+                      - heading [level=3] [ref=e408]:
+                        - link [ref=e409] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIblZqQnU3RE80NWpKRU9tWVN0eDJ0OHRjV2hNN3hTOTJzenM5VXlqMlN5cXcxUUNCVDNZYmZPYzA5d3kwVjJ0dXJreTlWb1k?oc=5
+                          - text: 数据孤岛困局有望破解，500TB智驾数据产品上架汽车行业可信数据空间 - 汽车之心
+                      - paragraph [ref=e410]:
+                        - strong [ref=e411]: AI 要点：
+                        - text: 500TB智驾数据产品上架汽车行业可信数据空间，破解数据孤岛困局。
+                      - generic [ref=e412]:
+                        - generic [ref=e413]: 数据产品
+                        - generic [ref=e414]: 上架
+                    - generic [ref=e415]:
+                      - strong [ref=e416]: 发布时间
+                      - generic [ref=e417]: 2026/7/24 17:44:35
+                      - generic [ref=e418]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e419] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIblZqQnU3RE80NWpKRU9tWVN0eDJ0OHRjV2hNN3hTOTJzenM5VXlqMlN5cXcxUUNCVDNZYmZPYzA5d3kwVjJ0dXJreTlWb1k?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e420]:
+                    - generic [ref=e421]:
+                      - generic [ref=e422]: 公开聚合索引
+                      - strong [ref=e423]: 中国数据要素产业新闻 / caam.org.cn
+                      - generic [ref=e424]: 国内 · 可信技术
+                    - generic [ref=e425]:
+                      - heading [level=3] [ref=e426]:
+                        - link [ref=e427] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQclVCck10WkZNOVJDYUlOUXJyWEx2bk82MG1ndk9VMVRpMS1yQTJXbE5qam1jWDdBSjRybHZyNGZUcGdVOFBFcUlvQnpIV21ZOTFvVjVHWm5Sdjh5YlAxT293?oc=5
+                          - text: 中欧汽车行业可信数据空间生态与技术合作正式签约 - caam.org.cn
+                      - paragraph [ref=e428]:
+                        - strong [ref=e429]: AI 要点：
+                        - text: 中欧汽车行业可信数据空间生态与技术合作正式签约，促进跨境数据流通。
+                      - generic [ref=e430]:
+                        - generic [ref=e431]: 可信数据空间
+                        - generic [ref=e432]: 数据空间
+                    - generic [ref=e433]:
+                      - strong [ref=e434]: 发布时间
+                      - generic [ref=e435]: 2026/7/23 20:17:47
+                      - generic [ref=e436]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e437] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQclVCck10WkZNOVJDYUlOUXJyWEx2bk82MG1ndk9VMVRpMS1yQTJXbE5qam1jWDdBSjRybHZyNGZUcGdVOFBFcUlvQnpIV21ZOTFvVjVHWm5Sdjh5YlAxT293?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e438]:
+                    - generic [ref=e439]:
+                      - generic [ref=e440]: 公开聚合索引
+                      - strong [ref=e441]: 中国数据要素产业新闻 / 新浪财经
+                      - generic [ref=e442]: 国内 · 流通与合规
+                    - generic [ref=e443]:
+                      - heading [level=3] [ref=e444]:
+                        - link [ref=e445] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMieEFVX3lxTE42RURESXZnNzRzSkVGYm9CdTlpUWVjNHZkUVNCdFdjZmprdU9OUG1FZmlqQjJSd2FKN2FWQTVlbDJPNXRRMFNJSE1JNk12VnJGYTZUNUwyZk96em9tNVpHdkVRNzI0cm9nLVpMUF9tcDVsbG5CZ3NQWA?oc=5
+                          - text: "官宣: “促进APEC数据跨境流动合作中国中心”将落户深圳前海 - 新浪财经"
+                      - paragraph [ref=e446]:
+                        - strong [ref=e447]: AI 要点：
+                        - text: APEC数据跨境流动合作中国中心将落户深圳前海，促进数据跨境流通。
+                      - generic [ref=e448]: 数据跨境
+                    - generic [ref=e450]:
+                      - strong [ref=e451]: 发布时间
+                      - generic [ref=e452]: 2026/7/24 23:22:00
+                      - generic [ref=e453]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e454] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMieEFVX3lxTE42RURESXZnNzRzSkVGYm9CdTlpUWVjNHZkUVNCdFdjZmprdU9OUG1FZmlqQjJSd2FKN2FWQTVlbDJPNXRRMFNJSE1JNk12VnJGYTZUNUwyZk96em9tNVpHdkVRNzI0cm9nLVpMUF9tcDVsbG5CZ3NQWA?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e455]:
+                    - generic [ref=e456]:
+                      - generic [ref=e457]: 公开聚合索引
+                      - strong [ref=e458]: 中国数据要素产业新闻 / 世界浙商网
+                      - generic [ref=e459]: 国内 · 定价与资产化
+                    - generic [ref=e460]:
+                      - heading [level=3] [ref=e461]:
+                        - link [ref=e462] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RNzVlQmZ3dlBIUzNhYVJZa0hhWGhvdGdrbGdwamc4RWNmWlpkTlpxMU8ydGlZQnFkUXNSdWxnSG9ud2hIbVpVYWh4S3g4UWFmRUE?oc=5
+                          - text: 莲都低空经济数据资产实现省级“零的突破” - 世界浙商网
+                      - paragraph [ref=e463]:
+                        - strong [ref=e464]: AI 要点：
+                        - text: 莲都低空经济数据资产实现省级“零的突破”，数据资产化取得进展。
+                      - generic [ref=e465]: 数据资产
+                    - generic [ref=e467]:
+                      - strong [ref=e468]: 发布时间
+                      - generic [ref=e469]: 2026/7/24 16:47:36
+                      - generic [ref=e470]: 抓取于 2026/7/24 20:43:46
+                      - link [ref=e471] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RNzVlQmZ3dlBIUzNhYVJZa0hhWGhvdGdrbGdwamc4RWNmWlpkTlpxMU8ydGlZQnFkUXNSdWxnSG9ud2hIbVpVYWh4S3g4UWFmRUE?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e472]:
+                    - generic [ref=e473]:
+                      - generic [ref=e474]: 公开聚合索引
+                      - strong [ref=e475]: 中国数据要素产业新闻 / 手机网易网
+                      - generic [ref=e476]: 国内 · 定价与资产化
+                    - generic [ref=e477]:
+                      - heading [level=3] [ref=e478]:
+                        - link [ref=e479] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcV9nUDdtaUtBbVd1a29nRVhLaWFBU0REXzZ3TkFnMnlGQ2xpNjdZLUR2TWtxZHcxVWc0RmxLQkJNckhranM2UGdXYTZNUUY0RGpVdmJhdVFDcGp5TG1HT05RRk5Bdw?oc=5
+                          - text: 宁波银行绍兴分行：数据资产入表赋能融资 解锁动产融资新场景 - 手机网易网
+                      - paragraph [ref=e480]:
+                        - strong [ref=e481]: AI 要点：
+                        - text: 宁波银行绍兴分行数据资产入表赋能融资，解锁动产融资新场景。
+                      - generic [ref=e482]: 数据资产
+                    - generic [ref=e484]:
+                      - strong [ref=e485]: 发布时间
+                      - generic [ref=e486]: 2026/7/24 15:04:12
+                      - generic [ref=e487]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e488] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcV9nUDdtaUtBbVd1a29nRVhLaWFBU0REXzZ3TkFnMnlGQ2xpNjdZLUR2TWtxZHcxVWc0RmxLQkJNckhranM2UGdXYTZNUUY0RGpVdmJhdVFDcGp5TG1HT05RRk5Bdw?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e489]:
+                    - generic [ref=e490]:
+                      - generic [ref=e491]: 公开聚合索引
+                      - strong [ref=e492]: 全球数据产业新闻 / The Edge Singapore
+                      - generic [ref=e493]: 全球 · AI数据供给
+                    - generic [ref=e494]:
+                      - heading [level=3] [ref=e495]:
+                        - link [ref=e496] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmZfYnNsd0hGTU5udEpJaUN5bHllMmNDN2xJdmV0LTN5QzdmYVg4YnlCN3dYSUlzRFpxOTV2R0xWY1d4eVhUdlV2T1F6bFgxVHNJRWZ5YVp0R0pJME0tTnEwZWVtWXdPdk83RVFueWg2ZnIzQWpiWnpyc2o0ZHI3NmZzMUNZY3JCdmVsc1R2UnBOcWp5S095eTczZkxka040aGdWZFRSMkluYnRtRnBFRno1dWxYd1hTM1dieWRmalVqMXNiZUVpQdIBzgFBVV95cUxOb2hzRG44S05HMWJoVWl3LUZOdWRDLVhfNVBra3hFOFU1V1NHNVQ4R1hHX2pnWkdYVFBwaERmWnRKLXRWYjNPaFpKU0tvTzRQU1ZTLW9wMzZJNGFJMTY4WUtsOHRvbjlEXzJxbXluRWppN2drOFFkejMza2FINHh2eFNiMWozdE50V0VFSXBjRVVxLWtMdFFIaC1hQW1LMDg1VWFFRlNLb053eFRsY3pvYmROYklZbUtHWUtHQ3Z5eHA5TS1ySDdwdXh6R0hYZw?oc=5
+                          - text: Singapore start-up Ropedia raises US$22 mil for robot-training data - The Edge Singapore
+                      - paragraph [ref=e497]:
+                        - strong [ref=e498]: AI 要点：
+                        - text: 新加坡初创公司Ropedia融资2200万美元，用于机器人训练数据供给。
+                      - generic [ref=e499]: training data
+                    - generic [ref=e501]:
+                      - strong [ref=e502]: 发布时间
+                      - generic [ref=e503]: 2026/7/24 14:03:34
+                      - generic [ref=e504]: 抓取于 2026/7/25 01:44:13
+                      - link [ref=e505] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmZfYnNsd0hGTU5udEpJaUN5bHllMmNDN2xJdmV0LTN5QzdmYVg4YnlCN3dYSUlzRFpxOTV2R0xWY1d4eVhUdlV2T1F6bFgxVHNJRWZ5YVp0R0pJME0tTnEwZWVtWXdPdk83RVFueWg2ZnIzQWpiWnpyc2o0ZHI3NmZzMUNZY3JCdmVsc1R2UnBOcWp5S095eTczZkxka040aGdWZFRSMkluYnRtRnBFRno1dWxYd1hTM1dieWRmalVqMXNiZUVpQdIBzgFBVV95cUxOb2hzRG44S05HMWJoVWl3LUZOdWRDLVhfNVBra3hFOFU1V1NHNVQ4R1hHX2pnWkdYVFBwaERmWnRKLXRWYjNPaFpKU0tvTzRQU1ZTLW9wMzZJNGFJMTY4WUtsOHRvbjlEXzJxbXluRWppN2drOFFkejMza2FINHh2eFNiMWozdE50V0VFSXBjRVVxLWtMdFFIaC1hQW1LMDg1VWFFRlNLb053eFRsY3pvYmROYklZbUtHWUtHQ3Z5eHA5TS1ySDdwdXh6R0hYZw?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e506]:
+                    - generic [ref=e507]:
+                      - generic [ref=e508]: 公开聚合索引
+                      - strong [ref=e509]: 中国数据要素产业新闻 / 搜狐网
+                      - generic [ref=e510]: 国内 · AI数据供给
+                    - generic [ref=e511]:
+                      - heading [level=3] [ref=e512]:
+                        - link [ref=e513] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJOVWZxd3laTHJvaVN4LXh4MXBVYTl5TXBoR0ZwQ1FuZ1dKeklYc1R2bWNWVFY3SndkNFFLWHl0X2ZfMHZNMC1QLVpPdkJIQUdkdHRDVWxyZU04Ml85MGtwbnVFNGY2ZkUzcnFXUW82YXpvWWlnTnRCamRGbWdvY1JLa3FVQXRlQjRaNQ?oc=5
+                          - text: 千方科技助力武汉市交通运输局编制高质量数据集建设指南 - 搜狐网
+                      - paragraph [ref=e514]:
+                        - strong [ref=e515]: AI 要点：
+                        - text: 千方科技助武汉交通局编制高质量数据集建设指南，推动数据流通。
+                      - generic [ref=e516]: 高质量数据集
+                    - generic [ref=e518]:
+                      - strong [ref=e519]: 发布时间
+                      - generic [ref=e520]: 2026/7/24 11:58:00
+                      - generic [ref=e521]: 抓取于 2026/7/25 00:54:08
+                      - link [ref=e522] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTJOVWZxd3laTHJvaVN4LXh4MXBVYTl5TXBoR0ZwQ1FuZ1dKeklYc1R2bWNWVFY3SndkNFFLWHl0X2ZfMHZNMC1QLVpPdkJIQUdkdHRDVWxyZU04Ml85MGtwbnVFNGY2ZkUzcnFXUW82YXpvWWlnTnRCamRGbWdvY1JLa3FVQXRlQjRaNQ?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e523]:
+                    - generic [ref=e524]:
+                      - generic [ref=e525]: 公开聚合索引
+                      - strong [ref=e526]: 中国数据要素产业新闻 / 手机网易网
+                      - generic [ref=e527]: 国内 · AI数据供给
+                    - generic [ref=e528]:
+                      - heading [level=3] [ref=e529]:
+                        - link [ref=e530] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qNGJKTzZhc1pxcUQ5MlNqVlk5QnBEdVcwRUk0RnRKT1NTaDNGd1owMWEwaFFKeG9sYkhRSzZ3OEwxeWpZNFo5VHFidE83Xy02cjdYT1RMcDU3aHZ3a2pJRkRn?oc=5
+                          - text: 从WAIC看高质量数据集：告别参数内卷，国标如何重塑产业格局？ - 手机网易网
+                      - paragraph [ref=e531]:
+                        - strong [ref=e532]: AI 要点：
+                        - text: WAIC讨论高质量数据集国标重塑产业，对AI数据供给有重要意义。
+                      - generic [ref=e533]: 高质量数据集
+                    - generic [ref=e535]:
+                      - strong [ref=e536]: 发布时间
+                      - generic [ref=e537]: 2026/7/24 09:51:07
+                      - generic [ref=e538]: 抓取于 2026/7/25 00:54:08
+                      - link [ref=e539] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qNGJKTzZhc1pxcUQ5MlNqVlk5QnBEdVcwRUk0RnRKT1NTaDNGd1owMWEwaFFKeG9sYkhRSzZ3OEwxeWpZNFo5VHFidE83Xy02cjdYT1RMcDU3aHZ3a2pJRkRn?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e540]:
+                    - generic [ref=e541]:
+                      - generic [ref=e542]: 公开聚合索引
+                      - strong [ref=e543]: 中国数据要素产业新闻 / 搜狐网
+                      - generic [ref=e544]: 国内 · 流通与合规
+                    - generic [ref=e545]:
+                      - heading [level=3] [ref=e546]:
+                        - link [ref=e547] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNa0ttLUs2TzdEcTdwQ3p3dkVJX3ZfWktVNkp3NklwTlQ0eTBxWS1CZ3dMVmhkZ3RnYjROZUFsQ1BHcW1nOTVkYmgxalpIN0VJZ3h3VF8xNkVQc0hHSDBmU29rNkpwTXpRU1dqSjE2RTRkZUFwMWotUlh3bkdGb0NYNUF4VU1NcHJPZ3Rpag?oc=5
+                          - text: 欧盟维持韩国GDPR充分性认定，韩欧数据跨境传输保持畅通 - 搜狐网
+                      - paragraph [ref=e548]:
+                        - strong [ref=e549]: AI 要点：
+                        - text: 欧盟维持韩国GDPR充分性认定，保障韩欧数据跨境传输畅通。
+                      - generic [ref=e550]: 数据跨境
+                    - generic [ref=e552]:
+                      - strong [ref=e553]: 发布时间
+                      - generic [ref=e554]: 2026/7/24 09:37:00
+                      - generic [ref=e555]: 抓取于 2026/7/25 01:46:56
+                      - link [ref=e556] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNa0ttLUs2TzdEcTdwQ3p3dkVJX3ZfWktVNkp3NklwTlQ0eTBxWS1CZ3dMVmhkZ3RnYjROZUFsQ1BHcW1nOTVkYmgxalpIN0VJZ3h3VF8xNkVQc0hHSDBmU29rNkpwTXpRU1dqSjE2RTRkZUFwMWotUlh3bkdGb0NYNUF4VU1NcHJPZ3Rpag?oc=5
+                        - text: 查看可信原文
+                  - article [ref=e557]:
+                    - generic [ref=e558]:
+                      - generic [ref=e559]: 公开聚合索引
+                      - strong [ref=e560]: 全球数据产业新闻 / Qazinform
+                      - generic [ref=e561]: 全球 · 交易市场
+                    - generic [ref=e562]:
+                      - heading [level=3] [ref=e563]:
+                        - link [ref=e564] [cursor=pointer]:
+                          - /url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQczRTMXRjN1dOWlYwNExRaVhnUklDZXYtelVZdWtHa1FXRjZ5d1pPMGdzbXZLUWxfTkEtQXd1Um5vRUEyeHJJcS0yRXlaVENmUnJLWnFfa3daU0trbGhYOGZFcUFiZ2pjOU1JOE5NRnA5S2JxcUFzc0tfdFpJcE9MMVlDaXVJLVJyYlZoR0wwWTVaQdIBkgFBVV95cUxQT3prYmQwc1ZHM1BEWkdiVWNxZGI3RHY1SFBSallvbHpFby11ck82UUNOMVVFWC1odXU3X2o2ZHY3blp2TWh4YTBXeTZqRWVtYWlvVHpfXy1ZX3haTVJsR3Z2Zk1vOHJpeDFmdWUxNkJLcXdwanEwU2RxeVV4elRmcGdrM1N4enlsU2tENnRVYmpLQQ?oc=5
+                          - text: First data exchange platforms registered in Kazakhstan - Qazinform
+                      - paragraph [ref=e565]:
+                        - strong [ref=e566]: AI 要点：
+                        - text: 哈萨克斯坦注册首批数据交换平台，促进数据流通交易。
+                      - generic [ref=e567]: data exchange
+                    - generic [ref=e569]:
+                      - strong [ref=e570]: 发布时间
+                      - generic [ref=e571]: 2026/7/23 19:44:19
+                      - generic [ref=e572]: 抓取于 2026/7/25 01:44:13
+                      - link [ref=e573] [cursor=pointer]:
+                        - /url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQczRTMXRjN1dOWlYwNExRaVhnUklDZXYtelVZdWtHa1FXRjZ5d1pPMGdzbXZLUWxfTkEtQXd1Um5vRUEyeHJJcS0yRXlaVENmUnJLWnFfa3daU0trbGhYOGZFcUFiZ2pjOU1JOE5NRnA5S2JxcUFzc0tfdFpJcE9MMVlDaXVJLVJyYlZoR0wwWTVaQdIBkgFBVV95cUxQT3prYmQwc1ZHM1BEWkdiVWNxZGI3RHY1SFBSallvbHpFby11ck82UUNOMVVFWC1odXU3X2o2ZHY3blp2TWh4YTBXeTZqRWVtYWlvVHpfXy1ZX3haTVJsR3Z2Zk1vOHJpeDFmdWUxNkJLcXdwanEwU2RxeVV4elRmcGdrM1N4enlsU2tENnRVYmpLQQ?oc=5
+                        - text: 查看可信原文
+    - generic [ref=e86]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=e87] [cursor=pointer]

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <title>智能助手 · 数据交易所聚合平台</title>
+    <link rel="stylesheet" href="/agent-static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 移动端菜单按钮 -->
+        <button class="mobile-menu-btn icon-btn" id="mobile-menu-btn" title="菜单" aria-label="打开会话菜单">
+            <i data-lucide="panel-left"></i>
+        </button>
+
+        <!-- 侧边栏 -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="brand-mark" aria-hidden="true"><i data-lucide="database-zap"></i></div>
+                <div class="brand-copy">
+                    <h1>数据交易助手</h1>
+                    <div class="subtitle">市场情报与价格参考</div>
+                </div>
+            </div>
+
+            <button class="new-chat-btn" id="new-chat-btn">
+                <i data-lucide="square-pen"></i>
+                <span>新建分析</span>
+                <kbd>⌘ K</kbd>
+            </button>
+
+            <div class="sidebar-label">最近对话</div>
+            <div class="session-list" id="session-list">
+                <!-- 会话列表动态填充 -->
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="footer-signal"><i data-lucide="circle-check"></i> 数据源持续监测</span>
+                <span>来源可追溯，结论需人工核验</span>
+            </div>
+        </aside>
+
+        <!-- 主聊天区 -->
+        <main class="chat-area">
+            <!-- 顶部栏 -->
+            <header class="chat-header">
+                <div class="header-title-block">
+                    <div class="title" id="chat-header-title">医疗商务助手</div>
+                </div>
+                <div class="header-actions">
+                    <label class="select-control model-control">
+                        <i data-lucide="cpu"></i>
+                        <select id="agent-model" class="mode-select" title="选择 DeepSeek 模型" aria-label="DeepSeek 模型">
+                            <option value="deepseek-v4-flash">V4 Flash · 省额度</option>
+                            <option value="deepseek-v4-pro">V4 Pro · 高质量</option>
+                        </select>
+                    </label>
+                    <label class="select-control">
+                        <i data-lucide="brain-circuit"></i>
+                        <select id="agent-mode" class="mode-select" title="思考模式" aria-label="思考模式">
+                            <option value="standard">快速回答</option>
+                            <option value="deep">思考模式</option>
+                        </select>
+                    </label>
+                    <div class="status">
+                        <span class="status-dot" id="status-dot"></span>
+                        <span id="status-text">检查中...</span>
+                    </div>
+                    <button class="settings-btn" id="dashboard-btn" type="button" aria-label="7日产业情报看板" title="7日产业情报看板">
+                        <i data-lucide="chart-no-axes-column-increasing"></i><span>7日看板</span>
+                    </button>
+                    <button class="settings-btn icon-btn" id="settings-btn" type="button" aria-label="设置" title="设置">
+                        <i data-lucide="sliders-horizontal"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- 消息区 -->
+            <div class="messages-container" id="messages-container">
+                <!-- 欢迎界面 -->
+                <div class="welcome-screen" id="welcome-screen">
+                    <div class="welcome-avatar" aria-hidden="true"><i data-lucide="sparkles"></i></div>
+                    <h2>今天想了解什么？</h2>
+                    <p>我可以帮你查询挂牌数据产品、比较市场价格、核验来源并整理下一步商务行动。</p>
+                    <div class="quick-actions">
+                        <button class="quick-action-btn" data-query="列出今天最值得跟进的10个医疗采购或买方需求，并说明排序依据和下一步行动">
+                            <span class="quick-icon"><i data-lucide="crosshair"></i></span>
+                            <span class="quick-copy"><strong>今日重点商务机会</strong><small>按时效、预算与证据完整度排序</small></span>
+                            <i class="quick-arrow" data-lucide="arrow-up-right"></i>
+                        </button>
+                        <button class="quick-action-btn" data-query="查看客户跟进工作台，指出现在最需要推进的客户及待办事项">
+                            <span class="quick-icon"><i data-lucide="contact-round"></i></span>
+                            <span class="quick-copy"><strong>客户跟进建议</strong><small>聚焦高价值客户与下一步待办</small></span>
+                            <i class="quick-arrow" data-lucide="arrow-up-right"></i>
+                        </button>
+                        <button class="quick-action-btn" data-query="生成近7天医疗数据、可信计算、数据交易和AI数据集产业简报，区分国内与全球信息并附来源">
+                            <span class="quick-icon"><i data-lucide="radar"></i></span>
+                            <span class="quick-copy"><strong>近7日产业简报</strong><small>国内外动态、图表与简练结论</small></span>
+                            <i class="quick-arrow" data-lucide="arrow-up-right"></i>
+                        </button>
+                        <button class="quick-action-btn" data-query="平台目前的数据来源、更新时间、采集告警和数据可信度情况怎么样？">
+                            <span class="quick-icon"><i data-lucide="shield-check"></i></span>
+                            <span class="quick-copy"><strong>检查数据可信度</strong><small>来源、快照、更新时间与采集告警</small></span>
+                            <i class="quick-arrow" data-lucide="arrow-up-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 输入区 -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <div class="composer-mark" aria-hidden="true"><i data-lucide="sparkles"></i></div>
+                    <textarea
+                        class="message-input"
+                        id="message-input"
+                        placeholder="输入你的问题，例如：帮我查一下最近的医疗数据集..."
+                        rows="1"
+                    ></textarea>
+                    <button class="send-btn" id="send-btn" title="发送" aria-label="发送消息">
+                        <i data-lucide="arrow-up"></i>
+                    </button>
+                </div>
+                <div class="input-hint">
+                    <span id="active-model-hint">V4 Flash · 快速回答 · 最多 800 tokens</span>
+                    <span class="hint-divider"></span>
+                    <span><i data-lucide="shield-alert"></i> AI 结论需核验来源</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="settings-overlay" id="settings-overlay" hidden>
+        <section class="settings-panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+            <div class="settings-head">
+                <div>
+                    <h3 id="settings-title">DeepSeek 与额度设置</h3>
+                    <p>密钥仅保存到本机配置，页面只显示脱敏尾号，不会回显完整内容。</p>
+                </div>
+                <button class="settings-close icon-btn" id="settings-close" type="button" aria-label="关闭"><i data-lucide="x"></i></button>
+            </div>
+            <section class="model-settings" aria-labelledby="model-settings-title">
+                <div class="model-settings-head">
+                    <div><strong id="model-settings-title">模型与生成参数</strong><p id="model-cost-note">Flash 适合日常检索与工具调用。</p></div>
+                    <button id="reset-model-btn" class="text-btn" type="button">恢复推荐</button>
+                </div>
+                <div class="preset-row" aria-label="模型预设">
+                    <button type="button" data-model-preset="economy">省额度</button>
+                    <button type="button" data-model-preset="balanced">业务分析</button>
+                    <button type="button" data-model-preset="deep">深度推演</button>
+                </div>
+                <div class="parameter-grid">
+                    <label>模型
+                        <select id="settings-model">
+                            <option value="deepseek-v4-flash">DeepSeek V4 Flash</option>
+                            <option value="deepseek-v4-pro">DeepSeek V4 Pro</option>
+                        </select>
+                    </label>
+                    <label>思考
+                        <select id="settings-thinking">
+                            <option value="disabled">关闭 · 更省额度</option>
+                            <option value="enabled">开启 · 复杂问题</option>
+                        </select>
+                    </label>
+                    <label>推理强度
+                        <select id="settings-effort">
+                            <option value="high">High · 默认</option>
+                            <option value="max">Max · 仅疑难任务</option>
+                        </select>
+                    </label>
+                    <label>最大输出 Tokens
+                        <input id="settings-max-tokens" type="number" min="128" max="8000" step="128" inputmode="numeric">
+                    </label>
+                    <label class="parameter-wide">稳定性 / 创造性
+                        <div class="range-row"><input id="settings-temperature" type="range" min="0" max="2" step="0.05"><output id="temperature-value">0.20</output></div>
+                    </label>
+                </div>
+                <div class="settings-note">推荐商务检索使用 0.2。最大输出受每日 Token 和月度预算硬限制；不开放已失效的惩罚参数，也不同时调整 top_p。</div>
+            </section>
+            <section class="key-manager" aria-labelledby="saved-keys-title">
+                <div class="key-manager-head">
+                    <div>
+                        <strong id="saved-keys-title">已保存密钥</strong>
+                        <p>完整密钥不会显示在页面中</p>
+                    </div>
+                    <span class="key-count" id="api-key-count">0 个</span>
+                </div>
+                <div class="api-key-list" id="api-key-list" aria-live="polite">
+                    <div class="key-list-loading">正在读取本机密钥…</div>
+                </div>
+                <label class="settings-label" for="api-key-input">添加 DeepSeek API Key</label>
+                <div class="key-row">
+                    <input id="api-key-input" type="password" autocomplete="off" spellcheck="false" placeholder="sk-...">
+                    <button id="save-key-btn" type="button">保存并使用</button>
+                </div>
+                <div class="settings-note">新密钥保存后会自动设为当前使用项。请勿把完整密钥发送到聊天或截图中。</div>
+            </section>
+            <div class="usage-grid" id="usage-grid">
+                <div><span>今日调用</span><strong id="usage-calls">--</strong></div>
+                <div><span>今日 Tokens</span><strong id="usage-tokens">--</strong></div>
+                <div><span>本月估算</span><strong id="usage-cost">--</strong></div>
+                <div><span>月度上限</span><strong id="usage-limit">--</strong></div>
+            </div>
+            <div class="settings-actions">
+                <span id="settings-message" aria-live="polite"></span>
+            </div>
+        </section>
+    </div>
+
+    <div class="dashboard-overlay" id="dashboard-overlay" hidden>
+        <section class="dashboard-panel" role="dialog" aria-modal="true" aria-labelledby="dashboard-title">
+            <div class="dashboard-head">
+                <div>
+                    <h3 id="dashboard-title">近7日产业情报看板</h3>
+                    <p id="dashboard-subtitle">产业信号、来源可信度和商务机会均直接取自平台数据</p>
+                </div>
+                <button class="settings-close icon-btn" id="dashboard-close" type="button" aria-label="关闭看板"><i data-lucide="x"></i></button>
+            </div>
+            <div class="dashboard-summary" id="dashboard-summary"></div>
+            <div class="dashboard-grid">
+                <article class="dashboard-card">
+                    <div class="dashboard-card-title" id="signal-chart-title">产业信号强度</div>
+                    <div id="signal-chart" class="bar-chart"></div>
+                </article>
+                <article class="dashboard-card">
+                    <div class="dashboard-card-title">国内 / 全球资讯</div>
+                    <div id="scope-chart" class="scope-layout"></div>
+                </article>
+                <article class="dashboard-card">
+                    <div class="dashboard-card-title">商务机会结构</div>
+                    <div id="opportunity-chart" class="bar-chart"></div>
+                </article>
+                <article class="dashboard-card">
+                    <div class="dashboard-card-title">来源运行健康度</div>
+                    <div id="health-chart"></div>
+                </article>
+                <article class="dashboard-card dashboard-wide">
+                    <div class="dashboard-card-title">最新可信时间线</div>
+                    <div id="news-timeline" class="news-timeline"></div>
+                </article>
+                <article class="dashboard-card dashboard-wide">
+                    <div class="dashboard-card-title">当前高分商务机会</div>
+                    <div id="opportunity-list" class="opportunity-list"></div>
+                </article>
+            </div>
+            <div class="dashboard-foot" id="dashboard-foot"></div>
+        </section>
+    </div>
+
+    <script src="/agent-static/lucide.min.js"></script>
+    <script src="/agent-static/markdown-it.min.js"></script>
+    <script src="/agent-static/echarts.min.js"></script>
+    <script src="/agent-static/app.js"></script>
+</body>
+</html>

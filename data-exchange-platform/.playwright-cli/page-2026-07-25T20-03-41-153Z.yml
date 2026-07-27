@@ -1,0 +1,169 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - link [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "湖北省数据流通交易平台" [ref=e11]
+      - menubar [ref=e14]:
+        - menuitem [ref=e15] [cursor=pointer]:
+          - link "首页" [ref=e16]:
+            - /url: /
+        - menuitem [ref=e18] [cursor=pointer]:
+          - link "数据资源目录" [ref=e19]:
+            - /url: /dataResourceDirectory
+        - menuitem [ref=e21] [cursor=pointer]:
+          - link "数据产品" [ref=e22]:
+            - /url: /product
+        - menuitem [ref=e24] [cursor=pointer]:
+          - link "特色专区" [ref=e25]:
+            - /url: /specialArea
+        - menuitem [ref=e27] [cursor=pointer]:
+          - link "需求大厅" [ref=e28]:
+            - /url: /demand
+        - menuitem "更多 " [ref=e30]:
+          - generic [ref=e31] [cursor=pointer]:
+            - text: 更多
+            - generic [ref=e32]: 
+    - button "工作台" [ref=e35] [cursor=pointer]
+    - generic [ref=e36] [cursor=pointer]:
+      - generic [ref=e37]: 登录
+      - generic [ref=e38]: 注册
+    - button [ref=e41] [cursor=pointer]
+  - generic [ref=e46]:
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e59]:
+          - button "Go to slide 1" [ref=e60] [cursor=pointer]
+          - button "Go to slide 2" [ref=e61] [cursor=pointer]
+        - generic [ref=e62]:
+          - button "Previous slide" [disabled]
+          - button "Next slide" [ref=e70] [cursor=pointer]
+        - generic [ref=e71]:
+          - generic [ref=e72]: 浏览量：3次
+          - generic [ref=e73]:
+            - generic [ref=e74]: 用户评分：
+            - generic [ref=e75]: 暂无评分
+      - generic [ref=e76]:
+        - generic [ref=e77]: 汉派中医骨伤诊疗数据集
+        - generic [ref=e79]: 合规认证
+        - generic [ref=e83]: 描述：主要用于临床、科研、教学，医院临床科室及相关业务系统调取数据集并进行数据分析
+        - generic [ref=e84]: 面议
+        - generic [ref=e87]:
+          - generic [ref=e88]: 套餐
+          - radiogroup [ref=e89]:
+            - radio "【面议】" [checked] [ref=e90] [cursor=pointer]
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e95] [cursor=pointer]: 申请购买
+            - generic [ref=e96]:
+              - generic [ref=e97] [cursor=pointer]: 
+              - generic [ref=e98] [cursor=pointer]: 收藏
+          - generic [ref=e99]: 咨询电话
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - img "商家logo" [ref=e109]
+        - generic [ref=e110]:
+          - generic [ref=e111]: 武汉市中医医院
+          - generic [ref=e113]: 数商类型： 数据产品提供方
+      - generic [ref=e115] [cursor=pointer]:
+        - img "图标" [ref=e116]
+        - generic [ref=e117]: 进入店铺
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - tablist [ref=e124]:
+          - tab " 详情介绍" [selected] [ref=e126]:
+            - generic [ref=e127]:
+              - generic [ref=e128]: 
+              - text: 详情介绍
+          - tab " 产品参数" [ref=e129]:
+            - generic [ref=e130]:
+              - generic [ref=e131]: 
+              - text: 产品参数
+          - tab " 使用案例" [ref=e132]:
+            - generic [ref=e133]:
+              - generic [ref=e134]: 
+              - text: 使用案例
+          - tab " 用户评价（0）" [ref=e135]:
+            - generic [ref=e136]:
+              - generic [ref=e137]: 
+              - text: 用户评价（0）
+        - generic:
+          - tabpanel " 详情介绍"
+      - generic [ref=e138]:
+        - generic [ref=e139]: 基本信息
+        - table [ref=e144]:
+          - rowgroup [ref=e145]:
+            - row [ref=e146]:
+              - rowheader "产品编号" [ref=e147]
+              - cell "421105117845338634..." [ref=e148]
+              - rowheader "产品供应商" [ref=e149]
+              - cell "武汉市中医医院" [ref=e150]
+          - rowgroup [ref=e151]:
+            - row [ref=e152]:
+              - rowheader "商品分类" [ref=e153]
+              - cell "数据集" [ref=e154]
+              - rowheader "展示类型" [ref=e155]
+              - cell "-" [ref=e156]
+          - rowgroup [ref=e157]:
+            - row [ref=e158]:
+              - rowheader "交付方式" [ref=e159]
+              - cell "下载地址" [ref=e160]
+              - rowheader "数据更新频率" [ref=e161]
+              - cell "月更新" [ref=e162]
+          - rowgroup [ref=e163]:
+            - row [ref=e164]:
+              - rowheader "覆盖范围" [ref=e165]
+              - cell "全国" [ref=e166]
+              - rowheader "应用场景" [ref=e167]
+              - cell "智慧医疗" [ref=e168]
+      - generic [ref=e169]:
+        - generic [ref=e170]: 来源信息
+        - table [ref=e175]:
+          - rowgroup [ref=e176]:
+            - row [ref=e177]:
+              - rowheader "数据类型" [ref=e178]
+              - cell "公共数据" [ref=e179]
+              - rowheader "来源方式" [ref=e180]
+              - cell "自产" [ref=e181]
+      - generic [ref=e182]:
+        - generic [ref=e183]: 服务说明
+        - table [ref=e188]:
+          - rowgroup [ref=e189]:
+            - row [ref=e190]:
+              - rowheader "提供测试" [ref=e191]
+              - cell "否" [ref=e192]
+              - rowheader "测试数量" [ref=e193]
+              - cell "0条" [ref=e194]
+          - rowgroup [ref=e195]:
+            - row [ref=e196]:
+              - rowheader "计费方式" [ref=e197]
+              - cell "-" [ref=e198]
+  - generic [ref=e199]:
+    - generic [ref=e201]:
+      - generic [ref=e202]:
+        - img "湖北省数据流通交易平台" [ref=e203] [cursor=pointer]
+        - generic [ref=e204]: 湖北省数据流通交易平台
+      - generic [ref=e205]:
+        - generic [ref=e206]:
+          - generic [ref=e207]: 友情链接
+          - generic [ref=e208]:
+            - link "湖北省数据流通综合服务门户" [ref=e209] [cursor=pointer]:
+              - /url: https://hubei-data.com
+            - link "湖北省数据存证平台" [ref=e210] [cursor=pointer]:
+              - /url: https://dce.hubei-data.com
+            - link "楚天数链" [ref=e211] [cursor=pointer]:
+              - /url: https://dce.hubei-data.com/chain
+            - link "湖北省数据产权登记平台" [ref=e212] [cursor=pointer]:
+              - /url: https://dpr.hubei-data.com
+            - link "湖北省数据局" [ref=e213] [cursor=pointer]:
+              - /url: https://sjj.hubei.gov.cn/
+        - generic [ref=e214]:
+          - generic [ref=e215]: 平台协议
+          - generic [ref=e216]:
+            - generic [ref=e217] [cursor=pointer]: 用户协议
+            - generic [ref=e218] [cursor=pointer]: 隐私政策
+        - generic [ref=e219]: 联系我们
+    - generic [ref=e223]:
+      - generic [ref=e224]: 版权所有 © 中部数据服务（湖北）有限公司
+      - link "鄂ICP备2025160894号-1" [ref=e225] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/#/Integrated/index

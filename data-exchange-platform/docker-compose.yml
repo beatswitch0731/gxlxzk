@@ -1,0 +1,39 @@
+version: "3.8"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: data-exchange-platform
+    ports:
+      - "8081:8000"
+    volumes:
+      - ./storage:/app/storage
+      - ./server/static:/app/server/static
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=Asia/Shanghai
+      - ENABLE_SCHEDULER=0
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    command: uvicorn server.app:app --host 0.0.0.0 --port 8000
+
+  scheduler:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: data-exchange-scheduler
+    volumes:
+      - ./storage:/app/storage
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=Asia/Shanghai
+      - INTEL_CRAWL_ON_START=1
+    restart: unless-stopped
+    command: python -m scheduler.worker

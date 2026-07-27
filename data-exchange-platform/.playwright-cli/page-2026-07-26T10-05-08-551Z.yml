@@ -1,0 +1,126 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - button "打开会话菜单" [ref=f1e3]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - generic [ref=f1e8]: DX
+        - generic [ref=f1e9]:
+          - heading "Deal Intelligence" [level=1] [ref=f1e10]
+          - generic [ref=f1e11]: 医疗数据交易决策台
+      - button "新建分析 ⌘ K" [ref=f1e12] [cursor=pointer]:
+        - generic [ref=f1e16]: 新建分析
+        - generic [ref=f1e17]: ⌘ K
+      - generic [ref=f1e18]: 最近任务
+      - generic [ref=f1e19]: 暂无会话
+      - generic [ref=f1e21]:
+        - generic [ref=f1e22]: 数据源持续监测
+        - generic [ref=f1e29]: 交易参考 · 商务机会 · 客户跟进
+    - main [ref=f1e30]:
+      - generic [ref=f1e31]:
+        - generic [ref=f1e32]:
+          - generic [ref=f1e33]: AI WORKSPACE / 交易情报
+          - generic [ref=f1e34]: 医疗商务助手
+        - generic [ref=f1e35]:
+          - combobox [ref=f1e40] [cursor=pointer]:
+            - option "V4 Flash · 省额度" [selected]
+            - option "V4 Pro · 高质量"
+          - combobox [ref=f1e54] [cursor=pointer]:
+            - option "快速回答" [selected]
+            - option "思考模式"
+          - generic [ref=f1e55]: AI 服务在线
+          - button "7日看板" [ref=f1e58] [cursor=pointer]
+          - button "设置" [ref=f1e61] [cursor=pointer]
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]: DEAL INTELLIGENCE COPILOT
+        - generic [ref=f1e69]:
+          - heading "把分散的市场信号， 变成可核验的交易判断。" [level=2] [ref=f1e70]: 把分散的市场信号，变成可核验的交易判断。
+          - paragraph [ref=f1e71]: 检索全国挂牌数据产品、真实采购需求与产业新闻，输出价格参照、 来源证据和下一步商务行动。
+        - generic [ref=f1e72]:
+          - button "今日重点商务机会 按时效、预算与证据完整度排序" [ref=f1e73] [cursor=pointer]:
+            - generic [ref=f1e77]:
+              - strong [ref=f1e78]: 今日重点商务机会
+              - generic [ref=f1e79]: 按时效、预算与证据完整度排序
+          - button "客户跟进建议 聚焦高价值客户与下一步待办" [ref=f1e83] [cursor=pointer]:
+            - generic [ref=f1e89]:
+              - strong [ref=f1e90]: 客户跟进建议
+              - generic [ref=f1e91]: 聚焦高价值客户与下一步待办
+          - button "近7日产业简报 国内外动态、图表与简练结论" [ref=f1e95] [cursor=pointer]:
+            - generic [ref=f1e104]:
+              - strong [ref=f1e105]: 近7日产业简报
+              - generic [ref=f1e106]: 国内外动态、图表与简练结论
+          - button "检查数据可信度 来源、快照、更新时间与采集告警" [ref=f1e110] [cursor=pointer]:
+            - generic [ref=f1e115]:
+              - strong [ref=f1e116]: 检查数据可信度
+              - generic [ref=f1e117]: 来源、快照、更新时间与采集告警
+        - generic [ref=f1e121]:
+          - generic [ref=f1e122]: 来源可追溯
+          - generic [ref=f1e126]: 时间可核验
+          - generic [ref=f1e130]: 图表按需生成
+      - generic [ref=f1e134]:
+        - generic [ref=f1e135]:
+          - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=f1e140]
+          - button "发送消息" [ref=f1e141] [cursor=pointer]
+        - generic [ref=f1e144]:
+          - generic [ref=f1e145]: V4 Flash · 快速回答 · 最多 800 tokens
+          - generic [ref=f1e147]: AI 结论需核验来源
+  - dialog [ref=f1e151]:
+    - generic [ref=f1e152]:
+      - generic [ref=f1e153]:
+        - heading "DeepSeek 与额度设置" [level=3] [ref=f1e154]
+        - paragraph [ref=f1e155]: 密钥仅保存到本机、已被 Git 忽略的 .env 文件，页面不会回显。
+      - button "关闭" [ref=f1e156] [cursor=pointer]
+    - region [ref=f1e160]:
+      - generic [ref=f1e161]:
+        - generic [ref=f1e162]:
+          - strong [ref=f1e163]: 模型与生成参数
+          - paragraph [ref=f1e164]: Flash 适合日常检索与工具调用，建议作为默认模型。
+        - button "恢复推荐" [ref=f1e165] [cursor=pointer]
+      - generic "模型预设" [ref=f1e166]:
+        - button "省额度" [ref=f1e167] [cursor=pointer]
+        - button "业务分析" [ref=f1e168] [cursor=pointer]
+        - button "深度推演" [ref=f1e169] [cursor=pointer]
+      - generic [ref=f1e170]:
+        - generic [ref=f1e171]:
+          - text: 模型
+          - combobox "模型" [ref=f1e172]:
+            - option "DeepSeek V4 Flash" [selected]
+            - option "DeepSeek V4 Pro"
+        - generic [ref=f1e173]:
+          - text: 思考
+          - combobox "思考" [ref=f1e174]:
+            - option "关闭 · 更省额度" [selected]
+            - option "开启 · 复杂问题"
+        - generic [ref=f1e175]:
+          - text: 推理强度
+          - combobox "推理强度" [ref=f1e176]:
+            - option "High · 默认" [selected]
+            - option "Max · 仅疑难任务"
+        - generic [ref=f1e177]:
+          - text: 最大输出 Tokens
+          - spinbutton "最大输出 Tokens" [ref=f1e178]: "800"
+        - generic [ref=f1e179]:
+          - text: 稳定性 / 创造性
+          - generic [ref=f1e180]:
+            - slider "稳定性 / 创造性" [ref=f1e181]: "0.2"
+            - status [ref=f1e182]: "0.20"
+      - generic [ref=f1e183]: 推荐商务检索使用 0.2。最大输出受每日 Token 和月度预算硬限制；不开放已失效的惩罚参数，也不同时调整 top_p。
+    - generic [ref=f1e184]: 新的 DeepSeek API Key
+    - generic [ref=f1e185]:
+      - textbox "新的 DeepSeek API Key" [active] [ref=f1e186]:
+        - /placeholder: sk-...
+      - button "保存密钥" [ref=f1e187] [cursor=pointer]
+    - generic [ref=f1e188]: 请先撤销之前发到聊天里的旧密钥，再在这里填写新密钥。不要使用浏览器密码保存功能。
+    - generic [ref=f1e189]:
+      - generic [ref=f1e190]:
+        - generic [ref=f1e191]: 今日调用
+        - strong [ref=f1e192]: 1 / 100
+      - generic [ref=f1e193]:
+        - generic [ref=f1e194]: 今日 Tokens
+        - strong [ref=f1e195]: 6,699
+      - generic [ref=f1e196]:
+        - generic [ref=f1e197]: 本月估算
+        - strong [ref=f1e198]: ¥0.1208
+      - generic [ref=f1e199]:
+        - generic [ref=f1e200]: 月度上限
+        - strong [ref=f1e201]: ¥50
+    - button "删除本机密钥" [ref=f1e203] [cursor=pointer]

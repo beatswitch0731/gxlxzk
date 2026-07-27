@@ -1,0 +1,213 @@
+- generic [ref=e6]:
+  - generic [ref=e8]:
+    - list [ref=e11]:
+      - listitem [ref=e12] [cursor=pointer]:
+        - link "商城首页" [ref=e13]:
+          - /url: /newDataMall/
+      - listitem [ref=e14] [cursor=pointer]:
+        - link "数据产品" [ref=e15]:
+          - /url: /newDataMall/product
+      - listitem [ref=e16] [cursor=pointer]:
+        - link "数据专区" [ref=e17]:
+          - /url: /newDataMall/zone
+      - listitem [ref=e18] [cursor=pointer]:
+        - link "优选数商" [ref=e19]:
+          - /url: /newDataMall/enterprise
+    - generic [ref=e20]:
+      - textbox "搜索数据产品" [ref=e24]
+      - generic [ref=e27] [cursor=pointer]:
+        - generic [ref=e28]: 登录
+        - generic [ref=e30]: 注册
+  - generic [ref=e31]:
+    - navigation "Breadcrumb" [ref=e33]:
+      - generic [ref=e34]:
+        - link "首页" [ref=e35]
+        - text: /
+      - link "数据产品" [ref=e37]
+    - generic [ref=e39]:
+      - generic [ref=e40]: 数据产品
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - tablist [ref=e48]:
+            - tab "全部" [ref=e50]
+            - tab "数据API" [ref=e51]
+            - tab "数据集" [selected] [ref=e52]
+            - tab "数据应用" [ref=e53]
+          - tabpanel "数据集" [ref=e55]:
+            - generic [ref=e56]:
+              - group "所属行业" [ref=e57]:
+                - generic [ref=e60]:
+                  - generic [ref=e61] [cursor=pointer]: 农、林、牧、渔业
+                  - generic [ref=e62] [cursor=pointer]: 采矿业
+                  - generic [ref=e63] [cursor=pointer]: 制造业
+                  - generic [ref=e64] [cursor=pointer]: 电力、热力、燃气及水生产和供应业
+                  - generic [ref=e65] [cursor=pointer]: 建筑业
+                  - generic [ref=e66] [cursor=pointer]: 交通运输、仓储和邮政业
+                  - generic [ref=e67] [cursor=pointer]: 信息传输、软件和信息技术服务业
+                  - generic [ref=e68] [cursor=pointer]: 水利、环境和公共设施管理业
+                  - generic [ref=e69] [cursor=pointer]: 居民服务、修理和其他服务业
+                  - generic [ref=e70] [cursor=pointer]: 教育
+                  - generic [ref=e71] [cursor=pointer]: 卫生和社会工作
+                  - generic [ref=e72] [cursor=pointer]: 文化、体育和娱乐业
+                  - generic [ref=e73] [cursor=pointer]: 公共管理、社会保障和社会组织
+                  - generic [ref=e74] [cursor=pointer]: 批发和零售业
+                  - generic [ref=e75] [cursor=pointer]: 住宿和餐饮业
+                  - generic [ref=e76] [cursor=pointer]: 金融业
+                  - generic [ref=e77] [cursor=pointer]: 房地产业
+                  - generic [ref=e78] [cursor=pointer]: 租赁和商务服务业
+                  - generic [ref=e79] [cursor=pointer]: 科学研究和技术服务业
+              - group "产品标签" [ref=e80]:
+                - generic [ref=e83]:
+                  - generic [ref=e84] [cursor=pointer]: 征信
+                  - generic [ref=e85] [cursor=pointer]: 技术服务
+                  - generic [ref=e86] [cursor=pointer]: 大模型
+                  - generic [ref=e87] [cursor=pointer]: 人工智能
+                  - generic [ref=e88] [cursor=pointer]: 指数模型
+                  - generic [ref=e89] [cursor=pointer]: 金融营销
+                  - generic [ref=e90] [cursor=pointer]: 能源数据
+                  - generic [ref=e91] [cursor=pointer]: 水资源
+                  - generic [ref=e92] [cursor=pointer]: 供水信息
+                  - generic [ref=e93] [cursor=pointer]: 房地产
+                  - generic [ref=e94] [cursor=pointer]: 经营
+                  - generic [ref=e95] [cursor=pointer]: 规上服务业
+                  - generic [ref=e96] [cursor=pointer]: 旅游业
+                  - generic [ref=e97] [cursor=pointer]: 经济指标
+                  - generic [ref=e98] [cursor=pointer]: 旅游景区
+                  - generic [ref=e99] [cursor=pointer]: 四大主导产业
+                  - generic [ref=e100] [cursor=pointer]: 电力
+                  - generic [ref=e101] [cursor=pointer]: 能源
+                  - generic [ref=e102] [cursor=pointer]: 规模工业
+                  - generic [ref=e103] [cursor=pointer]: 金融业
+                  - generic [ref=e104] [cursor=pointer]: 工业
+                  - generic [ref=e105] [cursor=pointer]: 旅游
+                  - generic [ref=e106] [cursor=pointer]: 企业资质
+                  - generic [ref=e107] [cursor=pointer]: 小微企业
+                  - generic [ref=e108] [cursor=pointer]: 职业培训
+                  - generic [ref=e109] [cursor=pointer]: 培训机构
+                  - generic [ref=e110] [cursor=pointer]: 被限制高消费
+                  - generic [ref=e111] [cursor=pointer]: 失信
+                  - generic [ref=e112] [cursor=pointer]: 知识产权
+                  - generic [ref=e113] [cursor=pointer]: 产业增加值
+                  - generic [ref=e114] [cursor=pointer]: 人均可支配收入
+                  - generic [ref=e115] [cursor=pointer]: 社会消费品总额
+                  - generic [ref=e116] [cursor=pointer]: 生产总值
+                  - generic [ref=e117] [cursor=pointer]: 固定资产投资
+                  - generic [ref=e118] [cursor=pointer]: 财政收支
+                  - generic [ref=e119] [cursor=pointer]: 营业额
+                  - generic [ref=e120] [cursor=pointer]: 公共预算收入
+                  - generic [ref=e121] [cursor=pointer]: 批零住餐
+                  - generic [ref=e122] [cursor=pointer]: 销售额
+                  - generic [ref=e123] [cursor=pointer]: 实缴资本
+                  - generic [ref=e124] [cursor=pointer]: 存续企业
+                  - generic [ref=e125] [cursor=pointer]: 参保
+                  - generic [ref=e126] [cursor=pointer]: 企业目录
+                  - generic [ref=e127] [cursor=pointer]: 评估报告
+                  - generic [ref=e128] [cursor=pointer]: 经济
+                  - generic [ref=e129] [cursor=pointer]: 纳税信用
+                  - generic [ref=e130] [cursor=pointer]: 异常企业
+                  - generic [ref=e131] [cursor=pointer]: 道路运输许可
+                  - generic [ref=e132] [cursor=pointer]: 医药
+                  - generic [ref=e133] [cursor=pointer]: 企业经营
+                  - generic [ref=e134] [cursor=pointer]: 烟草专卖许可
+                  - generic [ref=e135] [cursor=pointer]: 商旅客
+                  - generic [ref=e136] [cursor=pointer]: 消费
+                  - generic [ref=e137] [cursor=pointer]: 商圈
+                  - generic [ref=e138] [cursor=pointer]: 返乡客
+                  - generic [ref=e139] [cursor=pointer]: 游客量
+                  - generic [ref=e140] [cursor=pointer]: 客源城市
+                  - generic [ref=e141] [cursor=pointer]: 游客数据
+                  - generic [ref=e142] [cursor=pointer]: 游客数量
+                  - generic [ref=e143] [cursor=pointer]: 模型训练
+              - group "排序" [ref=e144]:
+                - generic [ref=e147]:
+                  - generic [ref=e148] [cursor=pointer]: 默认排序
+                  - generic [ref=e149] [cursor=pointer]: 最新
+                  - generic [ref=e150] [cursor=pointer]: 热门
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - generic [ref=e156] [cursor=pointer]:
+              - generic [ref=e161]: 安全隐患数据
+              - generic [ref=e162]: 价格面议
+              - generic [ref=e164]: 本数据产品为安全生产隐患排查业务数据集合，通过规范化采集和加工处理，形成隐患识别结果、风险提示及整改建议等结构化数据，用于辅助隐患管理和决策支持。
+              - generic [ref=e267]: 查看详情
+            - generic [ref=e167] [cursor=pointer]:
+              - generic [ref=e172]: 广西生猪数智化屠宰数据集
+              - generic [ref=e173]: 价格面议
+              - generic [ref=e175]: 本数据集基于智能采集技术，覆盖生猪进场、检疫、屠宰、分割等全流程环节，形成真实、实时、可追溯的高质量产业数据。支持屠宰企业生产管控、质量溯源及合规管理，助力政府精准监管与风险预警，并为产业链上下游提供数据支撑，推动行业数字化与高质量发展。
+            - generic [ref=e178] [cursor=pointer]:
+              - generic [ref=e181]: 交投e信产业链营销订阅服务
+              - generic [ref=e182]: 价格面议
+              - generic [ref=e184]: 基于广西交投物流供应链金融平台，需求方可申请订阅相关供应链信息脱敏离线报告。
+            - generic [ref=e187] [cursor=pointer]:
+              - generic [ref=e190]: 交投e信产业链图谱数据集
+              - generic [ref=e191]: 价格面议
+              - generic [ref=e193]: 基于广西交投供应链金融平台“交投e信”的产业链图谱数据，需求方提供相关材料后，可通过产品查询供应链图谱的上下两层关联性清单。
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - button "el.pagination.prev" [disabled] [ref=e196]
+              - list [ref=e197]:
+                - listitem "el.pagination.currentPage" [ref=e198]: "1"
+              - button "el.pagination.next" [disabled] [ref=e199]
+              - generic [ref=e200]:
+                - generic [ref=e201]: 跳至
+                - spinbutton "el.pagination.page" [ref=e204]: "1"
+            - button "确定" [ref=e205] [cursor=pointer]
+        - textbox "搜索数据产品" [ref=e210]
+  - generic [ref=e214]:
+    - generic [ref=e215]:
+      - generic [ref=e216]:
+        - generic [ref=e218]:
+          - generic [ref=e219]: 南宁总部地址：
+          - generic [ref=e220]: 中国广西南宁市秋月路18号，530200
+          - generic [ref=e221]: 联系电话：400-6716-888
+          - generic [ref=e222]: 联系邮箱：kf1001@caih.com
+        - generic [ref=e223]:
+          - generic [ref=e224]: 订阅号-数交所
+          - generic [ref=e227]: 服务号-数交所
+      - generic [ref=e230]:
+        - generic [ref=e231]:
+          - generic [ref=e232]: 关于我们
+          - link "企业介绍" [ref=e233] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/profile
+          - link "企业文化" [ref=e234] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/culture
+          - link "联系我们" [ref=e235] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/contact
+          - link "通知公告" [ref=e236] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/notice/
+        - generic [ref=e237]:
+          - generic [ref=e238]: 业务平台
+          - link "数据需求平台" [ref=e239] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/demand/list
+          - link "数据产品登记平台" [ref=e240] [cursor=pointer]:
+            - /url: https://www.bbgdex.com:9003/webHomePage/homePage
+          - link "数据产品商城" [ref=e241] [cursor=pointer]:
+            - /url: https://www.bbgdex.com:9003/newDataMall/
+          - link "数据交易平台" [ref=e242] [cursor=pointer]:
+            - /url: https://www.bbgdex.com:9003/login?redirect=%2Findex
+        - generic [ref=e243]:
+          - generic [ref=e244]: 业务与服务
+          - link "数据资产" [ref=e245] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/business/dataAssetServices/
+          - link "数据交易" [ref=e246] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/business/dataTransaction/
+          - link "产品登记" [ref=e247] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/business/dataTransaction/register
+        - generic [ref=e248]:
+          - generic [ref=e249]: 产业联盟
+          - link "大数据交易" [ref=e250] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/union
+    - generic [ref=e251]:
+      - generic [ref=e252]: Copyright 北部湾大数据交易平台 All Rights Reserved 广西北部湾大数据交易中心有限公司
+      - link [ref=e253] [cursor=pointer]:
+        - /url: https://beian.mps.gov.cn/#/query/webSearch
+        - link "桂公网安备 45010802001079号" [ref=e254]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=45010802001079
+      - link "桂ICP备2025071027号-1" [ref=e256] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+  - generic [ref=e259]:
+    - generic [ref=e260]:
+      - link "官网" [ref=e261] [cursor=pointer]:
+        - /url: https://www.bbgdex.com
+      - generic [ref=e264] [cursor=pointer]: 联系
+    - generic [ref=e268] [cursor=pointer]: 顶部

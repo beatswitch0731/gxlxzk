@@ -1,0 +1,63 @@
+- generic [ref=e2]:
+  - button "打开会话菜单" [ref=e3]
+  - complementary [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: DX
+      - generic [ref=e9]:
+        - heading "Deal Intelligence" [level=1] [ref=e10]
+        - generic [ref=e11]: 医疗数据交易决策台
+    - button "新建分析 ⌘ K" [ref=e12] [cursor=pointer]:
+      - generic [ref=e16]: 新建分析
+      - generic [ref=e17]: ⌘ K
+    - generic [ref=e18]: 最近任务
+    - generic [ref=e19]: 暂无会话
+    - generic [ref=e21]:
+      - generic [ref=e22]: 数据源持续监测
+      - generic [ref=e29]: 交易参考 · 商务机会 · 客户跟进
+  - main [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - generic [ref=e33]: AI WORKSPACE / 交易情报
+        - generic [ref=e34]: 医疗商务助手
+      - generic [ref=e35]:
+        - combobox [ref=e40] [cursor=pointer]:
+          - option "V4 Flash · 省额度" [selected]
+          - option "V4 Pro · 高质量"
+        - combobox [ref=e54] [cursor=pointer]:
+          - option "快速回答" [selected]
+          - option "思考模式"
+        - button "7日看板" [ref=e55] [cursor=pointer]
+        - button "设置" [ref=e58] [cursor=pointer]
+    - generic [ref=e61]:
+      - generic [ref=e62]: DEAL INTELLIGENCE COPILOT
+      - generic [ref=e66]:
+        - heading "把分散的市场信号， 变成可核验的交易判断。" [level=2] [ref=e67]: 把分散的市场信号，变成可核验的交易判断。
+        - paragraph [ref=e68]: 检索全国挂牌数据产品、真实采购需求与产业新闻，输出价格参照、 来源证据和下一步商务行动。
+      - generic [ref=e69]:
+        - button "今日重点商务机会 按时效、预算与证据完整度排序" [ref=e70] [cursor=pointer]:
+          - generic [ref=e74]:
+            - strong [ref=e75]: 今日重点商务机会
+            - generic [ref=e76]: 按时效、预算与证据完整度排序
+        - button "客户跟进建议 聚焦高价值客户与下一步待办" [ref=e80] [cursor=pointer]:
+          - generic [ref=e86]:
+            - strong [ref=e87]: 客户跟进建议
+            - generic [ref=e88]: 聚焦高价值客户与下一步待办
+        - button "近7日产业简报 国内外动态、图表与简练结论" [ref=e92] [cursor=pointer]:
+          - generic [ref=e101]:
+            - strong [ref=e102]: 近7日产业简报
+            - generic [ref=e103]: 国内外动态、图表与简练结论
+        - button "检查数据可信度 来源、快照、更新时间与采集告警" [ref=e107] [cursor=pointer]:
+          - generic [ref=e112]:
+            - strong [ref=e113]: 检查数据可信度
+            - generic [ref=e114]: 来源、快照、更新时间与采集告警
+      - generic [ref=e118]:
+        - generic [ref=e119]: 来源可追溯
+        - generic [ref=e123]: 时间可核验
+        - generic [ref=e127]: 图表按需生成
+    - generic [ref=e131]:
+      - generic [ref=e132]:
+        - textbox "输入你的问题，例如：帮我查一下最近的医疗数据集..." [ref=e137]
+        - button "发送消息" [ref=e138] [cursor=pointer]
+      - generic [ref=e141]:
+        - generic [ref=e142]: V4 Flash · 快速回答 · 最多 800 tokens
+        - generic [ref=e144]: AI 结论需核验来源

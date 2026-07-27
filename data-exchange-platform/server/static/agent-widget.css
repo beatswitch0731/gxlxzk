@@ -1,0 +1,164 @@
+:root {
+  --agent-widget-blue: #2557d6;
+  --agent-widget-ink: #172033;
+}
+
+.agent-widget-launcher {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 9000;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2557d6, #173caa);
+  color: #fff;
+  font: 700 14px/1 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  box-shadow: 0 12px 32px rgba(37, 87, 214, .32);
+  cursor: pointer;
+}
+
+.agent-widget-launcher:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 15px 38px rgba(37, 87, 214, .4);
+}
+
+.agent-widget-launcher-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #62e6ae;
+  box-shadow: 0 0 0 4px rgba(98, 230, 174, .2);
+}
+
+.agent-widget-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9100;
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px;
+  background: rgba(15, 23, 42, .52);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .2s ease, visibility .2s ease;
+}
+
+.agent-widget-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.agent-widget-panel {
+  width: min(920px, calc(100vw - 32px));
+  height: calc(100vh - 32px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 16px;
+  background: #0f172a;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, .42);
+  transform: translateX(32px);
+  transition: transform .22s ease;
+}
+
+.agent-widget-overlay.is-open .agent-widget-panel {
+  transform: translateX(0);
+}
+
+.agent-widget-head {
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 12px 0 17px;
+  background: #17233b;
+  color: #fff;
+  font: 600 14px/1 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+.agent-widget-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.agent-widget-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.agent-widget-head a,
+.agent-widget-close {
+  min-height: 32px;
+  border: 0;
+  border-radius: 7px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #263653;
+  color: #dbe7ff;
+  text-decoration: none;
+  font: 500 12px/1 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  cursor: pointer;
+}
+
+.agent-widget-close {
+  width: 34px;
+  padding: 0;
+  font-size: 22px;
+}
+
+.agent-widget-frame-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.agent-widget-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #0f172a;
+  color: #aebdd4;
+  font: 13px/1.5 system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+.agent-widget-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+  background: #0f172a;
+}
+
+body.agent-widget-open {
+  overflow: hidden !important;
+}
+
+@media (max-width: 780px) {
+  .agent-widget-overlay { padding: 0; }
+  .agent-widget-panel {
+    width: 100vw;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+  }
+  .agent-widget-launcher {
+    right: 14px;
+    bottom: 14px;
+  }
+  .agent-widget-head a { display: none; }
+}

@@ -1,0 +1,220 @@
+- generic [ref=e6]:
+  - generic [ref=e8]:
+    - list [ref=e11]:
+      - listitem [ref=e12] [cursor=pointer]:
+        - link "商城首页" [ref=e13]:
+          - /url: /newDataMall/
+      - listitem [ref=e14] [cursor=pointer]:
+        - link "数据产品" [ref=e15]:
+          - /url: /newDataMall/product
+      - listitem [ref=e16] [cursor=pointer]:
+        - link "数据专区" [ref=e17]:
+          - /url: /newDataMall/zone
+      - listitem [ref=e18] [cursor=pointer]:
+        - link "优选数商" [ref=e19]:
+          - /url: /newDataMall/enterprise
+    - generic [ref=e20]:
+      - textbox "搜索数据产品" [ref=e24]
+      - generic [ref=e27] [cursor=pointer]:
+        - generic [ref=e28]: 登录
+        - generic [ref=e30]: 注册
+  - generic [ref=e31]:
+    - navigation "Breadcrumb" [ref=e33]:
+      - generic [ref=e34]:
+        - link "首页" [ref=e35]
+        - text: /
+      - link "数据产品" [ref=e37]
+    - generic [ref=e39]:
+      - generic [ref=e40]: 数据产品
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - tablist [ref=e48]:
+            - tab "全部" [active] [selected] [ref=e50] [cursor=pointer]
+            - tab "数据API" [ref=e51]
+            - tab "数据集" [ref=e52]
+            - tab "数据应用" [ref=e53]
+          - tabpanel "全部" [ref=e271]:
+            - generic [ref=e272]:
+              - group "所属行业" [ref=e273]:
+                - generic [ref=e276]:
+                  - generic [ref=e277] [cursor=pointer]: 农、林、牧、渔业
+                  - generic [ref=e278] [cursor=pointer]: 采矿业
+                  - generic [ref=e279] [cursor=pointer]: 制造业
+                  - generic [ref=e280] [cursor=pointer]: 电力、热力、燃气及水生产和供应业
+                  - generic [ref=e281] [cursor=pointer]: 建筑业
+                  - generic [ref=e282] [cursor=pointer]: 交通运输、仓储和邮政业
+                  - generic [ref=e283] [cursor=pointer]: 信息传输、软件和信息技术服务业
+                  - generic [ref=e284] [cursor=pointer]: 水利、环境和公共设施管理业
+                  - generic [ref=e285] [cursor=pointer]: 居民服务、修理和其他服务业
+                  - generic [ref=e286] [cursor=pointer]: 教育
+                  - generic [ref=e287] [cursor=pointer]: 卫生和社会工作
+                  - generic [ref=e288] [cursor=pointer]: 文化、体育和娱乐业
+                  - generic [ref=e289] [cursor=pointer]: 公共管理、社会保障和社会组织
+                  - generic [ref=e290] [cursor=pointer]: 批发和零售业
+                  - generic [ref=e291] [cursor=pointer]: 住宿和餐饮业
+                  - generic [ref=e292] [cursor=pointer]: 金融业
+                  - generic [ref=e293] [cursor=pointer]: 房地产业
+                  - generic [ref=e294] [cursor=pointer]: 租赁和商务服务业
+                  - generic [ref=e295] [cursor=pointer]: 科学研究和技术服务业
+              - group "产品标签" [ref=e296]
+              - group "排序" [ref=e299]:
+                - generic [ref=e302]:
+                  - generic [ref=e303] [cursor=pointer]: 默认排序
+                  - generic [ref=e304] [cursor=pointer]: 最新
+                  - generic [ref=e305] [cursor=pointer]: 热门
+        - generic [ref=e306]:
+          - generic [ref=e307]:
+            - generic [ref=e310] [cursor=pointer]:
+              - generic [ref=e313]: 安全隐患数据
+              - generic [ref=e314]: 价格面议
+              - generic [ref=e316]: 本数据产品为安全生产隐患排查业务数据集合，通过规范化采集和加工处理，形成隐患识别结果、风险提示及整改建议等结构化数据，用于辅助隐患管理和决策支持。
+            - generic [ref=e319] [cursor=pointer]:
+              - generic [ref=e322]: 广西生猪数智化屠宰数据集
+              - generic [ref=e323]: 价格面议
+              - generic [ref=e325]: 本数据集基于智能采集技术，覆盖生猪进场、检疫、屠宰、分割等全流程环节，形成真实、实时、可追溯的高质量产业数据。支持屠宰企业生产管控、质量溯源及合规管理，助力政府精准监管与风险预警，并为产业链上下游提供数据支撑，推动行业数字化与高质量发展。
+            - generic [ref=e328] [cursor=pointer]:
+              - generic [ref=e331]: 美寓汇API
+              - generic [ref=e332]: 价格面议
+              - generic [ref=e334]: 美寓汇API接口数据来源于富航美寓租房管理平台，凭借大数据与人工智能技术比对，找到租户及服务机构想要的房源信息，精准确定房源的真实性、准确性，为租户及服务机构挑选满意的房源。
+            - generic [ref=e337] [cursor=pointer]:
+              - generic [ref=e342]: 高速公路交调车流量统计及流量预测数据
+              - generic [ref=e343]: 5万元/365天
+              - generic [ref=e345]: 覆盖范围:G72、S2201、G65桂林至阳朔、G65阳朔至平乐高速交通流量调查站数据。该产品提供丰富数据类型(车型、车速、时间、地点等)的数据查询服务(支持按时间、按点位、按方向维度检索)，并含有流量预测功能。同时，通过高速公路实时流量监测、历史流量分析构建交通预测模型，广泛应用于交通流量管理、出行参谋、商业决策等场景。数据实时更新24小时不间断提供，稳定可靠，可供各类应用提供坚实数据基础。
+            - generic [ref=e348] [cursor=pointer]:
+              - generic [ref=e353]: 南宁市建筑采光数据查询（API）
+              - generic [ref=e354]: 价格面议
+              - generic [ref=e356]: 本产品是覆盖南宁市的建筑日照数据库（持续更新），以“户”为最小单位提供精准冬至日、大寒日日照时数，为公众选房、房地产开发、设计优化、AI大模型训练等场景提供专业的日照数据支撑。
+            - generic [ref=e359] [cursor=pointer]:
+              - generic [ref=e362]: 广西ETC用户车辆近三个月的车辆通行次数
+              - generic [ref=e363]: 价格面议
+              - generic [ref=e365]: 用于查询广西ETC用户车辆近三个月的车辆通行高速频次的数据产品
+            - generic [ref=e368] [cursor=pointer]:
+              - generic [ref=e371]: 广西ETC用户车辆近三个月内是否使用ETC通行高速公路
+              - generic [ref=e372]: 价格面议
+              - generic [ref=e374]: 用于查询广西ETC用户车辆近三个月内是否使用ETC通行高速公路数据产品。
+            - generic [ref=e377] [cursor=pointer]:
+              - generic [ref=e380]: 广西ETC客车车辆通行指数分析
+              - generic [ref=e381]: 价格面议
+              - generic [ref=e383]: 用于查询广西ETC客车车辆通行广西高速公路收费站热力指数的数据产品。
+            - generic [ref=e386] [cursor=pointer]:
+              - generic [ref=e389]: 广西ETC货车车辆通行指数分析
+              - generic [ref=e390]: 价格面议
+              - generic [ref=e392]: 用于查询广西ETC货车车辆通行广西高速公路收费站热力指数的数据产品。
+            - generic [ref=e395] [cursor=pointer]:
+              - generic [ref=e398]: 交投e信产业链营销订阅服务
+              - generic [ref=e399]: 价格面议
+              - generic [ref=e401]: 基于广西交投物流供应链金融平台，需求方可申请订阅相关供应链信息脱敏离线报告。
+            - generic [ref=e404] [cursor=pointer]:
+              - generic [ref=e407]: 交投e信产业链图谱数据集
+              - generic [ref=e408]: 价格面议
+              - generic [ref=e410]: 基于广西交投供应链金融平台“交投e信”的产业链图谱数据，需求方提供相关材料后，可通过产品查询供应链图谱的上下两层关联性清单。
+            - generic [ref=e413] [cursor=pointer]:
+              - generic [ref=e416]: 环保车视频解析助手
+              - generic [ref=e417]: 价格面议
+              - generic [ref=e419]: 基于环保车视频与 GPS 定位数据，结合 YOLO11 视觉算法，是一款服务环卫作业的可视化数据产品。产品形态为 Web 端动态可视化看板，可通过 API 输出含垃圾类别、时间、坐标的结构化数据，对接广西固废全过程综合管理云平台，部署于私有化服务器。用途是替代人工巡查精准定位垃圾高发区，量化垃圾分布变化以支撑资源预调配，降低环卫作业成本，为日常运营优化与长期规划提供依据。
+            - generic [ref=e422] [cursor=pointer]:
+              - generic [ref=e427]: 厂外物流-在途监控-历史业务质量分析服务
+              - generic [ref=e428]: 价格面议
+              - generic [ref=e430]: 基于实时计算引擎分析运输起点终点信息，提供企业业务核验管理。可追溯 6 个月前近三年内的行程，单次最长可追溯 8 天（192 小时）行程。 输入车牌号，车牌颜色，车辆出发时间和到达时间，始发地，目的地，始发地坐标，目的地坐标提交分析任务请求。(接口最大支持 10 辆车)。提交信息后 T+ 3 工作日可收到我方主动推送的车辆提交任务的行程报告。
+            - generic [ref=e433] [cursor=pointer]:
+              - generic [ref=e438]: 厂外物流-在途监控-运输节点服务
+              - generic [ref=e439]: 价格面议
+              - generic [ref=e441]: 基于实时计算引擎，批量分析目的地相同的运输行为的剩余时间及距离。根据输入的车牌号，车牌颜色，始发地坐标，目的地坐标或者始发地行政区划编码，目的地行政区划编码，返回计算后的预计到达时间，已行驶距离，剩余运距等信息。
+            - generic [ref=e444] [cursor=pointer]:
+              - generic [ref=e449]: 经营风险-欠税合计
+              - generic [ref=e450]: 价格面议
+              - generic [ref=e452]: 根据企业全名/注册号/统一社会信用代码获得企业欠税合计金额。
+            - generic [ref=e455] [cursor=pointer]:
+              - generic [ref=e460]: 中交兴路-运输规划服务
+              - generic [ref=e461]: 价格面议
+              - generic [ref=e463]: 基于实时计算引擎分析运输过程中任一时点起始的最佳路线规划。根据输入的车牌号，车牌颜色，起始时间，预计到达时间，始发地坐标，目的地坐标或者始发地行政区划编码，目的地行政区划编码，返回计算后的已行驶运输线路情况，和从车辆当前到目的地的线路规划。
+            - generic [ref=e466] [cursor=pointer]:
+              - generic [ref=e471]: 车辆信息核验
+              - generic [ref=e472]: 价格面议
+              - generic [ref=e474]: 输入车牌号以及车辆类型,查询车辆相关的数据.
+            - generic [ref=e477] [cursor=pointer]:
+              - generic [ref=e482]: 驾驶证信息查询
+              - generic [ref=e483]: 价格面议
+              - generic [ref=e485]: 输入名字、身份证号码,查询驾驶证相关信息.
+            - generic [ref=e488] [cursor=pointer]:
+              - generic [ref=e493]: 运营商大数据-全网手机状态验证
+              - generic [ref=e494]: 价格面议
+              - generic [ref=e496]: 基于用户授权，实时快速核验手机号在网状态，覆盖全网。
+            - generic [ref=e499] [cursor=pointer]:
+              - generic [ref=e504]: 运营商大数据-全网手机状态验证V3简化版
+              - generic [ref=e505]: 价格面议
+              - generic [ref=e507]: 基于用户授权，实时快速核验手机号在网状态，覆盖全网。与2110相比，支持查询的状态不同，可按场景需求选择，查询缺少是否携号转网。
+          - generic [ref=e508]:
+            - generic [ref=e509]:
+              - button "el.pagination.prev" [disabled] [ref=e510]
+              - list [ref=e511]:
+                - listitem "el.pagination.currentPage" [ref=e512]: "1"
+                - listitem "el.pagination.currentPage" [ref=e513] [cursor=pointer]: "2"
+                - listitem "el.pagination.currentPage" [ref=e514] [cursor=pointer]: "3"
+                - listitem "el.pagination.currentPage" [ref=e515] [cursor=pointer]: "4"
+                - listitem "el.pagination.currentPage" [ref=e516] [cursor=pointer]: "5"
+                - listitem "el.pagination.currentPage" [ref=e517] [cursor=pointer]: "6"
+                - listitem "el.pagination.nextPages" [ref=e518] [cursor=pointer]
+                - listitem "el.pagination.currentPage" [ref=e519] [cursor=pointer]: "24"
+              - button "el.pagination.next" [ref=e520] [cursor=pointer]
+              - generic [ref=e521]:
+                - generic [ref=e522]: 跳至
+                - spinbutton "el.pagination.page" [ref=e525]: "1"
+            - button "确定" [ref=e526] [cursor=pointer]
+        - textbox "搜索数据产品" [ref=e210]
+  - generic [ref=e214]:
+    - generic [ref=e215]:
+      - generic [ref=e216]:
+        - generic [ref=e218]:
+          - generic [ref=e219]: 南宁总部地址：
+          - generic [ref=e220]: 中国广西南宁市秋月路18号，530200
+          - generic [ref=e221]: 联系电话：400-6716-888
+          - generic [ref=e222]: 联系邮箱：kf1001@caih.com
+        - generic [ref=e223]:
+          - generic [ref=e224]: 订阅号-数交所
+          - generic [ref=e227]: 服务号-数交所
+      - generic [ref=e230]:
+        - generic [ref=e231]:
+          - generic [ref=e232]: 关于我们
+          - link "企业介绍" [ref=e233] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/profile
+          - link "企业文化" [ref=e234] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/culture
+          - link "联系我们" [ref=e235] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/contact
+          - link "通知公告" [ref=e236] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/aboutus/notice/
+        - generic [ref=e237]:
+          - generic [ref=e238]: 业务平台
+          - link "数据需求平台" [ref=e239] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/demand/list
+          - link "数据产品登记平台" [ref=e240] [cursor=pointer]:
+            - /url: https://www.bbgdex.com:9003/webHomePage/homePage
+          - link "数据产品商城" [ref=e241] [cursor=pointer]:
+            - /url: https://www.bbgdex.com:9003/newDataMall/
+          - link "数据交易平台" [ref=e242] [cursor=pointer]:
+            - /url: https://www.bbgdex.com:9003/login?redirect=%2Findex
+        - generic [ref=e243]:
+          - generic [ref=e244]: 业务与服务
+          - link "数据资产" [ref=e245] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/business/dataAssetServices/
+          - link "数据交易" [ref=e246] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/business/dataTransaction/
+          - link "产品登记" [ref=e247] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/business/dataTransaction/register
+        - generic [ref=e248]:
+          - generic [ref=e249]: 产业联盟
+          - link "大数据交易" [ref=e250] [cursor=pointer]:
+            - /url: https://www.bbgdex.com/union
+    - generic [ref=e251]:
+      - generic [ref=e252]: Copyright 北部湾大数据交易平台 All Rights Reserved 广西北部湾大数据交易中心有限公司
+      - link [ref=e253] [cursor=pointer]:
+        - /url: https://beian.mps.gov.cn/#/query/webSearch
+        - link "桂公网安备 45010802001079号" [ref=e254]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=45010802001079
+      - link "桂ICP备2025071027号-1" [ref=e256] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+  - generic [ref=e260]:
+    - link "官网" [ref=e261] [cursor=pointer]:
+      - /url: https://www.bbgdex.com
+    - generic [ref=e264] [cursor=pointer]: 联系

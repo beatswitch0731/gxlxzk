@@ -1,0 +1,47 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: 公开市场证据 · 价格决策 · 商务推进
+          - heading "医疗数据交易情报工作台" [level=1] [ref=e7]
+          - paragraph [ref=e8]: 找数据、判价格、找项目、跟客户、看趋势，都从同一套可追溯数据出发。
+        - generic [ref=e9]:
+          - button "刷新当前数据" [ref=e10] [cursor=pointer]
+          - button "打开 AI 商务助手" [ref=e11] [cursor=pointer]
+      - navigation "主要功能" [ref=e12]:
+        - button "总览" [ref=e13] [cursor=pointer]
+        - button "全国找数据" [ref=e14] [cursor=pointer]
+        - button "商务机会" [ref=e15] [cursor=pointer]
+        - button "价格决策" [ref=e16] [cursor=pointer]
+        - button "产业情报" [active] [ref=e17] [cursor=pointer]
+        - button "数据运营" [ref=e18] [cursor=pointer]
+      - generic [ref=e19]:
+        - generic [ref=e20]: 实时联网与自动调度正常
+        - generic [ref=e23]: 20/20 家交易所可检索 · 20 家索引新鲜
+    - main [ref=e24]:
+      - text: 公开市场证据
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - heading "产业情报" [level=2] [ref=e124]
+            - paragraph [ref=e125]: 查看国内外医疗数据、数据交易、可信计算和 AI 数据集的时效性信息。
+          - generic [ref=e126]: 结果均可追溯至来源链接、抓取时间和原始快照
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - button "产业新闻" [ref=e129] [cursor=pointer]
+            - button "咨询摘要" [ref=e130] [cursor=pointer]
+          - generic [ref=e131]:
+            - textbox "输入关键词" [ref=e132]
+            - combobox [ref=e133]:
+              - option "全部地区" [selected]
+              - option "中国"
+              - option "全球"
+            - combobox [ref=e134]:
+              - option "不限时间" [selected]
+              - option "近24小时"
+              - option "近3天"
+              - option "近7天"
+            - button "查询" [ref=e135] [cursor=pointer]
+    - generic [ref=e86]: 覆盖范围由“来源注册表”持续扩充；平台只采集公开元数据、公开新闻和来源页面，不绕过登录、付费或访问控制。
+  - button "AI 商务助手" [ref=e87] [cursor=pointer]

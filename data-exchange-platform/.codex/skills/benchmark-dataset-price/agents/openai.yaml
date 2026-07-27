@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据集市场基准价"
+  short_description: "使用多来源可比证据计算可解释、可追溯的市场价格参考区间"
+  default_prompt: "Use $benchmark-dataset-price to calculate an evidence-backed dataset price range."

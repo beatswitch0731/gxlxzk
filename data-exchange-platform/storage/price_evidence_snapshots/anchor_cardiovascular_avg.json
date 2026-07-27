@@ -1,0 +1,30 @@
+{
+  "benchmark_eligible": false,
+  "canonical_deal_key": "research_cardiovascular_average",
+  "captured_at": "2026-07-24T07:26:26.150290+00:00",
+  "claim_type": "research",
+  "currency": "CNY",
+  "date_confidence": "declared",
+  "evidence_id": "anchor:cardiovascular_avg",
+  "evidence_score": 30,
+  "exclusion_reason": "无可打开的直接来源，不能作为可验证市场证据。",
+  "metadata": {
+    "note": "心血管疾病数据均价 80-120万元/千例，取中值100万元。",
+    "origin": "pricing.anchors"
+  },
+  "modality": "医疗数据",
+  "price_amount": 1000000,
+  "price_raw": "1000000",
+  "published_at": "2025",
+  "quantity": 1000,
+  "quantity_raw": "千例",
+  "source_authority": "research",
+  "source_id": "anchor:6ffcac733f13",
+  "source_name": "行业调研",
+  "source_url": "internal://research/cardiovascular_avg",
+  "specialty": "心血管",
+  "title": "心血管疾病数据均价",
+  "unit": "case",
+  "unit_price": 1000.0,
+  "verification_status": "unverified"
+}
